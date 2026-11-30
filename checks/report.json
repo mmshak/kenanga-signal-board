@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T00:02:45.875Z",
+ "generatedAt": "2026-11-30T09:34:07.538Z",
  "dates": [
   "2026-08-24",
   "2026-08-26",
@@ -57,10 +57,11 @@
   "2026-11-17",
   "2026-11-18",
   "2026-11-19",
-  "2026-11-23"
+  "2026-11-23",
+  "2026-11-30"
  ],
- "rows": 247,
- "verified": 246,
+ "rows": 261,
+ "verified": 260,
  "checksRun": [
   "C01-parse",
   "C02-schema",
@@ -1125,6 +1126,90 @@
    "date": "2026-11-23",
    "row": "PIE",
    "msg": "Six points of caution on this row, reported as printed rather than resolved. (1) <b>The rating is printed two ways, as in the last note.</b> The cover and peer table say MARKET PERFORM (unchanged), and the valuation paragraph says 'We maintain our MARKET PERFORM call'. The investment case ends 'Maintain MARKET OUTPERFORM', which is not a Kenanga rating. Kenanga's 13 November PIE results note, opened in this run, has the same cover (MARKET PERFORM, target RM1.48) and the same 'MARKET OUTPERFORM' line. So this row records MARKET PERFORM unchanged and a previous target of RM1.48. A Business Today headline of 17 November reported an 'Outperform call'; it may reflect that typo, but the article was not opened and is not used. The 13 November note is not a row on this board (there is no 13 November file), so C07 cannot check it. (2) <b>FY26 revenue is printed two ways.</b> The text says the ~RM410m order is about 57% of 'our FY26 revenue forecast of RM719m'. The summary table and income statement give FY26F revenue of RM791m, against which RM410m is about 52% (computed here). (3) <b>FY27 EPS growth is printed two ways.</b> The summary table shows 0.0%; the ratios table shows +78.3% adjusted net profit growth, and EPS rises from 5.4 to 9.5 sen. The peer table gives FY27F EPS of 9.6 sen. 17.2x of 9.5 sen is about RM1.63 and of 9.6 sen about RM1.65 (computed here), against the stated RM1.64. (4) <b>Wrong page headers.</b> Pages 4-5 are headed 'NATGATE Holdings Bhd Company Update', and page numbering is duplicated. Their content is the PIE peer table and ESG rating. (5) <b>The contribution estimate is Kenanga's assumption.</b> The c.RM12.3m gross profit is 3% of about RM410m, a margin Kenanga assumes, not one the company gave. (6) <b>Market data.</b> stockanalysis.com, not Kenanga, gives a 52-week range of RM1.10-2.86 (Kenanga: RM1.09-2.84) and a 1.33% yield on RM0.02 of dividends paid in June 2026. Kenanga's tables show zero dividends for FY25A-27F. The two sources are not reconciled here. A search of permitted sources found no named-house call on this contract."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-11-30",
+   "row": "ARMADA",
+   "msg": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>'We like ARMADA due to' is not a pick declaration.</b> This board treats that investment-case wording as a rationale, not a pick (as on the AEON, FFB and KPJ rows), so the Kenanga Signal reads None stated. (2) <b>Three different share prices.</b> The cover shows RM0.295. The note's own peer table shows RM0.285, and today's digest oversold list shows RM0.300. stockanalysis.com, not Kenanga, gives a 27 November close of RM0.285. This row uses the cover price, so the target sits 5.1% below it (computed here); the peer table shows -1.8%. (3) <b>Continuity and market data.</b> The previous target of RM0.35 matches this board's 28 August row. stockanalysis.com gives a 52-week range of RM0.265-0.42 (Kenanga: RM0.28-0.42) and a 3.51% yield on RM0.01 of dividends. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8)."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-11-30",
+   "row": "AXIATA",
+   "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>Previous target left blank on purpose.</b> The note raises the target to RM1.55 'from RM1.50'. This board's last AXIATA row (1 September) shows RM1.95. The gap is explained by Kenanga's 25 November Company Update (AXIATA-261125-CU-Kenanga.pdf, read in this run), which cut the target to RM1.50 from RM1.95 after the edotco disposals. That note is not on this board. As on the 19 November TGUAN row, the previous-target field is left empty so the cross-date check does not report a contradiction that is not there. The sequence is RM1.95 (1 Sep), RM1.50 (25 Nov), RM1.55 today. (2) <b>The peer table is stale.</b> Page 6 still shows AXIATA at a RM1.95 target and 23.4% upside. The cover and the sum of parts both give RM1.55, 1.9% below the RM1.58 price (computed here). (3) <b>A beat on Kenanga's forecast, but a big one on consensus.</b> 9M underlying PATAMI was 86% of Kenanga's full-year forecast and 131% of consensus. Reported 9M PATAMI was only RM352m after a RM366m Link Net goodwill impairment (RM213m after minorities and tax). Kenanga says Link Net's remaining goodwill was not disclosed, so more write-downs are possible. (4) <b>Market data.</b> stockanalysis.com, not Kenanga, gives a 27 November close of RM1.58 (matching the cover), a 52-week range of RM1.54-2.72 (Kenanga: RM1.57-2.68) and a 6.96% yield on RM0.11 of dividends. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8)."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-11-30",
+   "row": "BIPORT",
+   "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>'We continue to like BIPORT' is not a pick declaration.</b> Under rules/signals.md &sect;2 'continue to favour/like' language is borderline and does not count, so the Kenanga Signal reads None stated. (2) <b>The fund loss is excluded from core profit but deducted from the target.</b> Kenanga estimates a RM147.9m fair-value loss on RM403.6m invested in two ARIM-managed unit trust funds, 195% of 9M core profit. It will be booked in 4QFY26 and could push BIPORT into a reported net loss for FY26, but Kenanga treats it as one-off in core profit while taking 32 sen a share off the target. (3) <b>Segment profit table does not add up.</b> In the results table, 3QFY26 segment profits of RM49.2m and RM3.4m are shown with a total of RM21.3m. The 9M figures are identical to 9M25 (RM137.8m, RM7.5m). They are not used here. (4) <b>Continuity and market data.</b> The previous target of RM7.00 matches this board's 24 August row. Kenanga says it has sole coverage, so no non-Kenanga search was run. stockanalysis.com, not Kenanga, shows a last close of RM5.20 dated 25 November (the stock trades thinly), a 52-week range of RM5.00-5.70 (matching Kenanga) and a 2.89% yield on RM0.15 of dividends."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-11-30",
+   "row": "D&O",
+   "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>Previous target left blank on purpose.</b> The note keeps the target at RM0.38. This board's last D&O row (27 August) shows RM0.44. Kenanga's own technology sector notes, read in this run, show the change: the 9 October 4Q26 strategy note still lists D&O at RM0.44, and the 23 November technology note (on this board) lists it at RM0.38. The note making the cut is not on this board. As on the 19 November TGUAN row, the previous-target field is empty so the cross-date check does not report a contradiction that is not there. (2) <b>'Above' is against Kenanga only.</b> The 9M core loss of RM9.5m was narrower than Kenanga expected but wider than consensus. This board records it as a beat because it measures results against Kenanga's forecast. (3) <b>Large gap between core and reported figures.</b> Core figures exclude RM69m of inventory impairments and assume a 5% tax rate; the 9M reported net loss was RM96.1m. The results table shows a 3Q core net profit of RM9.1m but a core EPS of -1.0 sen, which cannot both be right. Neither is used beyond what is quoted. (4) <b>Market data.</b> stockanalysis.com, not Kenanga, gives a 27 November close of RM0.365 (matching the cover) and a 52-week range of RM0.31-0.87 (Kenanga: RM0.32-0.84). It shows no dividend. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8)."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-11-30",
+   "row": "FFB",
+   "msg": "Two points of caution on this row, reported as printed rather than resolved. (1) <b>'We like FFB for' is not a pick declaration.</b> This board treats that investment-case wording as a rationale, not a pick (as on the 4 September FFB row), so the Kenanga Signal reads None stated. (2) <b>Continuity and market data.</b> The previous target of RM2.00 matches this board's 4 September row. The cut to RM1.96 comes with rolling the valuation to CY27F; the 28x PER is unchanged. stockanalysis.com, not Kenanga, gives a 27 November close of RM1.85 (matching the cover), a 52-week range of RM1.69-3.03 (matching Kenanga) and a 1.08% yield on RM0.02 of dividends. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8)."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-11-30",
+   "row": "IHH",
+   "msg": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>'We continue to like IHH' is not a pick declaration.</b> Under rules/signals.md &sect;2 'continue to favour/like' language is borderline and does not count, so the Kenanga Signal reads None stated. (2) <b>Small text slips.</b> The note writes '9HFY25' for 9MFY25 in the Greater China section, and gives India's 3Q EBITDA rise as '(17%)' without a sign. Its own table shows 9M Greater China losses of RM76m against RM134m, a 43% narrowing, which matches the cover. (3) <b>Continuity and market data.</b> The OUTPERFORM rating and RM9.10 target match this board's 23 September row. stockanalysis.com, not Kenanga, gives a 27 November close of RM7.90 (matching the cover), a 52-week range of RM7.54-9.58 (matching Kenanga) and a 1.39% yield on RM0.11 of dividends. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8)."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-11-30",
+   "row": "KIMLUN",
+   "msg": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>'We like KIMLUN as' is not a pick declaration.</b> This board treats that investment-case wording as a rationale, not a pick, so the Kenanga Signal reads None stated. (2) <b>Two order book figures.</b> The outlook gives a construction order book of RM3.70b at September 2026; the investment case says RM4.20b. The note also says it keeps an 'annual job win target' of RM1.0b, while management's FY27 target is RM800m. Neither discrepancy is resolved here; this row uses RM3.70b. (3) <b>Continuity and market data.</b> The RM1.50 target matches this board's 27 August row. It is 98.7% above RM0.755 (computed here). stockanalysis.com, not Kenanga, gives a 27 November close of RM0.755 (matching the cover), a 52-week range of RM0.73-1.40 (matching Kenanga) and a 5.30% yield on RM0.04 of dividends. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8)."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-11-30",
+   "row": "MALAKOF",
+   "msg": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>'We like MALAKOF for' is not a pick declaration.</b> This board treats that investment-case wording as a rationale, not a pick, so the Kenanga Signal reads None stated. (2) <b>The capacity-payment sentence does not add up.</b> The note says 9M capacity payments were RM340.0m (-25%), 'of which RM363.1m (-49%)' came from lower TBP payments. A part cannot exceed the whole, so neither figure is used here. (3) <b>First appearance and market data.</b> This is the first MALAKOF row on this board, so the previous target of RM0.99 is taken from the note and cannot be cross-checked. stockanalysis.com, not Kenanga, gives a 27 November close of RM0.77 (matching the cover), a 52-week range of RM0.73-0.96 (Kenanga: RM0.73-0.95) and a 2.23% yield on RM0.02 of dividends. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8)."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-11-30",
+   "row": "PETDAG",
+   "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>Misdated filename.</b> The PDF is filed as PETDAG-261127, but its pages are dated 30 November 2026, it is linked from today's bundle page and listed in today's digest, and it is not in the 27 November bundle. Like the MBMR precedent in rules/signals.md &sect;6, it is treated as a 30 November report. (2) <b>'We like PETDAG for' is not a pick declaration.</b> This board treats that wording as a rationale, so the Kenanga Signal reads None stated. (3) <b>Text slips.</b> The title says '1HFY26' and the text says '1HFY26 cumulative DPS to 68sen', but the results are 9M; the table shows 68 sen for 9M26. The summary reads 'We raise maintain earnings'; the forecasts section says 'Maintained'. The cover price is RM19.56, but the digest and Kenanga's ARMADA peer table show a 27 November close of RM19.40. (4) <b>Continuity and market data.</b> The RM21.60 target matches this board's 26 August row. stockanalysis.com, not Kenanga, gives a 27 November close of RM19.40 and a 52-week range of RM17.12-22.98 (Kenanga: RM17.34-22.50). Its dividend field shows 114.00 and a 587.63% yield, which is clearly wrong, so no yield is shown. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8)."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-11-30",
+   "row": "RHBBANK",
+   "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>Previous rating left blank on purpose.</b> The cover shows OUTPERFORM as unchanged. This board's last RHBBANK row (1 September) shows MARKET PERFORM. Kenanga's 2 November note (RHBBANK-261102-CU-Kenanga.pdf, read in this run) upgraded it to OUTPERFORM at an unchanged RM8.40. That note is not on this board, so the previous-rating field is left empty to avoid reporting a contradiction that is not there. The RM8.40 target matches the 1 September row. (2) <b>Text and table disagree on margins and coverage.</b> The text says 9M NIM was stable at 1.80% and fell 5bps QoQ to 1.77%. The results table shows a reported annualised NIM of 1.90% for 9M and 1.87% for 3Q. The text gives loan loss coverage including regulatory reserves as 116%; the table shows 127.7%. The text says 9M ROE was 10%; the table shows 9.8%. This row quotes the text and does not resolve these. (3) <b>Stale sidebar.</b> The cover sidebar shows the KLCI at 1,725.88, up 2.7% YTD, and the stock up 12.6% YTD. Every other note today shows the KLCI at 1,589.24, down 5.4% YTD. (4) <b>Market data.</b> stockanalysis.com, not Kenanga, gives a 27 November close of RM7.59 (matching the cover), a 52-week range of RM6.93-8.94 (Kenanga: RM6.50-8.88) and a 6.59% yield on RM0.50 of dividends. Today's digest shows RHBBANK as the top loser among large caps on 27 November, down 2.6%. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8)."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-11-30",
+   "row": "SUPERMX",
+   "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>A profit called 'within expectations' against a forecast loss.</b> Kenanga forecasts a FY27 net loss of RM35m (consensus: RM27m loss). The quarter made RM1.2m only because of a RM7.8m tax credit after a RM7.1m pre-tax loss. Kenanga calls it in line given erratic quarterly earnings and falling selling prices; this row records Kenanga's own judgement. (2) <b>The note contradicts itself on when prices peaked.</b> Page 1 says glove prices peaked in May; the outlook says 'after peaking in Sept'. It also says nitrile prices will fall to USD22 from USD26 per 1,000 pieces 'moving into 4QCY27', which may mean 4QCY26. Neither is resolved here. (3) <b>Stale sidebar.</b> The sidebar shows the KLCI at 1,570.98 (-6.5% YTD); other notes today show 1,589.24 (-5.4%). (4) <b>Continuity and market data.</b> The RM0.24 target matches this board's 27 August row and is 40.7% below RM0.405 (computed here). stockanalysis.com, not Kenanga, gives a 27 November close of RM0.405 (matching the cover) and a 52-week range of RM0.25-0.51 (matching Kenanga), with no dividend. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8)."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-11-30",
+   "row": "TENAGA",
+   "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>The Kenanga Signal rests on Kenanga's own words.</b> Page 1 says 'It remains our TOP PICK in the utilities space.' That is a pick declaration, so the row reads Positive. The investment case's 'We continue to like TENAGA' would not count on its own. (2) <b>The previous target is from a note not on this board.</b> The RM16.30 previous target matches this board's 21 September row. Kenanga's 27 November results note (TENAGA-261127-3Q26-RN-Kenanga.pdf, read in this run; not on this board) also kept RM16.30. The 27 November note uses a WACC of 6.7%; today's note says the 7.01% WACC is 'unchanged'. This row does not resolve the difference. (3) <b>One percentage is mislabelled.</b> The text gives Chinese developers 1.20GW 'or 15.1%' of signed capacity. The note's table shows 12.4% of capacity; 15.1% is their share of projects (11 of 73). The table also totals 9.69GW against 9.70GW in the text. (4) <b>Market data.</b> stockanalysis.com, not Kenanga, gives a 27 November close of RM12.50 (matching the cover), a 52-week range of RM12.08-14.90 (Kenanga: RM12.42-14.82) and a 4.24% yield on RM0.53 of dividends."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-11-30",
+   "row": "TIMECOM",
+   "msg": "Two points of caution on this row, reported as printed rather than resolved. (1) <b>No pick language.</b> The investment case says Kenanga 'maintain[s] an optimistic outlook'. That is not a pick declaration, so the Kenanga Signal reads None stated. (2) <b>Continuity and market data.</b> The OUTPERFORM rating and RM7.26 target match this board's 28 August row and the AXIATA peer table today. The target is 31.0% above RM5.54. stockanalysis.com, not Kenanga, gives a 27 November close of RM5.54 (matching the cover), a 52-week range of RM4.87-6.46 (Kenanga: RM4.77-6.41) and an 8.79% trailing yield on RM0.49 of dividends; Kenanga's FY26F yield is 6.0% on its 33.5 sen dividend forecast. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8)."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-11-30",
+   "row": "MY PPI (Oct26)",
+   "msg": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>The 2026 forecast implies high PPI for the rest of the year.</b> PPI averaged 6.3% in January-October. Kenanga's 7.4% full-year forecast would need November and December to average roughly 13% (computed here, assuming simple monthly averaging), close to October's 14.0%. That sits a little awkwardly with Kenanga's view that PPI may have peaked; the note does not reconcile the two. (2) <b>Digest headline.</b> Today's digest prints the macro headline 'Hits record 14.0%...' without its subject; it refers to Malaysia's PPI. (3) <b>Charts.</b> Graphs 1-2 were read for titles only, and no figure here comes from them. This is an Economic Viewpoint and carries no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
   }
  ],
  "verdict": "PASS"

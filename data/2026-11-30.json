@@ -1,0 +1,588 @@
+{
+ "date": "2026-11-30",
+ "schema": 1,
+ "daily": {
+  "klci": 1589.24,
+  "chg": 18.26,
+  "pct": 1.16,
+  "inst": 66.4,
+  "instPct": 40.3,
+  "retail": -157.2,
+  "retailPct": 26.6,
+  "foreign": 90.8,
+  "foreignPct": 33.1,
+  "ideas": "Results Note: AXIATA, ARMADA, BIPORT, D&O, FFB, IHH, KIMLUN, MALAKOF, PETDAG, RHBBANK, SUPERMX, TIMECOM; Company Update: TENAGA; Economic Viewpoint: MY PPI; Weekly Technical Review: DJIA, KLCI",
+  "news": [
+   {
+    "h": "Sarawak Oil Palms’ 3Q profit climbs 15.0%, declares eight sen dividend",
+    "body": "Sarawak Oil Palms Bhd posted a 14.8% year-on-year rise in third-quarter net profit, helped by higher selling prices and sales volume and better fresh fruit bunch yield. (The Edge Malaysia)",
+    "takeaways": [
+     "The digest headline says 15.0%; its body text says 14.8%. Both are shown as printed.",
+     "3QFY2026 net profit (quarter to 30 September 2026) rose to RM127.4m from RM111.0m.",
+     "Revenue rose 29.3% to RM1.7b from RM1.3b, on higher selling prices, higher sales volume and better fresh fruit bunch yield.",
+     "A second interim dividend of eight sen, the same as a year earlier, is payable on 30 December, taking FY2026 dividends declared so far to 13 sen.",
+     "This board holds no Kenanga coverage of Sarawak Oil Palms today. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "MTT Shipping logs RM117.0m net profit in 3Q",
+    "body": "MTT Shipping and Logistics Bhd posted a net profit of RM117.7m on revenue of RM369.7m for the third quarter ended 30 September 2026. (The Edge Malaysia)",
+    "takeaways": [
+     "The digest headline says RM117.0m; its body text says RM117.7m. Both are shown as printed.",
+     "3QFY2026 revenue was RM369.7m.",
+     "There are no year-earlier comparisons: the container liner operator listed on the Main Market in April and this is its fourth interim report since.",
+     "Quarter on quarter, net profit rose 24.5% from RM94.5m and revenue rose 2.6% from RM360.4m, helped by higher charter hire revenue.",
+     "This board holds no Kenanga coverage of MTT Shipping. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Spritzer's quarterly profit hits new high, driven by stronger bottled water sales at higher prices",
+    "body": "Spritzer Bhd posted a record quarterly net profit, with third-quarter earnings up 50.2% to RM35.5m from RM23.6m, as it sold more bottled water at higher prices. (The Edge Malaysia)",
+    "takeaways": [
+     "3QFY2026 net profit rose 50.2% to RM35.5m from RM23.6m, a record for a single quarter.",
+     "Revenue rose 18.5% to RM201.4m from RM169.9m.",
+     "Bottled water and related products rose 19.0% to RM193.6m from RM162.1m.",
+     "Packaging materials sales rose 2.0% to 5.9m from RM5.8m (the digest omits the currency on the first figure).",
+     "This board holds no Kenanga coverage of Spritzer. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Exsim Hospitality kicks off FY2027 with 63.0% jump in 1Q net profit",
+    "body": "Exsim Hospitality Bhd reported a 62.7% year-on-year rise in net profit for the first quarter ended 30 September 2026, on stronger fit-out and hospitality management contributions. (The Edge Malaysia)",
+    "takeaways": [
+     "The digest headline says 63.0%; its body text says 62.7%. Both are shown as printed.",
+     "1QFY2027 net profit rose to RM13.3m from RM8.2m.",
+     "Earnings per share fell to 0.57 sen from 0.88 sen despite the higher profit. The digest does not explain why.",
+     "Revenue more than tripled to RM170.5m from RM53.3m, led by the fit-out business and hospitality management.",
+     "No dividend was declared for the quarter. This board holds no Kenanga coverage of Exsim Hospitality. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Scicom posts record quarterly earnings as revenue surpasses RM100.0m",
+    "body": "Scicom (MSC) Bhd's quarterly net profit and revenue hit record highs on higher transaction volumes from existing contracts and newly secured outsourcing projects. (The Edge Malaysia)",
+    "takeaways": [
+     "1QFY2027 net profit rose 23.2% to RM15.2m from RM12.3m.",
+     "Revenue rose 41.4% to RM100.6m from RM71.1m, both records.",
+     "Quarter on quarter, net profit rose about 20.5% and revenue 27.3%.",
+     "Growth came from higher transaction volumes on existing contracts and newly secured outsourcing projects.",
+     "A first interim dividend of three sen (RM10.7m), unchanged from a year earlier, is payable on 30 December. This board holds no Kenanga coverage of Scicom. Digest context only; sourced to The Edge Malaysia."
+    ]
+   }
+  ],
+  "macro": [
+   {
+    "h": "CPTPP to start talks on accession of UAE, Indonesia, Philippines",
+    "region": "Global",
+    "body": "Members of the CPTPP Pacific Rim trade bloc have agreed to start accession negotiations with the United Arab Emirates, Indonesia and the Philippines, Vietnam's deputy trade minister said on Friday. (The Edge Malaysia)",
+    "takeaways": [
+     "CPTPP members agreed to start accession talks with three applicants.",
+     "The three are the United Arab Emirates, Indonesia and the Philippines.",
+     "The source is Vietnam's deputy trade minister, speaking on Friday, 27 November.",
+     "The digest gives no timetable for the talks.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Vietnam expects to sign US trade deal to limit tariff hit",
+    "region": "Global",
+    "body": "Vietnam expects to sign a trade deal with the US that will result in a significantly lower final tariff rate as the two countries inch closer to a reciprocal trade agreement. (The Edge Malaysia)",
+    "takeaways": [
+     "Vietnam expects to sign a trade deal with the US.",
+     "It expects the deal to bring a significantly lower final tariff rate.",
+     "The two countries are described as moving closer to a reciprocal trade agreement.",
+     "The digest gives no tariff figures or signing date.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Hits record 14.0%; may have peaked, but costs still to pass through",
+    "region": "Malaysia",
+    "body": "Malaysia's Producer Price Index accelerated to 14.0% in October (Sep: 12.0%), the highest on record, as energy costs rose across the production chain. Kenanga keeps its 2026 PPI forecast at 7.4% (2025: -2.0%) and expects 5.1% in 2027. (Kenanga Today digest; see the Economic Viewpoint row)",
+    "takeaways": [
+     "October PPI rose 14.0% YoY, up from 12.0% in September and the highest on record.",
+     "Kenanga attributes it to energy costs rising across the production chain.",
+     "Kenanga keeps its 2026 PPI forecast at 7.4% (2025: -2.0%).",
+     "It expects 5.1% in 2027.",
+     "The digest headline omits its subject; it refers to Malaysia's PPI. Full detail is on today's Economic Viewpoint row."
+    ]
+   },
+   {
+    "h": "JS-SEZ master plan launch pushed to early 2027 as Malaysia, Singapore finalise details",
+    "region": "Malaysia",
+    "body": "The launch of the Johor-Singapore Special Economic Zone (JS-SEZ) master plan has been pushed to early 2027, with Malaysia and Singapore still in the final stages of coordination. (The Edge Malaysia)",
+    "takeaways": [
+     "The JS-SEZ master plan launch has moved to early 2027.",
+     "Malaysia and Singapore are still in the final stages of coordination.",
+     "The digest notes a 2027 launch would be more than two years after the deal was formalised.",
+     "The digest gives no reason beyond coordination.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Moody's upgrades Vietnam's sovereign rating on governance reforms, economic shift",
+    "region": "Asia Pacific",
+    "body": "Moody's upgraded Vietnam's sovereign credit rating to 'Ba1' from 'Ba2' on Friday, citing improvements in institutional quality and the country's shift towards higher-value growth. (The Edge Malaysia)",
+    "takeaways": [
+     "Moody's raised Vietnam's sovereign rating to Ba1 from Ba2.",
+     "The upgrade was announced on Friday, 27 November.",
+     "Moody's cited better institutional quality.",
+     "It also cited Vietnam's shift towards higher-value growth.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Thailand's October exports rise 27.5% on year, highest in five years",
+    "region": "Asia Pacific",
+    "body": "Thailand's customs-cleared exports rose 27.5% in October from a year earlier, the highest rate in five years, the commerce ministry said on Friday. (The Edge Malaysia)",
+    "takeaways": [
+     "Thai customs-cleared exports rose 27.5% YoY in October.",
+     "That is the fastest rate in five years.",
+     "The figure came from the commerce ministry on Friday, 27 November.",
+     "The digest gives no breakdown by product or market.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "US goods trade deficit widens sharply in October",
+    "region": "Americas",
+    "body": "The US trade deficit in goods widened sharply in October as an AI infrastructure buildout continued to draw in imports at a rapid clip, potentially putting trade on course to again subtract from economic growth in the fourth quarter. (The Edge Malaysia)",
+    "takeaways": [
+     "The US goods trade deficit widened sharply in October.",
+     "Imports for the AI infrastructure buildout kept rising quickly.",
+     "Trade may again subtract from US growth in the fourth quarter.",
+     "The digest gives no deficit figure.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Swiss back easier arms exports in latest neutrality shift",
+    "region": "Europe",
+    "body": "Swiss voters are on track to back an easing of weapons-export restrictions, a win for the country's arms manufacturers, who argued that broader access to foreign markets was essential to keep production in Switzerland. (The Edge Malaysia)",
+    "takeaways": [
+     "Swiss voters were on track to approve easier weapons-export rules.",
+     "The digest frames it as a shift in Swiss neutrality.",
+     "Arms makers argued wider foreign market access was needed to keep production in Switzerland.",
+     "The digest reports a projected result, not a final count.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   }
+  ],
+  "src": "https://www.kenanga.com.my/wp-content/uploads/2026/11/Kenanga-Today-261130-Kenanga.pdf"
+ },
+ "reports": [
+  {
+   "verified": true,
+   "result": "miss",
+   "conviction": null,
+   "prevRating": "MP",
+   "prevTp": 0.35,
+   "ticker": "ARMADA",
+   "name": "Bumi Armada Berhad",
+   "type": "Results Note",
+   "rating": "MP",
+   "tp": 0.28,
+   "price": 0.295,
+   "divYield": 3.51,
+   "high52": 0.42,
+   "low52": 0.265,
+   "mktSrc": "https://stockanalysis.com/quote/klse/ARMADA/",
+   "flag": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>'We like ARMADA due to' is not a pick declaration.</b> This board treats that investment-case wording as a rationale, not a pick (as on the AEON, FFB and KPJ rows), so the Kenanga Signal reads None stated. (2) <b>Three different share prices.</b> The cover shows RM0.295. The note's own peer table shows RM0.285, and today's digest oversold list shows RM0.300. stockanalysis.com, not Kenanga, gives a 27 November close of RM0.285. This row uses the cover price, so the target sits 5.1% below it (computed here); the peer table shows -1.8%. (3) <b>Continuity and market data.</b> The previous target of RM0.35 matches this board's 28 August row. stockanalysis.com gives a 52-week range of RM0.265-0.42 (Kenanga: RM0.28-0.42) and a 3.51% yield on RM0.01 of dividends. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8).",
+   "catalyst": "Bumi Armada's <b>9MFY26 core net profit of RM186.5m (-50% YoY) missed</b> at 66% of Kenanga's and 67% of consensus full-year forecasts, as <b>FPSO Kraken</b> kept suffering downtime. Kenanga <b>cuts FY26/27F earnings by 14%</b> and its <b>SoP target to RM0.28 from RM0.35</b>, and keeps <b>MARKET PERFORM</b>.",
+   "quote": "FPSO Kraken is expected to remain inconsistent with its uptime while we have not factored in any potential new FPSO wins yet (Brazil potential).",
+   "summary": [
+    "The call. Kenanga keeps MARKET PERFORM and cuts its sum-of-parts target to RM0.28 from RM0.35, which includes a 5% ESG discount. It cites Kraken's uneven uptime and possible cash calls if Indonesian upstream projects reach final investment decision.",
+    "The result. 9MFY26 core net profit was RM186.5m, after stripping out RM13.9m of management fee income charged to a joint venture. That was 66% of Kenanga's and 67% of consensus forecasts. No dividend was declared.",
+    "Why it fell. 9M revenue fell 21% to RM978.4m because Kraken has been on a contract extension since April 2025 and earned less, while cost of sales barely moved, so core profit halved. Quarter on quarter, revenue was flat at RM336.6m but core profit rose 27% to RM82.0m on bigger joint-venture contributions.",
+    "Forecasts and valuation. Kenanga cuts FY26 and FY27 earnings by 14% for lower Kraken uptime, as the downtime keeps recurring. In the sum of parts, Kraken is now valued at RM286.0m on a DCF at an 11.0% discount rate, against 7.6% for the other vessels.",
+    "Outlook. Kenanga expects debt to fall further by end-FY27, leaving room for buybacks and dividends, but keeps its dividend forecast unchanged (2.0 sen for FY26-27F) because of possible Indonesian capex. It gives no credit for new contracts, though it notes Petrobras plans up to six FPSO jobs by 2030. It warns earnings will fall again when FPSO Olombendo goes onto extension from 2030 unless new work is won."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/11/ARMADA-261130-3Q26-RN-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": "beat",
+   "conviction": null,
+   "prevRating": "MP",
+   "prevTp": null,
+   "ticker": "AXIATA",
+   "name": "Axiata Group Berhad",
+   "type": "Results Note",
+   "rating": "MP",
+   "tp": 1.55,
+   "price": 1.58,
+   "divYield": 6.96,
+   "high52": 2.72,
+   "low52": 1.54,
+   "mktSrc": "https://stockanalysis.com/quote/klse/AXIATA/",
+   "flag": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>Previous target left blank on purpose.</b> The note raises the target to RM1.55 'from RM1.50'. This board's last AXIATA row (1 September) shows RM1.95. The gap is explained by Kenanga's 25 November Company Update (AXIATA-261125-CU-Kenanga.pdf, read in this run), which cut the target to RM1.50 from RM1.95 after the edotco disposals. That note is not on this board. As on the 19 November TGUAN row, the previous-target field is left empty so the cross-date check does not report a contradiction that is not there. The sequence is RM1.95 (1 Sep), RM1.50 (25 Nov), RM1.55 today. (2) <b>The peer table is stale.</b> Page 6 still shows AXIATA at a RM1.95 target and 23.4% upside. The cover and the sum of parts both give RM1.55, 1.9% below the RM1.58 price (computed here). (3) <b>A beat on Kenanga's forecast, but a big one on consensus.</b> 9M underlying PATAMI was 86% of Kenanga's full-year forecast and 131% of consensus. Reported 9M PATAMI was only RM352m after a RM366m Link Net goodwill impairment (RM213m after minorities and tax). Kenanga says Link Net's remaining goodwill was not disclosed, so more write-downs are possible. (4) <b>Market data.</b> stockanalysis.com, not Kenanga, gives a 27 November close of RM1.58 (matching the cover), a 52-week range of RM1.54-2.72 (Kenanga: RM1.57-2.68) and a 6.96% yield on RM0.11 of dividends. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8).",
+   "catalyst": "Axiata's <b>9MFY26 underlying PATAMI more than tripled to RM1.03b</b>, <b>above expectations</b> at 86% of Kenanga's forecast and 131% of consensus, on <b>XLSmart merger savings</b>. A <b>RM366m Link Net goodwill impairment</b> cut reported PATAMI to RM352m. Kenanga <b>raises FY26F/27F by 11%/8%</b>, lifts its target to <b>RM1.55 from RM1.50</b>, and keeps <b>MARKET PERFORM</b>.",
+   "quote": "However, a RM366m goodwill impairment on Link Net weighed on reported earnings – highlighting its exposure to Indonesia’s macroeconomic uncertainties and the risk of further write-downs.",
+   "summary": [
+    "The call. Kenanga keeps MARKET PERFORM and raises its sum-of-parts target to RM1.55 from RM1.50, after a 30% holding-company discount and no ESG adjustment on a 3-star rating. It says a re-rating would need earnings-accretive acquisitions in more stable markets.",
+    "The result. 9MFY26 constant-currency underlying PATAMI rose to RM1.03b from RM338m. Kenanga puts the beat down mainly to XLSmart; revenue and EBITDA were in line at 76% and 73% of its forecasts. Revenue grew 9.3% in constant currency, with every operating company growing except Link Net (-14.0%).",
+    "XLSmart and the other drivers. XLSmart booked USD294m of gross merger savings so far this year, raised its full-year target to above USD300m and lifted ARPU 22.1% YoY in 3Q. Dialog, Robi and CDB also improved, Boost's loss narrowed to RM45m from RM134m, and finance costs fell 15.8% on lower holding-company debt.",
+    "Link Net and the balance sheet. The RM366m impairment reflects a higher discount rate for Indonesian risk, though it was smaller than the RM543m charge in 9MFY25. Net debt/EBITDA improved to 2.49x from 2.63x, helped by buying back euro notes at a 27.4% discount (RM92m gain). Dividends received from operating companies and joint ventures were RM1.1b (9MFY25: RM1.2b).",
+    "Forecasts and view. Kenanga raises FY26F and FY27F earnings by 11% and 8% for bigger XLSmart savings. It likes the 33% CDB stake and the deleveraging from the edotco disposals, which support at least 10% annual dividend growth. It expects near-term upside to be capped by dilution from those disposals, continued Link Net and Boost losses, and weaker currencies against the ringgit."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/11/AXIATA-261130-3QFY26-RN-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": "miss",
+   "conviction": null,
+   "prevRating": "OP",
+   "prevTp": 7.0,
+   "ticker": "BIPORT",
+   "name": "Bintulu Port Holdings Berhad",
+   "type": "Results Note",
+   "rating": "OP",
+   "tp": 6.0,
+   "price": 5.2,
+   "divYield": 2.89,
+   "high52": 5.7,
+   "low52": 5.0,
+   "mktSrc": "https://stockanalysis.com/quote/klse/BIPORT/",
+   "flag": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>'We continue to like BIPORT' is not a pick declaration.</b> Under rules/signals.md &sect;2 'continue to favour/like' language is borderline and does not count, so the Kenanga Signal reads None stated. (2) <b>The fund loss is excluded from core profit but deducted from the target.</b> Kenanga estimates a RM147.9m fair-value loss on RM403.6m invested in two ARIM-managed unit trust funds, 195% of 9M core profit. It will be booked in 4QFY26 and could push BIPORT into a reported net loss for FY26, but Kenanga treats it as one-off in core profit while taking 32 sen a share off the target. (3) <b>Segment profit table does not add up.</b> In the results table, 3QFY26 segment profits of RM49.2m and RM3.4m are shown with a total of RM21.3m. The 9M figures are identical to 9M25 (RM137.8m, RM7.5m). They are not used here. (4) <b>Continuity and market data.</b> The previous target of RM7.00 matches this board's 24 August row. Kenanga says it has sole coverage, so no non-Kenanga search was run. stockanalysis.com, not Kenanga, shows a last close of RM5.20 dated 25 November (the stock trades thinly), a 52-week range of RM5.00-5.70 (matching Kenanga) and a 2.89% yield on RM0.15 of dividends.",
+   "catalyst": "Bintulu Port's <b>9MFY26 core net profit fell 19% YoY</b> and <b>missed</b> at 56% of Kenanga's forecast, on higher repair, fuel and staff costs. It also faces an estimated <b>RM147.9m fair-value loss on ARIM-managed funds</b>. Kenanga <b>cuts FY26-27F by 21-22%</b>, <b>pushes its expected port tariff hike back to 2030</b>, and cuts its target to <b>RM6.00 from RM7.00</b>, but keeps <b>OUTPERFORM</b>.",
+   "quote": "Its estimated RM147.9m fair value loss from ARIM-managed unit trust funds could plunge it into a reported net loss in FY26 (but will be recognised as a non-core item).",
+   "summary": [
+    "The call. Kenanga keeps OUTPERFORM but cuts its sum-of-parts target 14% to RM6.00 from RM7.00, 15.4% above RM5.20 (computed here). The cut reflects lower forecasts, a port tariff hike now assumed in 2030 rather than 2027, and a 32 sen a share deduction for the fund loss. WACC (5.5%) and terminal growth (2%) are unchanged, with no ESG adjustment.",
+    "The result. 9MFY26 core net profit fell 19% to RM76.0m, 56% of Kenanga's forecast, even though revenue rose 9% to RM653.9m. EBIT margin fell to 18.7% from 24.9% on higher repair and maintenance, fuel and staff costs and lower non-operating income. A third interim dividend of 4 sen brings 9M to 10 sen, unchanged.",
+    "Volumes. LNG cargo volume rose 16% and non-LNG cargo 4% over nine months. Bintulu Port revenue rose 9% and Samalaju Industrial Port 6%, the latter helped by PMETAL and OMH. In 3Q, core profit fell 47% QoQ to RM15.9m as EBIT margin fell to 12.4% from 19.8%.",
+    "The fund exposure. BIPORT holds RM403.6m in two ARIM-managed unit trust funds with an estimated valuation loss of RM147.9m. Kenanga says the loss will be booked in 4QFY26 even without redeeming, assumes no recovery, and lists further deterioration as a risk.",
+    "Tariff timing and outlook. Kenanga thinks Sarawak's government, now the regulator through Bintulu Port Authority (Sarawak), will move cautiously before the general election and needs support from PETRONAS, whose LNG work is over half of revenue. The new port tenure runs to August 2056, though the concession agreement is still pending. Kenanga expects costs to stay high through FY27."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/11/BIPORT-261130-3Q26-RN-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": "beat",
+   "conviction": null,
+   "prevRating": "MP",
+   "prevTp": null,
+   "ticker": "D&O",
+   "name": "D&O Green Technologies Berhad",
+   "type": "Results Note",
+   "rating": "MP",
+   "tp": 0.38,
+   "price": 0.365,
+   "divYield": null,
+   "high52": 0.87,
+   "low52": 0.31,
+   "mktSrc": "https://stockanalysis.com/quote/klse/D%26O/",
+   "flag": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>Previous target left blank on purpose.</b> The note keeps the target at RM0.38. This board's last D&O row (27 August) shows RM0.44. Kenanga's own technology sector notes, read in this run, show the change: the 9 October 4Q26 strategy note still lists D&O at RM0.44, and the 23 November technology note (on this board) lists it at RM0.38. The note making the cut is not on this board. As on the 19 November TGUAN row, the previous-target field is empty so the cross-date check does not report a contradiction that is not there. (2) <b>'Above' is against Kenanga only.</b> The 9M core loss of RM9.5m was narrower than Kenanga expected but wider than consensus. This board records it as a beat because it measures results against Kenanga's forecast. (3) <b>Large gap between core and reported figures.</b> Core figures exclude RM69m of inventory impairments and assume a 5% tax rate; the 9M reported net loss was RM96.1m. The results table shows a 3Q core net profit of RM9.1m but a core EPS of -1.0 sen, which cannot both be right. Neither is used beyond what is quoted. (4) <b>Market data.</b> stockanalysis.com, not Kenanga, gives a 27 November close of RM0.365 (matching the cover) and a 52-week range of RM0.31-0.87 (Kenanga: RM0.32-0.84). It shows no dividend. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8).",
+   "catalyst": "D&O's <b>9MFY26 core net loss of RM9.5m</b> was <b>narrower than Kenanga expected</b> but wider than consensus. Gross margin recovered to <b>16.1% in 3Q from 4.9% in 1Q</b> under its Reset & Remodel programme. Kenanga keeps forecasts pending a results briefing, and keeps <b>MARKET PERFORM and RM0.38</b>.",
+   "quote": "Encouragingly, GP margin recovered to 16.1% in 3QFY26 from 4.9% in 1QFY26, underscoring the progress of its Reset & Remodel programme.",
+   "summary": [
+    "The call. Kenanga keeps MARKET PERFORM and its RM0.38 target, 19x FY27F PER, which it says is 1 standard deviation below the 5-year mean. That is 4.1% above RM0.365. Forecasts are unchanged until the results briefing, and there is no ESG adjustment.",
+    "The result. 9MFY26 revenue fell 3.4% to RM716m on weaker global car demand; Kenanga cites global and China car sales down about 5% and 4.5%. Gross margin fell 4.2 points to 12.1%, mostly from low utilisation in 1Q. The reported net loss narrowed to RM96m from RM168m on smaller inventory impairments.",
+    "The quarter. 3QFY26 revenue rose 12% QoQ to RM259m and gross profit 23% to RM42m, with margin up to 16.1% from 14.6%, on higher utilisation, better efficiency and lower production costs. Inventory adjustments of RM25m (2Q: RM29m) kept it loss-making, though the net loss narrowed to RM12m from RM26m.",
+    "Outlook. Kenanga cites S&P Global Mobility's forecast of a 2.7% fall in global light vehicle sales in 2026, with Europe and India holding up. It flags BMW's Neue Klasse iX3, with over 100,000 European orders, as a possible opportunity for D&O.",
+    "Risks. Kenanga names a sharp fall in car demand, especially for EVs, a slowdown in smart LEDs, and a general global slowdown. Its forecasts show a FY26 core loss of RM21m turning to a FY27 profit of RM32m."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/11/DO-261130-3Q26-RN-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": "miss",
+   "conviction": null,
+   "prevRating": "MP",
+   "prevTp": 2.0,
+   "ticker": "FFB",
+   "name": "Farm Fresh Berhad",
+   "type": "Results Note",
+   "rating": "MP",
+   "tp": 1.96,
+   "price": 1.85,
+   "divYield": 1.08,
+   "high52": 3.03,
+   "low52": 1.69,
+   "mktSrc": "https://stockanalysis.com/quote/klse/FFB/",
+   "flag": "Two points of caution on this row, reported as printed rather than resolved. (1) <b>'We like FFB for' is not a pick declaration.</b> This board treats that investment-case wording as a rationale, not a pick (as on the 4 September FFB row), so the Kenanga Signal reads None stated. (2) <b>Continuity and market data.</b> The previous target of RM2.00 matches this board's 4 September row. The cut to RM1.96 comes with rolling the valuation to CY27F; the 28x PER is unchanged. stockanalysis.com, not Kenanga, gives a 27 November close of RM1.85 (matching the cover), a 52-week range of RM1.69-3.03 (matching Kenanga) and a 1.08% yield on RM0.02 of dividends. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8).",
+   "catalyst": "Farm Fresh's <b>1HFY27 core net profit of RM55.1m (-19% YoY) missed</b> at 39% of Kenanga's and 40% of consensus forecasts, as fuel, packaging and distribution costs stayed high. With <b>Cambodia and Enstek delayed again</b>, Kenanga <b>cuts FY27-28F by 18-14%</b> and its target to <b>RM1.96 from RM2.00</b>, keeping <b>MARKET PERFORM</b>.",
+   "quote": "With multiple growth initiatives nearing commercialization but requiring time to scale, we expect meaningful earnings recovery to take longer time to materialize.",
+   "summary": [
+    "The call. Kenanga keeps MARKET PERFORM and trims its target to RM1.96 from RM2.00, 28x CY27F PER (previously FY27F), against a peer average of 29x. That is 5.9% above RM1.85. There is no ESG adjustment on a 3.5-star rating.",
+    "The result. 1HFY27 revenue rose 15% to RM637.0m on mini-market, e-commerce and HORECA sales, Cambodia and the Philippines, new products and about RM2m from Amelia ice cream. Gross margin fell 2.5 points to 30.9%; fuel and plastic bottles added RM7.3m in costs. Core profit fell 19%, also on distribution, staff and sukuk finance costs. No dividend was declared.",
+    "The quarter. 2QFY27 revenue rose 8% QoQ on school milk, Amelia and price rises of about 3% in Malaysia and 10% in Singapore on some bottled products. Gross margin rose 0.8 points to 31.3%, helped by early LNG savings at Muadzam Shah, and core profit rose 6% to RM28.3m.",
+    "Delays. Cambodia commercial sales are now targeted for January 2027 (previously October 2026), pending product registration. The Enstek plant is now expected in the next two to three months (previously October 2026) after slow approvals; power was only secured in October. Enstek adds RM350k-400k a month of depreciation.",
+    "Costs and growth. The LNG switch saves about RM400k a month, milk powder and currency are largely hedged to mid-2027, and the June 2027 minimum wage rise adds an estimated RM2.3m-2.4m a year. Growth plans include 2,800 newly arrived cows, the Vocanic 8.0 water brand from January 2027, Amelia's Taluwang assets in Sabah, and better utilisation in the Philippines."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/11/FFB-261130-2Q27-RN-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": "inline",
+   "conviction": null,
+   "prevRating": "OP",
+   "prevTp": 9.1,
+   "ticker": "IHH",
+   "name": "IHH Healthcare Berhad",
+   "type": "Results Note",
+   "rating": "OP",
+   "tp": 9.1,
+   "price": 7.9,
+   "divYield": 1.39,
+   "high52": 9.58,
+   "low52": 7.54,
+   "mktSrc": "https://stockanalysis.com/quote/klse/IHH/",
+   "flag": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>'We continue to like IHH' is not a pick declaration.</b> Under rules/signals.md &sect;2 'continue to favour/like' language is borderline and does not count, so the Kenanga Signal reads None stated. (2) <b>Small text slips.</b> The note writes '9HFY25' for 9MFY25 in the Greater China section, and gives India's 3Q EBITDA rise as '(17%)' without a sign. Its own table shows 9M Greater China losses of RM76m against RM134m, a 43% narrowing, which matches the cover. (3) <b>Continuity and market data.</b> The OUTPERFORM rating and RM9.10 target match this board's 23 September row. stockanalysis.com, not Kenanga, gives a 27 November close of RM7.90 (matching the cover), a 52-week range of RM7.54-9.58 (matching Kenanga) and a 1.39% yield on RM0.11 of dividends. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8).",
+   "catalyst": "IHH's <b>9MFY26 core net profit rose 22% to RM1,594m</b>, <b>in line</b> at 73% of Kenanga's forecast (70% of consensus). Singapore occupancy kept recovering, Malaysia's reached 69%, and <b>Greater China losses narrowed 43%</b>. Kenanga keeps forecasts, its <b>RM9.10 sum-of-parts target and OUTPERFORM</b>.",
+   "quote": "We view Greater China as a key re-rating catalyst, with losses narrowed by 43% in 9MFY26.",
+   "summary": [
+    "The call. Kenanga keeps OUTPERFORM, its forecasts and its RM9.10 sum-of-parts target, 15.2% above RM7.90 (computed here), with no ESG adjustment. It cites pricing power, recovering patient numbers and IHH's position across Malaysia, Singapore, Türkiye and Greater China.",
+    "The result. 9MFY26 revenue rose 8% and EBITDA 11%, mainly on higher revenue per inpatient in Malaysia (+12%), India (+6%) and Türkiye and Europe (+25%). Core net profit rose 22% to RM1,594m. No dividend was declared, as expected.",
+    "The quarter. 3QFY26 constant-currency revenue rose 5% QoQ and EBITDA 3%. Singapore occupancy rose to 52% (2Q: 51%; 1Q: 49%) with a 29% EBITDA margin, and Malaysia reached 69%, its highest since late 2024. Core net profit eased 0.5% to RM566m.",
+    "Strategy by market. In Singapore, IHH is using insurer tie-ups, outpatient centres and single-bed upgrades to defend margins. In Malaysia it is growing day care and medical tourism, including the 600-bed Island Hospital, ahead of DRG reimbursement from January 2027. In India, Fortis now runs five of six Gleneagles hospitals, with a 22-25% EBITDA margin target; India's 3Q margin was 19%.",
+    "Greater China and legal matters. Greater China's 9M loss narrowed to RM76m from RM134m, and Gleneagles Hong Kong has been profitable for nine months in a row. Kenanga notes that the Delhi High Court has ordered a forensic audit into Fortis's past ownership, but that the order imposes no liability on IHH or Fortis. Türkiye and Europe EBITDA rose 29% in 9M, and IHH expects a strong 4Q there."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/11/IHH-261130-3Q26-RN-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": "inline",
+   "conviction": null,
+   "prevRating": "OP",
+   "prevTp": 1.5,
+   "ticker": "KIMLUN",
+   "name": "Kimlun Corporation Berhad",
+   "type": "Results Note",
+   "rating": "OP",
+   "tp": 1.5,
+   "price": 0.755,
+   "divYield": 5.3,
+   "high52": 1.4,
+   "low52": 0.73,
+   "mktSrc": "https://stockanalysis.com/quote/klse/KIMLUN/",
+   "flag": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>'We like KIMLUN as' is not a pick declaration.</b> This board treats that investment-case wording as a rationale, not a pick, so the Kenanga Signal reads None stated. (2) <b>Two order book figures.</b> The outlook gives a construction order book of RM3.70b at September 2026; the investment case says RM4.20b. The note also says it keeps an 'annual job win target' of RM1.0b, while management's FY27 target is RM800m. Neither discrepancy is resolved here; this row uses RM3.70b. (3) <b>Continuity and market data.</b> The RM1.50 target matches this board's 27 August row. It is 98.7% above RM0.755 (computed here). stockanalysis.com, not Kenanga, gives a 27 November close of RM0.755 (matching the cover), a 52-week range of RM0.73-1.40 (matching Kenanga) and a 5.30% yield on RM0.04 of dividends. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8).",
+   "catalyst": "Kimlun's <b>9MFY26 core profit of RM54.4m (-18% YoY)</b> was <b>in line</b> at 67% of Kenanga's and 66% of consensus forecasts, with a stronger 4Q expected as cost pressures ease. Kenanga keeps forecasts, <b>OUTPERFORM and its RM1.50 target</b>, noting the stock trades at 3.3x FY27 PER with a yield above 5%.",
+   "quote": "We expect 4QFY26 earnings to improve as cost pressures abate with stabilizing Middle East geopolitics.",
+   "summary": [
+    "The call. Kenanga keeps OUTPERFORM and its RM1.50 sum-of-parts target, which values construction at 12x PER, a discount to the 22x used for large contractors, and property at a 40% RNAV discount. There is no ESG adjustment.",
+    "The result. 9MFY26 core profit fell 18% to RM54.4m even as revenue rose 9% to RM1.49b. Construction earnings fell 8% on raw material and fuel costs, property fell 24% against a high base from Pinegate Residency Phase 1, and manufacturing and trading fell 24% on lower volumes and a weaker Singapore dollar. No dividend was declared; Kimlun usually pays once, in 4Q.",
+    "The quarter. 3QFY26 core profit fell 17% QoQ to RM19.5m. Construction revenue rose 11% but gross profit only 3%, as provisions rose and 2Q had benefited from a fee refund, so the margin narrowed to 6.1% from 6.5%. Property earnings fell 35% to RM7.6m on 23% lower revenue.",
+    "Order book. Construction orders stood at RM3.70b at September (June: RM3.80b) and manufacturing at RM200m (RM250m). Wins so far this year are RM800m, the low end of the RM0.8b-1.0b FY26 target. Management targets RM800m for FY27 from a RM1.4b tender book, bidding selectively and keeping capacity for its own property jobs.",
+    "Risks. Kenanga names delays to public infrastructure projects, damages for cost overruns and delays, higher building material costs and labour shortages."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/11/KIMLUN-261130-3Q26-RN-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": "miss",
+   "conviction": null,
+   "prevRating": "OP",
+   "prevTp": 0.99,
+   "ticker": "MALAKOF",
+   "name": "Malakoff Corporation Berhad",
+   "type": "Results Note",
+   "rating": "OP",
+   "tp": 0.95,
+   "price": 0.77,
+   "divYield": 2.23,
+   "high52": 0.96,
+   "low52": 0.73,
+   "mktSrc": "https://stockanalysis.com/quote/klse/MALAKOF/",
+   "flag": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>'We like MALAKOF for' is not a pick declaration.</b> This board treats that investment-case wording as a rationale, not a pick, so the Kenanga Signal reads None stated. (2) <b>The capacity-payment sentence does not add up.</b> The note says 9M capacity payments were RM340.0m (-25%), 'of which RM363.1m (-49%)' came from lower TBP payments. A part cannot exceed the whole, so neither figure is used here. (3) <b>First appearance and market data.</b> This is the first MALAKOF row on this board, so the previous target of RM0.99 is taken from the note and cannot be cross-checked. stockanalysis.com, not Kenanga, gives a 27 November close of RM0.77 (matching the cover), a 52-week range of RM0.73-0.96 (Kenanga: RM0.73-0.95) and a 2.23% yield on RM0.02 of dividends. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8).",
+   "catalyst": "Malakoff's <b>9MFY26 core profit fell 51% to RM61.8m</b>, <b>missing</b> at 42% of Kenanga's and 43% of consensus forecasts, after long unplanned outages at <b>Tanjung Bin Power</b>, now fully restored. Kenanga <b>cuts FY26/27F by 29%/16%</b> and its target to <b>RM0.95 from RM0.99</b>, but keeps <b>OUTPERFORM</b>, expecting recovery from 4Q and new power plant awards.",
+   "quote": "That said, earnings are expected to recover from 4QFY26, while incoming IPP contract awards will serve as a re-rating catalyst.",
+   "summary": [
+    "The call. Kenanga keeps OUTPERFORM with an RNAV target cut to RM0.95 from RM0.99, 23.4% above RM0.77 (computed here). The valuation includes RM1,421m, or 28 sen a share, for a new independent power plant not yet awarded. There is no ESG adjustment.",
+    "The result. 9MFY26 core profit fell 51% to RM61.8m on a 3% fall in revenue, mainly because Tanjung Bin Power (TBP) earned less capacity payments while Unit 30 (turbine rotor failure) and Unit 20 (hydrogen cooler leak) were down. Unit 30 was fully restored on 9 August. No 3Q dividend was declared.",
+    "The quarter. 3QFY26 revenue jumped 18% QoQ to RM2.26b and capacity payments rose 48% to RM173.3m as Unit 30 returned to base load. Core profit still fell 28% to RM22.8m, because 2Q had included insurance receivables, insurance premiums rose, and associate profit fell 42% to RM33.7m after a RM20m Shuaibah arbitration claim in 2Q.",
+    "The November fire. A 19 November fire hit the coal conveyor at the Tanjung Bin complex. Kenanga says power generation at TBP and TBE was not disrupted, repairs should finish by early January 2027, coal stocks are sufficient, and earnings will not be affected.",
+    "Outlook and forecasts. Kenanga expects 4QFY26 to recover with a full quarter of TBP capacity payments. It sees Malakoff, with four 700MW gas turbines already ordered, as a strong contender for new power capacity to serve data-centre demand. It cuts FY26-27 forecasts by 29% and 16% and keeps an 80% payout assumption, implying 1.7 sen and 3.2 sen dividends."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/11/MALAKOF-261130-3Q26-RN-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": "inline",
+   "conviction": null,
+   "prevRating": "OP",
+   "prevTp": 21.6,
+   "ticker": "PETDAG",
+   "name": "Petronas Dagangan Berhad",
+   "type": "Results Note",
+   "rating": "OP",
+   "tp": 21.6,
+   "price": 19.56,
+   "divYield": null,
+   "high52": 22.98,
+   "low52": 17.12,
+   "mktSrc": "https://stockanalysis.com/quote/klse/PETDAG/",
+   "flag": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>Misdated filename.</b> The PDF is filed as PETDAG-261127, but its pages are dated 30 November 2026, it is linked from today's bundle page and listed in today's digest, and it is not in the 27 November bundle. Like the MBMR precedent in rules/signals.md &sect;6, it is treated as a 30 November report. (2) <b>'We like PETDAG for' is not a pick declaration.</b> This board treats that wording as a rationale, so the Kenanga Signal reads None stated. (3) <b>Text slips.</b> The title says '1HFY26' and the text says '1HFY26 cumulative DPS to 68sen', but the results are 9M; the table shows 68 sen for 9M26. The summary reads 'We raise maintain earnings'; the forecasts section says 'Maintained'. The cover price is RM19.56, but the digest and Kenanga's ARMADA peer table show a 27 November close of RM19.40. (4) <b>Continuity and market data.</b> The RM21.60 target matches this board's 26 August row. stockanalysis.com, not Kenanga, gives a 27 November close of RM19.40 and a 52-week range of RM17.12-22.98 (Kenanga: RM17.34-22.50). Its dividend field shows 114.00 and a 587.63% yield, which is clearly wrong, so no yield is shown. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8).",
+   "catalyst": "Petronas Dagangan's <b>9M26 core profit of RM905.2m (+7% YoY)</b> was <b>in line</b> at 74% of both Kenanga's and consensus forecasts, though <b>3Q core profit fell 45% QoQ</b> as commercial margins normalised. A 25 sen dividend was declared. Kenanga keeps forecasts, its <b>RM21.60 DCF target and OUTPERFORM</b>.",
+   "quote": "In FY27F, we expect volumes to remain modest and no material change to fuel subsidy (post Budi95 reinstatement to 300L) unless there are big swings in oil prices in 2027, which is unlikely on our base case.",
+   "summary": [
+    "The call. Kenanga keeps OUTPERFORM and its DCF target of RM21.60 (WACC 11%, terminal growth 0%), 10.4% above the RM19.56 cover price (computed here). There is no ESG adjustment. It likes the cash generation behind dividends, growing commercial volumes and Café Mesra-led convenience growth.",
+    "The result. 9M26 revenue jumped 54% to RM42.76b on higher selling prices in retail and commercial and higher retail volumes. Core profit rose a slower 7% to RM905.2m, because the APM pass-through means retail profit tracks volume rather than price. Convenience held its profitability.",
+    "The quarter. 3Q revenue fell 3.6% QoQ to RM15.52b on lower prices with steady volumes. Core profit fell 45% to RM223.1m: commercial EBIT dropped 77% to RM104.0m as inventory gains shrank, while retail EBIT rose to RM147.9m from RM36.2m.",
+    "Dividend. A 25 sen dividend was declared, the same as 2Q, taking the year to 68 sen (9M25: 66 sen), which Kenanga calls broadly in line. Its FY26F dividend forecast is 98.8 sen.",
+    "Outlook and risks. Kenanga expects retail volumes and margins to stay steady, and commercial margins could improve in 4Q after crude rallied in October. For FY27 it expects modest volume growth and no big subsidy change after the Budi95 quota was restored to 300L from September 2026. Risks are a harsher subsidy change, a global recession hitting air travel, and faster EV adoption."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/11/PETDAG-261127-3Q26-RN-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": "inline",
+   "conviction": null,
+   "prevRating": null,
+   "prevTp": 8.4,
+   "ticker": "RHBBANK",
+   "name": "RHB Bank Berhad",
+   "type": "Results Note",
+   "rating": "OP",
+   "tp": 8.4,
+   "price": 7.59,
+   "divYield": 6.59,
+   "high52": 8.94,
+   "low52": 6.93,
+   "mktSrc": "https://stockanalysis.com/quote/klse/RHBBANK/",
+   "flag": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>Previous rating left blank on purpose.</b> The cover shows OUTPERFORM as unchanged. This board's last RHBBANK row (1 September) shows MARKET PERFORM. Kenanga's 2 November note (RHBBANK-261102-CU-Kenanga.pdf, read in this run) upgraded it to OUTPERFORM at an unchanged RM8.40. That note is not on this board, so the previous-rating field is left empty to avoid reporting a contradiction that is not there. The RM8.40 target matches the 1 September row. (2) <b>Text and table disagree on margins and coverage.</b> The text says 9M NIM was stable at 1.80% and fell 5bps QoQ to 1.77%. The results table shows a reported annualised NIM of 1.90% for 9M and 1.87% for 3Q. The text gives loan loss coverage including regulatory reserves as 116%; the table shows 127.7%. The text says 9M ROE was 10%; the table shows 9.8%. This row quotes the text and does not resolve these. (3) <b>Stale sidebar.</b> The cover sidebar shows the KLCI at 1,725.88, up 2.7% YTD, and the stock up 12.6% YTD. Every other note today shows the KLCI at 1,589.24, down 5.4% YTD. (4) <b>Market data.</b> stockanalysis.com, not Kenanga, gives a 27 November close of RM7.59 (matching the cover), a 52-week range of RM6.93-8.94 (Kenanga: RM6.50-8.88) and a 6.59% yield on RM0.50 of dividends. Today's digest shows RHBBANK as the top loser among large caps on 27 November, down 2.6%. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8).",
+   "catalyst": "RHB Bank's <b>9MFY26 net profit of RM2.46b (+0.3% YoY)</b> was <b>in line</b> at 74% of Kenanga's forecast, with costs well contained as savings came in ahead of schedule. <b>CET1 fell about 1 point QoQ to 13.8%</b> on bond revaluations, but Kenanga says dividends are intact and keeps <b>OUTPERFORM and RM8.40</b>.",
+   "quote": "Overheads growth well contained is a testament to its cost optimization targets being ahead of schedule, which helped cushion some weakness in NOII.",
+   "summary": [
+    "The call. Kenanga keeps OUTPERFORM and its RM8.40 target, 1.05x PBV from a Gordon growth model (cost of equity 9.7%, growth 3.0%, ROE 10.0%), 10.7% above RM7.59 (computed here). It says the market is pricing in an ROE of about 9.4%. If RHB delivered 11% ROE sustainably, the valuation would rise by RM1.15 a share.",
+    "The result. 9MFY26 net profit of RM2.46b was 74% of Kenanga's and 73% of consensus forecasts. Net interest income rose 5.6% on 8.0% loan growth, led by Singapore (+22%), while non-interest income fell 11% as treasury income dropped despite a 19.5% rise in core fees. Costs rose 2.6%, keeping the cost-to-income ratio at 47.3%.",
+    "Costs and guidance. RHB has already delivered RM350m of savings against its RM300-350m full-year target, and is aiming for RM800m cumulative over 2025-2027. It kept its ROE guidance of 10.8-11.0% and NIM guidance of 1.83-1.86%, which Kenanga sees as hard to reach.",
+    "Asset quality. Credit cost was 12bps, below the 13-14bps guidance. Stage 2 loans fell to 4.48% and the impaired loan ratio to 1.45%. Kenanga keeps its 15bps credit cost assumption because impaired ratios are creeping up in mortgages, car loans and SMEs.",
+    "Capital and dividends. CET1 fell about 1 point QoQ to 13.8%. Kenanga estimates about 60bps came from bond revaluations, part of which has since reversed as yields fell. It expects 47 sen of FY26 dividends, in line with RHB's 50-60% payout guidance. RHB is also seeking BNM approval to cut risk weights on part of its Singapore book, which would lift CET1."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/11/RHBBANK-261130-3Q26-RN-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": "inline",
+   "conviction": null,
+   "prevRating": "UP",
+   "prevTp": 0.24,
+   "ticker": "SUPERMX",
+   "name": "Supermax Corporation Berhad",
+   "type": "Results Note",
+   "rating": "UP",
+   "tp": 0.24,
+   "price": 0.405,
+   "divYield": null,
+   "high52": 0.51,
+   "low52": 0.25,
+   "mktSrc": "https://stockanalysis.com/quote/klse/SUPERMX/",
+   "flag": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>A profit called 'within expectations' against a forecast loss.</b> Kenanga forecasts a FY27 net loss of RM35m (consensus: RM27m loss). The quarter made RM1.2m only because of a RM7.8m tax credit after a RM7.1m pre-tax loss. Kenanga calls it in line given erratic quarterly earnings and falling selling prices; this row records Kenanga's own judgement. (2) <b>The note contradicts itself on when prices peaked.</b> Page 1 says glove prices peaked in May; the outlook says 'after peaking in Sept'. It also says nitrile prices will fall to USD22 from USD26 per 1,000 pieces 'moving into 4QCY27', which may mean 4QCY26. Neither is resolved here. (3) <b>Stale sidebar.</b> The sidebar shows the KLCI at 1,570.98 (-6.5% YTD); other notes today show 1,589.24 (-5.4%). (4) <b>Continuity and market data.</b> The RM0.24 target matches this board's 27 August row and is 40.7% below RM0.405 (computed here). stockanalysis.com, not Kenanga, gives a 27 November close of RM0.405 (matching the cover) and a 52-week range of RM0.25-0.51 (matching Kenanga), with no dividend. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8).",
+   "catalyst": "Supermax made a <b>1QFY27 core profit of only RM1.2m</b>, thanks to a <b>tax writeback after a RM7.1m pre-tax loss</b>, as costs from ramping up its US plant hit EBITDA (-70% QoQ). Kenanga calls it within expectations, expects <b>glove prices to fall</b>, and keeps <b>UNDERPERFORM and RM0.24</b>.",
+   "quote": "Due to its erratic quarterly earnings and lack of management access, we keep our TP of RM0.24 and UNDERPERFORM rating.",
+   "summary": [
+    "The call. Kenanga keeps UNDERPERFORM and its RM0.24 target, 0.2x FY27F book value per share, citing erratic quarterly earnings and lack of access to management. There is no ESG adjustment. Forecasts are unchanged, with net losses of RM35.3m in FY27 and RM37.5m in FY28.",
+    "The result. 1QFY27 core profit was RM1.2m against a RM15m core loss a year earlier. Kenanga attributes the profit to recognising deferred tax assets, which it believes come from using unrecognised past tax losses; Supermax has been loss-making for four years. No dividend was declared.",
+    "The quarter. Revenue rose 16% QoQ to RM252.0m on higher selling prices, but EBITDA fell 70% to RM20.2m because of higher operating costs from ramping up the US plant, giving a RM7.1m pre-tax loss. 4QFY26 had made RM80.3m, also helped by a RM44.6m tax credit.",
+    "Prices and costs. Kenanga expects selling prices to fall as glove prices normalise with cheaper raw materials. It cites Brent rising from USD90/bbl in August to USD108-116/bbl in September-October before easing to USD90-100/bbl, and nitrile raw material at USD1,050-1,100/MT from USD950/MT in August.",
+    "Industry. Supermax says the industry's recovery is still gradual, held back by global oversupply and fierce price competition. Upside risks Kenanga names are stronger glove demand, industry consolidation easing oversupply, and better US tariff treatment for Malaysian glove makers."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/11/SUPERMX-261130-1Q27-RN-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": null,
+   "conviction": "“It remains our TOP PICK in the utilities space.”",
+   "prevRating": "OP",
+   "prevTp": 16.3,
+   "ticker": "TENAGA",
+   "name": "Tenaga Nasional Berhad",
+   "type": "Company Updates",
+   "rating": "OP",
+   "tp": 16.8,
+   "price": 12.5,
+   "divYield": 4.24,
+   "high52": 14.9,
+   "low52": 12.08,
+   "mktSrc": "https://stockanalysis.com/quote/klse/TENAGA/",
+   "flag": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>The Kenanga Signal rests on Kenanga's own words.</b> Page 1 says 'It remains our TOP PICK in the utilities space.' That is a pick declaration, so the row reads Positive. The investment case's 'We continue to like TENAGA' would not count on its own. (2) <b>The previous target is from a note not on this board.</b> The RM16.30 previous target matches this board's 21 September row. Kenanga's 27 November results note (TENAGA-261127-3Q26-RN-Kenanga.pdf, read in this run; not on this board) also kept RM16.30. The 27 November note uses a WACC of 6.7%; today's note says the 7.01% WACC is 'unchanged'. This row does not resolve the difference. (3) <b>One percentage is mislabelled.</b> The text gives Chinese developers 1.20GW 'or 15.1%' of signed capacity. The note's table shows 12.4% of capacity; 15.1% is their share of projects (11 of 73). The table also totals 9.69GW against 9.70GW in the text. (4) <b>Market data.</b> stockanalysis.com, not Kenanga, gives a 27 November close of RM12.50 (matching the cover), a 52-week range of RM12.08-14.90 (Kenanga: RM12.42-14.82) and a 4.24% yield on RM0.53 of dividends.",
+   "catalyst": "After Friday's briefing, Kenanga says <b>Tenaga remains its TOP PICK in utilities</b>. Management <b>raised FY26 demand growth guidance again to 7-8%</b>, signed data-centre supply agreements reached <b>9.7GW</b>, and regulated capex under RP5 is expected to exceed RP4. Kenanga raises its target to <b>RM16.80 from RM16.30</b> and keeps <b>OUTPERFORM</b>.",
+   "quote": "Meanwhile, the 10-year ESA terms, featuring an 85% take-or-pay clause, provide strong earnings visibility for TENAGA.",
+   "summary": [
+    "The call. Kenanga keeps OUTPERFORM and raises its DCF target to RM16.80 from RM16.30 (WACC 7.01%, terminal growth 2.0%), 34.4% above RM12.50 (computed here). It names Tenaga its top pick in utilities. FY26-27 forecasts rise 1.3-1.4% after lifting its FY26 demand growth assumption to 7.4%; FY27 stays at 3.5%.",
+    "Demand. 3QFY26 Peninsular electricity sales rose 9.3% YoY to a record 37.9TWh, and 9M sales rose 8.3% to 108.2TWh, led by the commercial sector (+15.4%). Data centres used 7.3TWh in 9M, 6.8% of the total (9MFY25: 3.1TWh, 3.1%), with actual load of 1,493MW against 710MW a year earlier. Management now guides 7-8% FY26 growth, up from 5-6% three months ago.",
+    "Data-centre pipeline. Three projects signed supply agreements in 3Q (1.3GW), taking the total to 73 projects and 9.70GW, of which 55 (6.11GW) are complete. Another 44 projects (13.8GW) are at earlier stages, 17 of them approved to generate their own power. Malaysia has approved 117 data-centre projects totalling 23.5GW. US developers lead with 3.80GW, then Singapore with 3.50GW.",
+    "Contracts and capex. Each agreement runs 10 years with 85% take-or-pay, backed by a one-year bank guarantee and a nine-year corporate guarantee, against a 7-8 year capex payback. Tenaga spent RM9.1b of regulated capex in 9M toward a RM12.5b FY26 budget. RP4 totals RM37.5b, and the RP5 proposal goes to the Energy Commission next month, with a final decision in December 2027 for a January 2028 start.",
+    "Risks and view. Online data-centre load is only about 15% of signed capacity, which Kenanga sees as leaving the remaining 85% as upside. Management says US curbs on chip supplies to Chinese developers have not deterred it. Kenanga names risks of a breakdown in fuel-cost pass-through, a global slowdown hitting demand, and failing stakeholders' ESG standards."
+   ],
+   "analyst": {
+    "v": "positive",
+    "house": "CGS International",
+    "date": "24 Sep 2026",
+    "opp": true,
+    "note": "Checked because this row is Kenanga-Positive. <b>CGS International</b> 'reiterated its “add” call and RM16.60 target price, while maintaining TNB as a top pick', as reported by The Star on <b>24 September 2026</b> (article read in this run). That is a named house declaring conviction in its own words, so the Analyst Signal reads <b>Positive</b>. <b>Read the date.</b> The call is about nine weeks older than this note. It came after the 21 September subsidy news, before Tenaga's 3Q results and before Friday's briefing. Searches of The Edge Malaysia, The Star, NST, The Sun and Business Today found no later CGS International statement, so under the most-recent-statement rule it stands. The same article reports <b>CIMB Securities</b> at buy with an unchanged RM15.90 target, <b>RHB</b> at buy with RM16.50, <b>TA Securities</b> keeping <b>hold</b> at RM13.80, and BIMB Research at buy with RM16.77; none of those uses pick language. <b>On divergence:</b> TA Securities' hold is the opposite direction to Kenanga's OUTPERFORM, so the &#8644; marker is set, as on this board's 21 September row. CGS International and BIMB are not among the nine houses this board searches. <b>Three of the nine houses</b> (CIMB Securities, RHB Investment Bank, TA Securities) yielded dated, publicly retrievable calls, all from 24 September. Maybank Investment Bank, AmInvestment Bank, Hong Leong Investment Bank, Public Investment Bank, MIDF and Affin Hwang yielded none in this run. No coverage of the 27 November results or Friday's briefing by any named house was found. <b>None stated, where it appears, means no conviction language was found in accessible sources, not that no house holds a view.</b>",
+    "cites": [
+     [
+      "The Star, 24 Sep 2026 — ‘Low impact on TNB from expanded power subsidy’ (CGSI add RM16.60, top pick; CIMB buy RM15.90; RHB buy RM16.50; TA hold RM13.80; BIMB buy RM16.77)",
+      "https://www.thestar.com.my/business/business-news/2026/09/24/low-impact-on-tnb-from-expanded-power-subsidy"
+     ]
+    ]
+   },
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/11/TENAGA-261130-CU-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": "inline",
+   "conviction": null,
+   "prevRating": "OP",
+   "prevTp": 7.26,
+   "ticker": "TIMECOM",
+   "name": "TIME dotCom Berhad",
+   "type": "Results Note",
+   "rating": "OP",
+   "tp": 7.26,
+   "price": 5.54,
+   "divYield": 8.79,
+   "high52": 6.46,
+   "low52": 4.87,
+   "mktSrc": "https://stockanalysis.com/quote/klse/TIMECOM/",
+   "flag": "Two points of caution on this row, reported as printed rather than resolved. (1) <b>No pick language.</b> The investment case says Kenanga 'maintain[s] an optimistic outlook'. That is not a pick declaration, so the Kenanga Signal reads None stated. (2) <b>Continuity and market data.</b> The OUTPERFORM rating and RM7.26 target match this board's 28 August row and the AXIATA peer table today. The target is 31.0% above RM5.54. stockanalysis.com, not Kenanga, gives a 27 November close of RM5.54 (matching the cover), a 52-week range of RM4.87-6.46 (Kenanga: RM4.77-6.41) and an 8.79% trailing yield on RM0.49 of dividends; Kenanga's FY26F yield is 6.0% on its 33.5 sen dividend forecast. No non-Kenanga search was run for this row, because it declares no Kenanga conviction (rules/daily-run.md step 8).",
+   "catalyst": "TIME dotCom's <b>9MFY26 core net profit of RM384m (+12% YoY)</b> was <b>in line</b> at 74% of Kenanga's forecast, led by retail broadband. <b>ARPU rose to RM118</b>, its first increase in five quarters. Management expects margins to ease in 4Q and FY27 on IT spending and sukuk finance costs. Kenanga keeps forecasts, <b>OUTPERFORM and RM7.26</b>.",
+   "quote": "Encouragingly, 3QFY26 ARPU edged higher for the first time in five quarters - reflecting strong take-up of higher-tier plans.",
+   "summary": [
+    "The call. Kenanga keeps OUTPERFORM, its forecasts and its RM7.26 target, 14.4x FY27F EV/EBITDA, with no ESG adjustment. It cites enterprise demand for private links to new data centres, AIMS' regional growth, room for higher dividends, retail subscriber growth, and AIMS' USD1b, 200MW AI data centre in Cyberjaya, due in 2027.",
+    "The result. 9MFY26 revenue rose 8% to RM1,431.2m, led by retail (+10%), where solar and EV charging made up 30% of the growth, and wholesale (+11%). Core net profit rose 12% to RM384.1m, 74% of Kenanga's and 75% of consensus forecasts. Excluded items include a RM13.0m deferred tax asset write-off and RM4.1m of forex losses.",
+    "Subscribers and ARPU. Net additions rose to 7k in 3Q (2Q: 6k) as premises passed grew to about 2.3m from 2.2m. ARPU rose to RM118 after five quarters at RM117, as new customers chose 600Mbps and 1Gbps plans.",
+    "Margins. 9M EBITDA rose 19% and the margin 4.5 points to 47.8% on operating leverage, product mix, lower costs and about RM5m of submarine cable write-backs in 3Q. Profit growth absorbed higher depreciation, higher finance costs after the RM500m sukuk drawdown in August, weaker associate income and higher tax.",
+    "Headwinds. AIMS' contribution fell 50% on data-centre depreciation and finance costs, which Kenanga expects to last one to two years. A two-year IT overhaul, mostly expensed as subscriptions, plus higher marketing will compress 4Q EBITDA margin, with full cost impact in 2028-29. Kenanga notes AIMS hosts mostly conventional cloud workloads and limits hyperscale deals to about 10-20MW."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/11/TIMECOM-261130-3QFY26-RN-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "flag": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>The 2026 forecast implies high PPI for the rest of the year.</b> PPI averaged 6.3% in January-October. Kenanga's 7.4% full-year forecast would need November and December to average roughly 13% (computed here, assuming simple monthly averaging), close to October's 14.0%. That sits a little awkwardly with Kenanga's view that PPI may have peaked; the note does not reconcile the two. (2) <b>Digest headline.</b> Today's digest prints the macro headline 'Hits record 14.0%...' without its subject; it refers to Malaysia's PPI. (3) <b>Charts.</b> Graphs 1-2 were read for titles only, and no figure here comes from them. This is an Economic Viewpoint and carries no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought.",
+   "result": null,
+   "conviction": null,
+   "prevRating": null,
+   "prevTp": null,
+   "ticker": "MY PPI (Oct26)",
+   "name": "Malaysia Producer Price Index (Oct-26): Hits record 14.0%; may have peaked, but costs still to pass through",
+   "type": "Economic Viewpoint",
+   "rating": null,
+   "tp": null,
+   "price": null,
+   "macro": true,
+   "catalyst": "Malaysia's <b>PPI rose a record 14.0% YoY in October</b> (Sep: 12.0%) as energy costs moved through the production chain, with <b>mining up 75.4%</b>. Kenanga <b>keeps its 2026 PPI forecast at 7.4%</b>, expects 5.1% in 2027, and thinks PPI <b>may have peaked</b>. It keeps CPI forecasts at 1.8%/2.0% and still expects a <b>25bp OPR rise to 3.00% in 1Q27</b>.",
+   "quote": "We maintain our 2026 PPI forecast at 7.4% (2025: -2.0%) and expect 5.1% in 2027",
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/11/EV_PPI_Oct26_261130-Kenanga.pdf",
+   "summary": [
+    "The headline. PPI rose 14.0% YoY in October from 12.0% in September, the highest on record. Prices rose 1.8% MoM (Sep: 1.6%), the biggest monthly gain since April's 3.2%. PPI averaged 6.3% in January-October against -1.9% a year earlier.",
+    "By sector. Mining jumped 75.4% (Sep: 54.1%) on crude petroleum extraction (+93.2%) and natural gas (+26.7%). Manufacturing rose 10.4% on refined petroleum (+41.6%) and electronics (+14.2%). Electricity and gas rose 8.7%. Agriculture slowed to 0.3% and water supply to 2.3%.",
+    "Along the chain. Crude materials rose 34.4%, with crude fuel up 72.5%. Intermediate goods rose 11.5%, with processed fuel up 29.9%. Finished goods rose only 4.6% and finished consumer goods 2.3%, so Kenanga says pass-through to retail prices is still moderate.",
+    "Outlook. Brent has eased from a USD118.0/bbl peak on 30 October to about USD95.4/bbl on 27 November as Gulf exports recover, though renewed Houthi strikes on Saudi facilities keep supply risks alive. Kenanga thinks PPI may have peaked. Most of its 5.1% 2027 forecast is carry-over, with growth slowing sharply from 2Q27 and reaching low single digits by 4Q27. Risks are a strong El Niño hitting palm oil and food output, and renewed Gulf escalation.",
+    "Consumers and policy. Headline inflation has averaged 1.8% so far this year; the RM1.99 RON95 cap under BUDI95 and electricity bill protection have limited pass-through. Kenanga expects costs to filter into logistics and food prices from mid-2027. It keeps CPI forecasts of 1.8% for 2026 and 2.0% for 2027, with upside risk to 2027, and expects BNM to raise the OPR 25bps to 3.00% in 1Q27, which it calls normalisation rather than the start of tightening. Overseas, PPI rose to 6.5% in the US, 8.1% in Germany and 5.7% in China."
+   ]
+  }
+ ]
+}
