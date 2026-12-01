@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-01",
+ "schema": 1,
+ "daily": {
+  "klci": 1609.4,
+  "chg": 20.16,
+  "pct": 1.27,
+  "inst": -97.1,
+  "instPct": 23.8,
+  "retail": -102.2,
+  "retailPct": 15.5,
+  "foreign": 199.3,
+  "foreignPct": 60.7,
+  "ideas": "Results Note: IOICORP, MAHSING; Company Update: BURSA",
+  "news": [
+   {
+    "h": "MN Holdings' 1Q net profit jumps 79.0% to new record",
+    "body": "MN Holdings Bhd posted its best quarter yet as ongoing substation projects picked up, with 1QFY2027 net profit up 79.0% year on year. (The Edge Malaysia)",
+    "takeaways": [
+     "1QFY2027 net profit (quarter to 30 September 2026) was RM38.7m, up 79.0% YoY and a record for a single quarter.",
+     "Revenue more than doubled YoY to RM514.6m.",
+     "The electrical engineering company credits faster work progress and higher activity as substation projects picked up.",
+     "No dividend was declared for the quarter. The digest does not give the year-earlier profit in ringgit.",
+     "This board holds no Kenanga coverage of MN Holdings. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "BLD Plantation’s 2Q net profit more than doubles on lower costs, higher fair value gains",
+    "body": "BLD Plantation Bhd's 2QFY2027 net profit more than doubled to RM10.1m from RM4.6m on lower costs and higher fair value gains on biological assets, although sales volumes and selling prices fell. (The Edge Malaysia)",
+    "takeaways": [
+     "2QFY2027 net profit (quarter to 30 September 2026) rose to RM10.1m from RM4.6m a year earlier.",
+     "Revenue fell 5.4% to RM410.2m from RM433.4m, on lower sales volume and selling prices.",
+     "The digest puts the profit rise mainly down to lower average costs and higher fair value gains on biological assets, plus lower tax.",
+     "No dividend was declared. The same digest lists BLD Plantation at RM13.64 among oversold stocks (14-day RSI 14.58).",
+     "This board holds no Kenanga coverage of BLD Plantation. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Prolintas Infra 3Q net profit rises 26.0% as highway maintenance costs ease",
+    "body": "Prolintas Infra Business Trust's 3QFY2026 net profit rose 25.8% year on year to RM12.3m from RM9.8m, helped by lower highway maintenance and road resurfacing costs. (The Edge Malaysia)",
+    "takeaways": [
+     "The digest headline says 26.0%; its body text says 25.8%. Both are shown as printed.",
+     "3QFY2026 net profit (quarter to 30 September 2026) rose to RM12.3m from RM9.8m.",
+     "The trust credits lower operational and engineering overheads, and resurfacing contracts awarded at more competitive rates.",
+     "Highway operations revenue rose 0.3% to RM82.6m from RM82.4m. Toll collection rose to RM82.3m from 'RM82.1b' as printed; the 'b' is evidently a typo for m, but is not corrected in the source.",
+     "This board holds no Kenanga coverage of Prolintas Infra. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Niche Capital Emas teams up with Hibiscus Mining House for Kelantan REE project",
+    "body": "Niche Capital Emas Holdings Bhd has partnered Hibiscus Mining House Sdn Bhd in a 49:51 joint venture to explore, develop and commercialise a rare earth element mining project in Kelantan. (The Edge Malaysia)",
+    "takeaways": [
+     "Niche Capital Emas will work on a Kelantan rare earth element (REE) mining project with Hibiscus Mining House.",
+     "The joint venture is split 49:51; the digest does not say which side holds which share.",
+     "The deal is a six-month memorandum of understanding signed by wholly owned subsidiary NICE REE Sdn Bhd, not a definitive agreement.",
+     "The company says it gives it exclusive rights to the project and fits its strategic focus on REE. No cost or resource figures are given.",
+     "This board holds no Kenanga coverage of Niche Capital Emas. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Reservoir Link secures five-and-a-half-year oil and gas services contract in Thailand",
+    "body": "Reservoir Link Energy Bhd's wholly owned subsidiary has won a five-and-a-half-year contract from PTTEP Energy Development Company Ltd to provide offshore slickline services in the Gulf of Thailand. (The Edge Malaysia)",
+    "takeaways": [
+     "Subsidiary Reservoir Link Sdn Bhd won the contract from PTTEP Energy Development Company Ltd (PTTEP Thailand).",
+     "It runs for five and a half years and supports the development of offshore wells in the Gulf of Thailand.",
+     "The work is offshore slickline services: using a thin single-strand wire to deploy and retrieve tools inside wells for maintenance, monitoring and intervention.",
+     "The digest gives no contract value.",
+     "This board holds no Kenanga coverage of Reservoir Link. Digest context only; sourced to The Edge Malaysia."
+    ]
+   }
+  ],
+  "macro": [
+   {
+    "h": "Emerging markets will overtake developed economies by 2034 — report",
+    "region": "Global",
+    "body": "Emerging economies will account for more than half of global output within the next decade, according to new long-term projections, shifting the centre of gravity away from advanced nations and toward Asia. (The Edge Malaysia)",
+    "takeaways": [
+     "New long-term projections show emerging economies producing more than half of global output within a decade.",
+     "The headline puts the crossover at 2034.",
+     "The digest describes the shift as moving toward Asia.",
+     "The digest does not name the report or its author.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Malaysia has sufficient energy supply for next two years despite rising demand — Anwar",
+    "region": "Malaysia",
+    "body": "Prime Minister Datuk Seri Anwar Ibrahim said Malaysia has enough energy supply for the next two years despite rising electricity demand, particularly from data centres. (The Edge Malaysia)",
+    "takeaways": [
+     "Malaysia has sufficient energy supply for the next two years, the Prime Minister said.",
+     "He acknowledged rising electricity demand.",
+     "Data centres were named as a particular source of that demand.",
+     "The digest gives no capacity or reserve-margin figures.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Malaysia's debt accumulation controlled, fiscal deficit down consistently each year — PM",
+    "region": "Malaysia",
+    "body": "Prime Minister Datuk Seri Anwar Ibrahim said the government has implemented fiscal reforms with great discipline and succeeded in controlling debt accumulation. (The Edge Malaysia)",
+    "takeaways": [
+     "The Prime Minister said fiscal reforms have been implemented with discipline.",
+     "He said debt accumulation has been brought under control.",
+     "The headline says the fiscal deficit has fallen consistently each year.",
+     "The digest gives no deficit or debt figures.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Low rice self-sufficiency leaves Malaysia vulnerable to global supply risks, says official",
+    "region": "Malaysia",
+    "body": "Malaysia's rice self-sufficiency rate, currently only 54%, leaves the country dependent on imports and exposes its rice supply to global uncertainties. (The Edge Malaysia)",
+    "takeaways": [
+     "Malaysia's rice self-sufficiency rate (SSR) is 54%.",
+     "The rest of supply depends on imports.",
+     "An official said this exposes rice supply to global uncertainties.",
+     "The digest does not name the official or give a target rate.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Stamp duty relief for purchase orders, quotations to ease compliance costs, says FMM",
+    "region": "Malaysia",
+    "body": "The Federation of Malaysian Manufacturers (FMM) said the government's decision to exempt routine commercial documents from stamp duty will spare businesses, particularly manufacturers and SMEs, potentially substantial liabilities and administrative costs. (The Edge Malaysia)",
+    "takeaways": [
+     "The government has exempted routine commercial documents, such as purchase orders and quotations, from stamp duty.",
+     "FMM says this spares businesses potentially substantial stamp duty liabilities and administrative costs.",
+     "Manufacturers and SMEs are named as the main beneficiaries.",
+     "The digest prints 'Federation of Malaysian Manufacturing'; the body is FMM. No savings figure is given.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "China imposes export controls on certain robots and related technology",
+    "region": "Asia Pacific",
+    "body": "China will impose export controls on certain legged robots and related items to safeguard national security and interests, the government said on Monday. (The Edge Malaysia)",
+    "takeaways": [
+     "China will impose export controls on certain legged robots.",
+     "Related items are also covered.",
+     "The government cited national security and interests.",
+     "It was announced on Monday, 30 November. The digest gives no start date or list of products.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Japan’s factory output unexpectedly dips after inventory buildup",
+    "region": "Asia Pacific",
+    "body": "Japan's factory production unexpectedly fell after an inventory build-up in the previous month and a decline in the output of volatile items. (The Edge Malaysia)",
+    "takeaways": [
+     "Japan's factory output fell unexpectedly.",
+     "It followed an inventory build-up the previous month.",
+     "Output of volatile items also declined.",
+     "The digest gives no percentage change or month.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Canada's third quarter GDP grows 2.2% led by government, business spending",
+    "region": "Americas",
+    "body": "Canada's gross domestic product grew at an annualised 2.2% in the third quarter as government and business spending boosted growth, data showed on Monday. (Reuters)",
+    "takeaways": [
+     "Canada's 3Q GDP grew at an annualised 2.2%.",
+     "Government spending led the growth.",
+     "Business spending also contributed.",
+     "The data were released on Monday, 30 November.",
+     "Digest context only; sourced to Reuters."
+    ]
+   },
+   {
+    "h": "German inflation slows slightly in November",
+    "region": "Europe",
+    "body": "German inflation slowed slightly to 2.7% year on year in November, preliminary data from the federal statistics office showed on Monday. (Reuters)",
+    "takeaways": [
+     "German inflation slowed to 2.7% YoY in November, on preliminary data.",
+     "The EU-harmonised CPI was forecast at 2.7%, against 2.8% in October.",
+     "The digest's wording does not make clear whether the 2.7% outturn is the national or the EU-harmonised measure.",
+     "The data came from the federal statistics office on Monday, 30 November.",
+     "Digest context only; sourced to Reuters."
+    ]
+   }
+  ],
+  "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/Kenanga-Today-261201-Kenanga.pdf"
+ },
+ "reports": [
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": "OP",
+   "prevTp": 9.6,
+   "ticker": "BURSA",
+   "name": "Bursa Malaysia Berhad",
+   "type": "Company Updates",
+   "rating": "OP",
+   "tp": 9.6,
+   "price": 8.18,
+   "divYield": 3.42,
+   "high52": 9.18,
+   "low52": 7.82,
+   "mktSrc": "https://stockanalysis.com/quote/klse/BURSA/",
+   "flag": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>No pick language.</b> A search for all the conviction terms in rules/signals.md §2 found none, so the Kenanga Signal reads None stated. (2) <b>The 60-65% return is a Kenanga estimate, not a forecast change.</b> It assumes Bursa meets its own guidance (10% revenue growth, about 30% market-cap growth) and is valued at today's 21x forward PER; Kenanga's earnings forecasts are unchanged. Page 4's valuation table shows FY26F PER of 22.6x and yield of 5.1%, against 23.1x and 5.0% on the cover. The difference appears to come from the share price used; this row uses the cover. (3) <b>Continuity and market data.</b> The unchanged RM9.60 target and OUTPERFORM match this board's 29 October row. stockanalysis.com, not Kenanga, gives a 30 November close of RM8.18 (matching the cover), a 52-week range of RM7.82-9.18 (Kenanga: RM7.93-9.11) and a 3.42% yield on RM0.28 of dividends. No non-Kenanga search was run for this row, because it declares no Kenanga conviction and carries no results (rules/daily-run.md step 8).",
+   "catalyst": "Bursa unveiled <b>Next30</b>, its 2027-2030 plan and its first MyValue Up plan, targeting a <b>RM2.8-2.9 trillion market cap by 2030</b> and <b>RM350-450m of investment</b>. Kenanga estimates the <b>60-65% total shareholder return</b> target is attainable if Bursa's operating guidance is met, and keeps <b>OUTPERFORM</b> with an unchanged <b>RM9.60 target</b>.",
+   "quote": "Assuming its operating metrics guidance are met, nevertheless, we estimate its 60-65% total shareholder returns by 2030 are attainable.",
+   "summary": [
+    "The call. Kenanga keeps OUTPERFORM and its RM9.60 target, on an unchanged 25x FY27 PER, 17.4% above the RM8.18 price (computed here). Forecasts are unchanged (FY26F net profit RM286.5m, FY27F RM310.0m). Each 1x change in the PER moves the target by about RM0.35.",
+    "The plan. Next30 covers 2027-2030 and is also Bursa's maiden MyValue Up plan. It targets a Bursa market capitalisation of RM2.8-2.9 trillion by 2030 and rests on four pillars: market-cap growth, market vibrancy and participation, data and digital monetisation, and new growth areas such as tokenised assets. Kenanga says about 40 companies have board endorsement for MyValue Up plans but have not yet announced them.",
+    "Listings. Bursa has had 60 IPOs year to date to November, with a combined RM44b market cap, ahead of its own expectations. It now wants bigger listings and aims to rank first in ASEAN for IPO market capitalisation over 2027-2030. It guides 12-13% growth in non-trading revenue against 10% operating income growth; listing and issuer services were 39% of non-trading revenue in 9MFY26.",
+    "The cost. Planned investment of RM350-450m works out to RM88-112m a year, against the usual RM50-70m, with about a third possibly spent in FY27. 80% goes to modernising the core business and 20% to new business growth, including a planned post-trade system. Kenanga puts it at about 14% of revenue, similar to HKEX but above SGX's roughly 5%.",
+    "The return maths. Bursa expects MyValue Up, market-cap growth and new IPOs to each deliver a third of the 60-65% target. Kenanga estimates 2030 net profit of about RM448m, which at 21x gives roughly 43% capital growth plus about 21% from dividends. It sees market-cap growth as the hardest part, needing roughly double the historical 4% four-year CAGR, and says the burden falls on heavyweights such as banks to lift returns on equity."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/BURSA-261201-CU-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": "inline",
+   "conviction": null,
+   "prevRating": "OP",
+   "prevTp": 5.4,
+   "ticker": "IOICORP",
+   "name": "IOI Corporation Berhad",
+   "type": "Results Note",
+   "rating": "OP",
+   "tp": 5.4,
+   "price": 4.38,
+   "divYield": 3.2,
+   "high52": 5.0,
+   "low52": 3.8,
+   "mktSrc": "https://stockanalysis.com/quote/klse/IOICORP/",
+   "flag": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>No pick language.</b> A search for all the conviction terms in rules/signals.md §2 found none, so the Kenanga Signal reads None stated. (2) <b>In line, but softer than Kenanga's own quarterly estimate.</b> 1QFY27 core net profit was 25% of Kenanga's and 23% of consensus full-year forecasts, which Kenanga calls in line, while also saying it was 5% below what it expected for the quarter. (3) <b>Two different associate figures.</b> The text says Bumitama Agri's contribution fell 43% QoQ and 8% YoY. The results table's total for associates and JVs fell 46% QoQ and 51% YoY. These may be different lines; the note does not reconcile them. (4) <b>The peer table does not match the forecasts.</b> Page 4 shows core EPS of 24.0 sen and 25.1 sen and a net dividend of 11.0 sen, against 25.0 sen (FY27F), 23.4 sen (FY28F) and 13.5 sen in the summary table. This row uses the summary table. The unchanged RM5.40 target and OUTPERFORM match this board's 1 September row. stockanalysis.com, not Kenanga, gives a 30 November close of RM4.38 (matching the cover), a 52-week range of RM3.80-5.00 (Kenanga: RM3.90-4.93) and a 3.20% yield on RM0.14 of dividends. No non-Kenanga search was run for this row, because it declares no Kenanga conviction and the result was in line (rules/daily-run.md step 8).",
+   "catalyst": "IOI's <b>1QFY27 core net profit of RM390m (+1% YoY, -8% QoQ)</b> was <b>in line</b> at 25% of Kenanga's and 23% of consensus forecasts. A strong FFB harvest lifted upstream, but <b>downstream EBIT fell 78% QoQ</b>. Kenanga keeps forecasts, its <b>RM5.40 target</b> and <b>OUTPERFORM</b>.",
+   "quote": "Nevertheless, stronger FFB production and firm CPO price are still likely for FY27 thanks to forward CPO sales.",
+   "summary": [
+    "The call. Kenanga keeps OUTPERFORM and its RM5.40 target, set at a calendarised 20x PER (the five-year average for large integrated planters) plus a 5% premium for IOI's 4-star ESG rating. That is 23.3% above the RM4.38 price. FY27-28 core EPS forecasts stay at 25.0 sen and 23.4 sen.",
+    "The result. Excluding an RM47.8m FX loss and RM38.8m of fair value gains, 1QFY27 core net profit was RM390m, 8% lower QoQ and 1% higher YoY. Kenanga calls it in line but 5% softer than it expected for the quarter, blaming weaker upstream demand at high prices. No dividend was declared, as is usual for IOI's first quarter.",
+    "Upstream and downstream. Plantation EBIT rose 14% YoY to RM457.9m (flat QoQ) on an FFB harvest of 0.813m tonnes (+21% QoQ, +5% YoY) and a CPO price of RM4,481 per tonne (+7% YoY). Downstream EBIT fell to RM34.3m (-78% QoQ, -74% YoY) as oleochemical margins tightened, taking downstream margins to 1% from 6% a quarter earlier. Associate Bumitama Agri contributed less after drought disrupted shipping in Kalimantan.",
+    "Balance sheet and prices. Net debt rose to RM1.91b from RM1.29b, mostly from paying last year's RM687m final dividend, but net gearing is 14%. Kenanga still assumes CPO of RM4,700 per tonne in FY27, helped by forward sales at higher prices, and RM4,500 in FY28. It keeps dividend forecasts at 13.5 sen for FY27 and 12.5 sen for FY28.",
+    "New ventures. IOI has planted 4,600ha of coconut (target 5,000ha in FY27), and a RM100m processing plant with Ting Hsing is due in 1HCY28, worth an estimated RM100-200m a year. A 500MW solar-plus-storage project with TNB, where IOI invests up to RM152m for 25%, should earn RM20-25m a year from FY29. An empty-fruit-bunch pulp plant with Nextgreen and Xiamen C&D has slipped to 2HCY28 or 1HCY29."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/IOICORP-261201-1Q27-RN-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": "inline",
+   "conviction": null,
+   "prevRating": "OP",
+   "prevTp": 1.82,
+   "ticker": "MAHSING",
+   "name": "Mah Sing Group Berhad",
+   "type": "Results Note",
+   "rating": "OP",
+   "tp": 1.82,
+   "price": 0.81,
+   "divYield": 6.17,
+   "high52": 1.24,
+   "low52": 0.73,
+   "mktSrc": "https://stockanalysis.com/quote/klse/MAHSING/",
+   "flag": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>No pick language.</b> A search for all the conviction terms in rules/signals.md §2 found none ('unfavourable' was the only match, describing data-centre news), so the Kenanga Signal reads None stated. (2) <b>The note contradicts itself on which year's forecast changed.</b> Page 1 says Kenanga raises its <b>FY27</b> earnings forecast by 8%. The Forecasts paragraph on page 2 says it raises <b>FY26F</b> by 7%. The summary table shows a 0.0% revision for FY26 and 7.7% for FY27, with FY26F net profit unchanged at RM298.3m. This row follows the table (FY27 raised) but does not resolve the conflict. (3) <b>Two figures for the data-centre deal.</b> The note calls it a RM617m deal in one paragraph and a RM618m land disposal (78.8 acres at Southville City) in the next. Both are shown as printed. (4) <b>Continuity and market data.</b> The unchanged RM1.82 target and OUTPERFORM match this board's 1 September row. Kenanga's FY27F net profit (RM493.9m) is 41% above consensus (RM351.3m; computed here). stockanalysis.com, not Kenanga, gives a 30 November close of RM0.81 (matching the cover), a 52-week range of RM0.73-1.24 (Kenanga: RM0.75-1.22) and a 6.17% yield on RM0.05 of dividends. No non-Kenanga search was run for this row, because it declares no Kenanga conviction and the result was in line (rules/daily-run.md step 8).",
+   "catalyst": "Mah Sing's <b>9MFY26 net profit of RM208.9m (+5% YoY)</b> was <b>within expectations</b> at 70% of Kenanga's and 73% of consensus forecasts. Phase 1 of its <b>Kulai industrial park sold out</b> (118 units, RM372m GDV). Kenanga <b>raises FY27 earnings by about 8%</b> and keeps <b>OUTPERFORM</b> with an unchanged <b>RM1.82 target</b>.",
+   "quote": "Its maiden launch of its MS Industrial Park, Kulai, Phase 1, has achieved an overwhelming 100% take-up rates out of 118 units with RM372m worth of GDV.",
+   "summary": [
+    "The call. Kenanga keeps OUTPERFORM and its sum-of-parts target of RM1.82, based on an unchanged 50% discount to RNAV and including RM674m for future data-centre land. That is 124.7% above the RM0.81 price. It raises earnings for the industrial sales, which should start contributing from FY27; the note's own wording is inconsistent on the year (see flag).",
+    "The result. 9MFY26 net profit was RM208.9m, 70% of Kenanga's and 73% of consensus full-year forecasts, with no one-off items. Revenue rose 4% and core profit 5% YoY on billings from fast-turnaround projects, and manufacturing returned to an RM16.3m operating profit on higher selling prices. 3Q net profit fell 6% QoQ as more contracts were finalised in 2Q and administrative costs rose.",
+    "Sales. 9M property sales were RM1.9b (RM1.88b a year earlier), excluding data-centre land sales, against a FY26 target of RM2.76b, on RM2.0b of launches at an average 73% take-up. Klang Valley was 61% of sales, Johor 30% and Penang 9%. Unbilled sales were steady at RM3.6b, and the group says sales conversion rates remain at 70% or more despite slower mortgage approvals.",
+    "Industrial and data centres. The Kulai industrial park, a 60:40 joint venture with KLK Land worth an estimated RM2.26b of GDV, sold all 118 Phase 1 units (RM372m GDV). Kenanga expects sales to convert from December 2026. About 180 of its 419 acres are earmarked for possible data-centre land sales, and about 133 acres at Meridien East in Pasir Gudang are under a prospective buyer's due diligence.",
+    "Risks. The group says its data-centre land sale announced in August will complete as planned despite recent unfavourable data-centre news, because the off-takers are western. Kenanga names risks of an overhang in high-rise property, wider losses at the glove division, and persistently high inflation and mortgage rates. The stock trades at 7.0x FY26F earnings with a 6.8% forecast yield."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/MAHSING-261201-3Q26-RN-Kenanga.pdf"
+  }
+ ]
+}

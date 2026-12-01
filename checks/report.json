@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T09:34:07.538Z",
+ "generatedAt": "2026-12-01T03:34:01.511Z",
  "dates": [
   "2026-08-24",
   "2026-08-26",
@@ -58,10 +58,11 @@
   "2026-11-18",
   "2026-11-19",
   "2026-11-23",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ],
- "rows": 261,
- "verified": 260,
+ "rows": 264,
+ "verified": 263,
  "checksRun": [
   "C01-parse",
   "C02-schema",
@@ -1210,6 +1211,24 @@
    "date": "2026-11-30",
    "row": "MY PPI (Oct26)",
    "msg": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>The 2026 forecast implies high PPI for the rest of the year.</b> PPI averaged 6.3% in January-October. Kenanga's 7.4% full-year forecast would need November and December to average roughly 13% (computed here, assuming simple monthly averaging), close to October's 14.0%. That sits a little awkwardly with Kenanga's view that PPI may have peaked; the note does not reconcile the two. (2) <b>Digest headline.</b> Today's digest prints the macro headline 'Hits record 14.0%...' without its subject; it refers to Malaysia's PPI. (3) <b>Charts.</b> Graphs 1-2 were read for titles only, and no figure here comes from them. This is an Economic Viewpoint and carries no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-01",
+   "row": "BURSA",
+   "msg": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>No pick language.</b> A search for all the conviction terms in rules/signals.md §2 found none, so the Kenanga Signal reads None stated. (2) <b>The 60-65% return is a Kenanga estimate, not a forecast change.</b> It assumes Bursa meets its own guidance (10% revenue growth, about 30% market-cap growth) and is valued at today's 21x forward PER; Kenanga's earnings forecasts are unchanged. Page 4's valuation table shows FY26F PER of 22.6x and yield of 5.1%, against 23.1x and 5.0% on the cover. The difference appears to come from the share price used; this row uses the cover. (3) <b>Continuity and market data.</b> The unchanged RM9.60 target and OUTPERFORM match this board's 29 October row. stockanalysis.com, not Kenanga, gives a 30 November close of RM8.18 (matching the cover), a 52-week range of RM7.82-9.18 (Kenanga: RM7.93-9.11) and a 3.42% yield on RM0.28 of dividends. No non-Kenanga search was run for this row, because it declares no Kenanga conviction and carries no results (rules/daily-run.md step 8)."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-01",
+   "row": "IOICORP",
+   "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>No pick language.</b> A search for all the conviction terms in rules/signals.md §2 found none, so the Kenanga Signal reads None stated. (2) <b>In line, but softer than Kenanga's own quarterly estimate.</b> 1QFY27 core net profit was 25% of Kenanga's and 23% of consensus full-year forecasts, which Kenanga calls in line, while also saying it was 5% below what it expected for the quarter. (3) <b>Two different associate figures.</b> The text says Bumitama Agri's contribution fell 43% QoQ and 8% YoY. The results table's total for associates and JVs fell 46% QoQ and 51% YoY. These may be different lines; the note does not reconcile them. (4) <b>The peer table does not match the forecasts.</b> Page 4 shows core EPS of 24.0 sen and 25.1 sen and a net dividend of 11.0 sen, against 25.0 sen (FY27F), 23.4 sen (FY28F) and 13.5 sen in the summary table. This row uses the summary table. The unchanged RM5.40 target and OUTPERFORM match this board's 1 September row. stockanalysis.com, not Kenanga, gives a 30 November close of RM4.38 (matching the cover), a 52-week range of RM3.80-5.00 (Kenanga: RM3.90-4.93) and a 3.20% yield on RM0.14 of dividends. No non-Kenanga search was run for this row, because it declares no Kenanga conviction and the result was in line (rules/daily-run.md step 8)."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-01",
+   "row": "MAHSING",
+   "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>No pick language.</b> A search for all the conviction terms in rules/signals.md §2 found none ('unfavourable' was the only match, describing data-centre news), so the Kenanga Signal reads None stated. (2) <b>The note contradicts itself on which year's forecast changed.</b> Page 1 says Kenanga raises its <b>FY27</b> earnings forecast by 8%. The Forecasts paragraph on page 2 says it raises <b>FY26F</b> by 7%. The summary table shows a 0.0% revision for FY26 and 7.7% for FY27, with FY26F net profit unchanged at RM298.3m. This row follows the table (FY27 raised) but does not resolve the conflict. (3) <b>Two figures for the data-centre deal.</b> The note calls it a RM617m deal in one paragraph and a RM618m land disposal (78.8 acres at Southville City) in the next. Both are shown as printed. (4) <b>Continuity and market data.</b> The unchanged RM1.82 target and OUTPERFORM match this board's 1 September row. Kenanga's FY27F net profit (RM493.9m) is 41% above consensus (RM351.3m; computed here). stockanalysis.com, not Kenanga, gives a 30 November close of RM0.81 (matching the cover), a 52-week range of RM0.73-1.24 (Kenanga: RM0.75-1.22) and a 6.17% yield on RM0.05 of dividends. No non-Kenanga search was run for this row, because it declares no Kenanga conviction and the result was in line (rules/daily-run.md step 8)."
   }
  ],
  "verdict": "PASS"
