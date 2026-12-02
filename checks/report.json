@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T06:35:08.491Z",
+ "generatedAt": "2026-12-02T11:39:12.969Z",
  "dates": [
   "2026-08-24",
   "2026-08-26",
@@ -59,10 +59,11 @@
   "2026-11-19",
   "2026-11-23",
   "2026-11-30",
-  "2026-12-01"
+  "2026-12-01",
+  "2026-12-02"
  ],
- "rows": 264,
- "verified": 263,
+ "rows": 269,
+ "verified": 268,
  "checksRun": [
   "C01-parse",
   "C02-schema",
@@ -1229,6 +1230,36 @@
    "date": "2026-12-01",
    "row": "MAHSING",
    "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>No pick language.</b> A search for all the conviction terms in rules/signals.md §2 found none ('unfavourable' was the only match, describing data-centre news), so the Kenanga Signal reads None stated. (2) <b>The note contradicts itself on which year's forecast changed.</b> Page 1 says Kenanga raises its <b>FY27</b> earnings forecast by 8%. The Forecasts paragraph on page 2 says it raises <b>FY26F</b> by 7%. The summary table shows a 0.0% revision for FY26 and 7.7% for FY27, with FY26F net profit unchanged at RM298.3m. This row follows the table (FY27 raised) but does not resolve the conflict. (3) <b>Two figures for the data-centre deal.</b> The note calls it a RM617m deal in one paragraph and a RM618m land disposal (78.8 acres at Southville City) in the next. Both are shown as printed. (4) <b>Continuity and market data.</b> The unchanged RM1.82 target and OUTPERFORM match this board's 1 September row. Kenanga's FY27F net profit (RM493.9m) is 41% above consensus (RM351.3m; computed here). stockanalysis.com, not Kenanga, gives a 30 November close of RM0.81 (matching the cover), a 52-week range of RM0.73-1.24 (Kenanga: RM0.75-1.22) and a 6.17% yield on RM0.05 of dividends. No non-Kenanga search was run for this row, because it declares no Kenanga conviction and the result was in line (rules/daily-run.md step 8)."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-02",
+   "row": "Market Strategy",
+   "msg": "Five points of caution on this row, reported as printed rather than resolved. (1) <b>What the Positive signal covers.</b> The note says it adds IOICORP 'into top picks in place of SIMEPROP', which is pick language in Kenanga's own words, so the Kenanga Signal reads Positive. It also calls IOIREIT 'our top REIT pick now', names UTDPLT 'our second preference' in plantations, calls KGB and FRONTKEN 'the two main picks in the tech sector', says 'we prefer GAMUDA' among data-centre plays, adds KJTS to its small-cap picks and pairs DAYANG instead of KEYFIELD. Exhibit 10 (Top Small-Cap Picks) lists KEEMING. Today's stand-alone KEEMING note has no pick language of its own, so that row reads None stated, as with KJTS on 3 September. This board's 1 December IOICORP Results Note also had no pick language; the pick is made here. (2) <b>Some targets in the text are older than this board's.</b> The text gives KGB a RM10.10 target (this board's 15 September row) but Exhibits 8-9 show RM11.90, as does today's D&amp;O peer table for Kelington. The text gives INFOMINA RM1.90, but this board's 16 October and 3 November rows and today's D&amp;O peer table show RM2.40. The text and exhibits give TENAGA RM16.30, but this board's 30 November row raised it to RM16.80. The exhibit price for KEEMING (RM1.80) is also below the RM2.13 on today's KEEMING note. None of these targets is used as a figure on this row. (3) <b>Sector picks table not fully reconciled.</b> Exhibit 11 still lists SIMEPROP as the property sector pick even though it leaves the top picks; the note says only that this is the 'only change in our top large cap picks'. The text says Kenanga is 'constructive' on planters; only Exhibit 7 uses the words 'an OVERWEIGHT call'. The column layout of Exhibit 11 (Overweight/Neutral/Underweight) could not be read from the PDF text, so sector weightings are not stated here, apart from gloves, which the text downgrades to Underweight. (4) <b>Slips.</b> Pages 2-8 are headed '2QCY26 Results Review' and Exhibit 6 is headed '32QCY26' and '2QCY26', though the note covers 3QCY26. There are typos ('Precentage', 'inititiated', 'investigaton', 'interestingtly', 'achiles'), Exhibit 7 repeats its building materials row, and the banks paragraph refers to 'a 25 bps rate hike in the previous year', which is unclear. (5) <b>Charts.</b> Exhibits 2-5 are images and were read for titles only; no figure here comes from them. This row carries no rating or target of its own, so those columns are empty by design, and no Analyst Signal is sought."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-02",
+   "row": "D&O",
+   "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>No pick language.</b> A search for all the conviction terms in rules/signals.md &sect;2 found none, so the Kenanga Signal reads None stated. (2) <b>The EPS lines do not match the profit lines.</b> The valuation table labels FY26F EPS of -9.4 sen as core EPS, but that matches the RM117m reported net loss; the RM6m core loss would be about -0.5 sen, which is what the peer table shows. FY27F EPS is 2.0 sen, although RM34m of core net profit on 1,239.5m shares is about 2.7 sen (computed here); the peer table shows 2.1 sen. The RM0.38 target equals 19x 2.0 sen. This row does not try to reconcile them. (3) <b>Provision figures are a scenario.</b> The RM100-110m of cumulative provisions is management's illustration assuming no further inventory recovery or review, not a forecast. (4) <b>Continuity and market data.</b> The unchanged RM0.38 target and MARKET PERFORM match this board's 30 November row. stockanalysis.com, not Kenanga, gives a 1 December close of RM0.395 (matching the cover), a 52-week range of RM0.31-0.865 (Kenanga: RM0.32-0.84) and no dividend. The 1.3% FY26F yield is Kenanga's forecast and is not used as the yield. No non-Kenanga search was run for this row, because it declares no Kenanga conviction and carries no results (rules/daily-run.md step 8)."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-02",
+   "row": "KEEMING",
+   "msg": "Five points of caution on this row, reported as printed rather than resolved. (1) <b>No pick declaration in this note.</b> The conviction-term search finds only 'We like KEEMING due to:' at the start of the investment case and 'positions KEEMING favourably'. This board treats 'we like' as investment-case language, not a pick, as with BAUTO (11 September) and KEYFIELD (18 September), so the Kenanga Signal reads None stated. Today's Market Strategy note lists KEEMING among its Top Small-Cap Picks (Exhibit 10) and in the utilities 'picks' column of Exhibit 7; that is recorded on the Market Strategy row, as KJTS was on 3 September. (2) <b>Two different totals for FY27 contract wins.</b> The note says this fourth win brings 'cumulative new wins to RM168m', which fits its statement that this is 11% above FY26 revenue of RM151.5m. It later gives 'YTD job wins of RM244m', 69% of its RM353m assumption. The note does not reconcile the two. (3) <b>Estimates and scenarios.</b> The RM12m gross profit assumes a 20% margin. The c.15x sector multiple is a scenario if up to 50% of data-centre exposure is at risk, not a target change. This board computes that 15x FY28F EPS of 14.7 sen would be about RM2.21; Kenanga does not state that figure. (4) <b>Peer table differs slightly.</b> Page 3 shows FY27 EPS of 10.2 sen and growth of 102.5%/44.5%, against 10.1 sen and 43.3%/44.9% in the summary table. This row uses the summary table. (5) <b>Continuity and market data.</b> The unchanged RM3.23 target and OUTPERFORM match this board's 5 November row. stockanalysis.com, not Kenanga, gives a 1 December close of RM2.13 (matching the cover), a 52-week range of RM0.60-2.92 (Kenanga: RM0.38-2.90; the lows differ widely) and no dividend. No non-Kenanga search was run for this row, because its own note declares no conviction and it carries no results (rules/daily-run.md step 8)."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-02",
+   "row": "Malaysia PMI (Nov-26)",
+   "msg": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>Continuity.</b> The October reading of 51.0 and the 5.3% 2026 GDP forecast match this board's 3 November PMI row. (2) <b>Digest headline.</b> Today's digest prints the macro headline 'Stalls at 50.0...' without its subject; it refers to Malaysia's manufacturing PMI. (3) <b>Charts.</b> Graphs 1-3 were read for titles only; figures here come from the text and Table 1. Table 1 shows the S&amp;P Global PMI for November as N/A. This is an Economic Viewpoint and carries no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-02",
+   "row": "Money & Credit (Oct-26)",
+   "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>Two foreign-currency deposit growth figures.</b> The money-supply section gives 19.0% (Sep: 11.0%); the deposit section gives 15.4% (Sep: 4.6%). They probably measure different aggregates, but the note does not say. (2) <b>The forecast range has moved since this board's last Money &amp; Credit row.</b> On 1 September Kenanga forecast 5.0-5.5% loan growth for 2026 and expected BNM to hold the OPR at 2.75%. Today's note 'maintains' 5.5-6.0% and expects a hike, so both views were revised in notes not on this board. The OPR view matches this board's 30 November PPI row. (3) <b>'Highest since' claims.</b> Ones checkable against Table 1 (the M3 seven-month high, the deposit and LCR four-month highs, the 5.5% January-October loan average) agree with it. The rest (March 2019, May 2023, 27 and 29 months) go beyond the table and are Kenanga's. (4) <b>Charts.</b> Graphs 1-3 were read for titles only. This is an Economic Viewpoint and carries no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
   }
  ],
  "verdict": "PASS"

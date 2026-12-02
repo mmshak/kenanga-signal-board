@@ -1,0 +1,323 @@
+{
+ "date": "2026-12-02",
+ "schema": 1,
+ "daily": {
+  "klci": 1608.4,
+  "chg": -1.03,
+  "pct": -0.06,
+  "inst": -74.3,
+  "instPct": 37.6,
+  "retail": -91.0,
+  "retailPct": 25.4,
+  "foreign": 165.3,
+  "foreignPct": 37.0,
+  "ideas": "Market Strategy: 3QCY26 Report Card; Company Update: D&O, KEEMING; Economic Viewpoint: MY Manufacturing PMI, MY Money & Credit",
+  "news": [
+   {
+    "h": "UMS Integration to acquire two factories in Vietnam for RM29.6m",
+    "body": "UMS Integration Ltd, a dual-listed precision parts maker, is acquiring two factories in Ho Chi Minh City, Vietnam, for about RM29.6m in cash, funded entirely from internal resources. (The Edge Malaysia)",
+    "takeaways": [
+     "UMS Integration is buying two factories in Ho Chi Minh City, Vietnam, for about RM29.6m in cash.",
+     "The factories have a gross floor area of 31,488 square metres on land of 15,356.5 square metres.",
+     "A sale and purchase agreement has been signed; the seller was not named.",
+     "The purchase is to be funded entirely from internal resources.",
+     "This board holds no Kenanga coverage of UMS Integration. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Datasonic buys Shah Alam property for RM49.5m to nearly double ID production capacity",
+    "body": "Datasonic Group Bhd is investing RM49.5m in a new secure identity manufacturing facility in Glenmarie, Shah Alam, to nearly double production capacity and expand its overseas business. (The Edge Malaysia)",
+    "takeaways": [
+     "Datasonic is investing RM49.5m in a secure identity manufacturing facility in Glenmarie, Shah Alam, to nearly double production capacity and grow overseas.",
+     "The digest's page-1 headline says RM50.0m; its page-2 story says RM49.5m. This board uses the story figure.",
+     "Subsidiary Datasonic Technologies Sdn Bhd signed a sale and purchase agreement with Trioxen Sdn Bhd for a freehold four-storey office block and warehouse on 9,236 sq m (2.3 acres).",
+     "The facility is targeted to be ready in 2027, funded by internal funds and bank borrowings.",
+     "This board holds no Kenanga coverage of Datasonic. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Kinergy bags RM85.5m in additional data centre jobs from Gamuda group",
+    "body": "Kinergy Advancement Bhd has secured two additional data centre electrical works contracts worth RM85.5m from a Gamuda Bhd unit, bringing the combined value of three awards to RM133.0m. (The Edge Malaysia)",
+    "takeaways": [
+     "Kinergy won two more data centre electrical works contracts from a Gamuda unit, worth RM85.5m in total.",
+     "Each contract is stated at RM42.8m; two of those make RM85.6m, so the RM85.5m total is evidently rounded. Both figures are shown as printed.",
+     "With an earlier award, the three contracts total RM133.0m.",
+     "The work covers core-and-shell electrical systems for the same hyperscale data centre developments in Bandar Spring Hill, Port Dickson.",
+     "This board holds no Kenanga coverage of Kinergy. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Cypark bags RM250.0m solar plant job in Port Dickson, order book rises to RM2.7b",
+    "body": "Cypark Resources Bhd has secured a RM250.0m EPCC contract for a 99.99MWac solar photovoltaic plant in Port Dickson, Negeri Sembilan, lifting its outstanding order book to about RM2.7b. (The Edge Malaysia)",
+    "takeaways": [
+     "Cypark won a RM250.0m contract to engineer, procure, construct and commission a 99.99MWac solar photovoltaic plant.",
+     "The project is in Pasir Panjang, Port Dickson, under the Large Scale Solar Petra 5+ programme.",
+     "The contract was awarded by Cypark's own associate, SunPark (Pasir Panjang) Sdn Bhd, to wholly owned Cypark Sdn Bhd.",
+     "Outstanding order book rises to about RM2.7b from RM2.0b at end-July.",
+     "This board holds no Kenanga coverage of Cypark. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Warisan TC seeks new tie-up with China's GAC as five-year deal ends",
+    "body": "Warisan TC Holdings Bhd said it is in talks with China's GAC Group on its exclusive distributorship of GAC vehicles in Malaysia following the expiry of the five-year deal on Nov 30. (The Edge Malaysia)",
+    "takeaways": [
+     "Warisan TC's five-year exclusive distributorship of GAC vehicles in Malaysia expired on 30 November.",
+     "Subsidiary WTC Automotif (M) Sdn Bhd is in discussions with GAC Motor International Ltd on 'potential avenues of collaboration'.",
+     "The company says business will continue as usual during the talks.",
+     "The digest gives no timeline and no financial figures.",
+     "This board holds no Kenanga coverage of Warisan TC. Digest context only; sourced to The Edge Malaysia."
+    ]
+   }
+  ],
+  "macro": [
+   {
+    "h": "US 'impressed' with Singapore's export control cooperation",
+    "region": "Global",
+    "body": "US Under Secretary of State for Economic Affairs Jacob Helberg praised Singapore's cooperation with US export controls, weeks after Washington imposed new restrictions on advanced AI chips shipped to the city state and other countries. (The Edge Malaysia)",
+    "takeaways": [
+     "A senior US official, Under Secretary of State Jacob Helberg, praised Singapore's cooperation on US export controls.",
+     "It comes weeks after the US imposed new restrictions on advanced AI chips shipped to Singapore and other countries.",
+     "Today's Kenanga strategy note links Malaysian data-centre share-price falls to the same US rule on remote access to advanced chips (16 Nov 2026).",
+     "The digest does not say whether Malaysia was discussed.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Malaysia manufacturing PMI stalls at 50.0 as confidence sinks to a 15-month low",
+    "region": "Malaysia",
+    "body": "The Manufacturing PMI fell to a neutral 50.0 in November (Oct: 51.0). Outlook: manufacturing to hold steady in 4Q26, but geopolitical risks cap momentum. (Kenanga Economic Viewpoint)",
+    "takeaways": [
+     "Malaysia's manufacturing PMI fell to a neutral 50.0 in November from 51.0 in October.",
+     "Kenanga expects manufacturing to hold steady in 4Q26, with geopolitical risks capping momentum.",
+     "The digest prints the headline without its subject ('Stalls at 50.0...'); it refers to Malaysia's manufacturing PMI.",
+     "Full detail is in today's Economic Viewpoint row on this board.",
+     "Source: Kenanga Economic Viewpoint, summarised in the digest."
+    ]
+   },
+   {
+    "h": "Anwar: Malaysia won't accept US curbs on other countries' chip investments",
+    "region": "Malaysia",
+    "body": "Malaysia will not accept any US conditions that prevent companies from China or other countries from investing in and manufacturing semiconductors in Malaysia for their respective markets, Prime Minister Datuk Seri Anwar Ibrahim said. (The Edge Malaysia)",
+    "takeaways": [
+     "The Prime Minister said Malaysia will not accept US conditions blocking chip investment by companies from China or other countries.",
+     "This covers investing in and manufacturing semiconductors in Malaysia for those companies' own markets.",
+     "The digest does not say which US conditions are meant.",
+     "No company or investment is named.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Sugar subsidy withdrawal could burden the poorest, says PM",
+    "region": "Malaysia",
+    "body": "A blanket withdrawal of sugar subsidies could place an additional burden on the poorest households, which still rely on government assistance to meet their daily needs, Prime Minister Datuk Seri Anwar Ibrahim said. (The Edge Malaysia)",
+    "takeaways": [
+     "The Prime Minister warned that a blanket withdrawal of sugar subsidies could burden the poorest households.",
+     "He said those households still rely on government assistance for daily needs.",
+     "The digest does not say whether any withdrawal has been decided.",
+     "No subsidy cost or timeline is given.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "US tariff on Malaysian goods could reach 28% if 18% rate is added \u2014 Johari Ghani",
+    "region": "Malaysia",
+    "body": "The total US tariff on Malaysian goods could reach 28% if an 18% tariff related to excess production capacity is imposed on top of the existing 10% tariff concerning forced labour, said Minister of Investment, Trade and Industry Datuk Seri Johari Abdul Ghani. (The Edge Malaysia)",
+    "takeaways": [
+     "Total US tariffs on Malaysian goods could reach 28%, the Minister of Investment, Trade and Industry said.",
+     "That would mean an 18% tariff on excess production capacity on top of the existing 10%.",
+     "The digest describes the existing 10% tariff as concerning forced labour.",
+     "The 18% tariff is a possibility, not an announced measure; no timing or product scope is given.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Bill on e-commerce to be tabled in early 2027 \u2014 deputy minister",
+    "region": "Malaysia",
+    "body": "An e-commerce bill aimed at establishing a dedicated legal framework to regulate online trading activities will be tabled in Parliament in early 2027, said Deputy Domestic Trade and Cost of Living Minister Datuk Dr Fuziah Salleh. (The Edge Malaysia)",
+    "takeaways": [
+     "An e-commerce bill will be tabled in Parliament in early 2027.",
+     "It aims to create a dedicated legal framework for online trading.",
+     "The deputy domestic trade and cost of living minister made the announcement.",
+     "The digest gives no detail on what the bill will require.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Indonesia's inflation eases to 3.01% in November, lowest in four months",
+    "region": "Asia Pacific",
+    "body": "Indonesia's annual inflation rate slowed more than expected to 3.01% in November, the lowest in four months, easing from 3.23% in October. (The Edge Malaysia)",
+    "takeaways": [
+     "Indonesia's annual inflation slowed to 3.01% in November from 3.23% in October.",
+     "It was the lowest in four months.",
+     "The slowdown was larger than expected.",
+     "The data were released on Tuesday, 1 December. The digest gives no expected figure.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "US factory activity holds strong on pickup in new orders",
+    "region": "Americas",
+    "body": "US manufacturing activity maintained momentum in November, bolstered by a pickup in new orders and hiring. The ISM manufacturing gauge ticked down 0.1 of a point to 55.4. (The Edge Malaysia)",
+    "takeaways": [
+     "The ISM manufacturing index was 55.4 in November, down 0.1 point.",
+     "Activity held up, helped by more new orders and hiring.",
+     "The digest gives no breakdown beyond new orders and hiring.",
+     "The data were released on Tuesday, 1 December.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "UK home prices dip for third straight month, Nationwide says",
+    "region": "Europe",
+    "body": "UK house prices fell for a third consecutive month according to one of the country's largest mortgage lenders, as high borrowing costs take their toll on the market. (The Edge Malaysia)",
+    "takeaways": [
+     "UK house prices fell for a third straight month, according to Nationwide.",
+     "Nationwide is one of the UK's largest mortgage lenders.",
+     "High borrowing costs are cited as the cause.",
+     "The digest gives no percentage change or price level.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   }
+  ],
+  "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/Kenanga-Today-261202-Kenanga.pdf"
+ },
+ "reports": [
+  {
+   "verified": true,
+   "result": null,
+   "conviction": "\"Moving into 4Q26 and 1Q27, given that we have seen plantation sector palm oil prices consolidated, and news of cost pressures being digested, we are positioning more constructively into planters, and add IOICORP into top picks in place of SIMEPROP.\"",
+   "prevRating": null,
+   "prevTp": null,
+   "ticker": "Market Strategy",
+   "name": "3QCY26 Report Card: Helpful Reset",
+   "type": "Market Strategy",
+   "rating": null,
+   "tp": null,
+   "price": null,
+   "divYield": null,
+   "high52": null,
+   "low52": null,
+   "mktSrc": null,
+   "flag": "Five points of caution on this row, reported as printed rather than resolved. (1) <b>What the Positive signal covers.</b> The note says it adds IOICORP 'into top picks in place of SIMEPROP', which is pick language in Kenanga's own words, so the Kenanga Signal reads Positive. It also calls IOIREIT 'our top REIT pick now', names UTDPLT 'our second preference' in plantations, calls KGB and FRONTKEN 'the two main picks in the tech sector', says 'we prefer GAMUDA' among data-centre plays, adds KJTS to its small-cap picks and pairs DAYANG instead of KEYFIELD. Exhibit 10 (Top Small-Cap Picks) lists KEEMING. Today's stand-alone KEEMING note has no pick language of its own, so that row reads None stated, as with KJTS on 3 September. This board's 1 December IOICORP Results Note also had no pick language; the pick is made here. (2) <b>Some targets in the text are older than this board's.</b> The text gives KGB a RM10.10 target (this board's 15 September row) but Exhibits 8-9 show RM11.90, as does today's D&amp;O peer table for Kelington. The text gives INFOMINA RM1.90, but this board's 16 October and 3 November rows and today's D&amp;O peer table show RM2.40. The text and exhibits give TENAGA RM16.30, but this board's 30 November row raised it to RM16.80. The exhibit price for KEEMING (RM1.80) is also below the RM2.13 on today's KEEMING note. None of these targets is used as a figure on this row. (3) <b>Sector picks table not fully reconciled.</b> Exhibit 11 still lists SIMEPROP as the property sector pick even though it leaves the top picks; the note says only that this is the 'only change in our top large cap picks'. The text says Kenanga is 'constructive' on planters; only Exhibit 7 uses the words 'an OVERWEIGHT call'. The column layout of Exhibit 11 (Overweight/Neutral/Underweight) could not be read from the PDF text, so sector weightings are not stated here, apart from gloves, which the text downgrades to Underweight. (4) <b>Slips.</b> Pages 2-8 are headed '2QCY26 Results Review' and Exhibit 6 is headed '32QCY26' and '2QCY26', though the note covers 3QCY26. There are typos ('Precentage', 'inititiated', 'investigaton', 'interestingtly', 'achiles'), Exhibit 7 repeats its building materials row, and the banks paragraph refers to 'a 25 bps rate hike in the previous year', which is unclear. (5) <b>Charts.</b> Exhibits 2-5 are images and were read for titles only; no figure here comes from them. This row carries no rating or target of its own, so those columns are empty by design, and no Analyst Signal is sought.",
+   "catalyst": "Kenanga cuts its <b>FBM KLCI end-2026 target to 1,665 from 1,700</b> (now 1,608), widening its valuation discount on data-centre overhang. 3Q26 was weaker: <b>26% of its coverage missed</b>, with <b>7 upgrades against 10 downgrades</b> and target cuts outnumbering raises 2.5 to 1. It <b>downgrades gloves to Underweight</b>, turns constructive on planters and <b>adds IOICORP to its top picks in place of SIMEPROP</b>.",
+   "quote": "Thus, in prudence we foresee that the FBM KLCI could end 2026 at 1,665 (versus previous expectation of 1,700).",
+   "summary": [
+    "The index call. Kenanga cuts its end-2026 FBM KLCI target to 1,665 from 1,700, against 1,608 now. It widens the discount it applies from 0.3 to 0.5 standard deviations below the 10-year average PER, giving 14.9x instead of 15.3x, because of the data-centre overhang. It now sees 2026 KLCI earnings growth of 6.6% excluding PCHEM (was 7.9%), or 9.6% including it (was 12.2%). With 5.4% earnings growth in FY27, its end-2027 target would be 1,760.",
+    "The results season. Across Kenanga's wider coverage, 13% of 3Q26 results beat, 61% were in line and 26% missed, against 20%, 58% and 21% in 2Q26. For KLCI stocks it was 17%, 66% and 17%. Upgrades fell to 0.7 for every downgrade (7 against 10), from 1.0x, and target cuts outnumbered raises 2.5 to 1. Technology, oil and gas, and consumer missed most. In consumer, misses came from margins, not revenue; in oil and gas from revenue, such as KEYFIELD's utilisation, MISC's tanker rates and PCHEM's plant downtime.",
+    "Sector moves. Kenanga downgrades gloves to Underweight, expecting raw material costs to fall with oil, with HARTA at UNDERPERFORM and a 95 sen target. It turns more positive on plantations, expecting CPO prices to strengthen from 1QCY27; it likes IOICORP and adds UTDPLT as its second preference. In tech it will not buy the dip across the sector and sticks with KGB and FRONTKEN. Among data-centre plays it prefers core-and-shell builder GAMUDA, mostly exposed to US clients, and sees more risk in M&E contractors.",
+    "Yield and value. After price falls, Kenanga points to MRDIY (7.7% yield) and SIME (7.6%), newly covered IOIREIT (7.5% yield; its top REIT pick) and banks (about 6%). It sees bank downside as well protected, with data-centre exposures it puts at about 1% or less. It upgraded 99SMART and PMETAL during the season because of share-price falls.",
+    "Pick changes. IOICORP replaces SIMEPROP, the only change to its top large-cap picks. In small caps, DAYANG replaces KEYFIELD and KJTS is added; Exhibit 10 also lists OCK, BAUTO, HSPLANT, AMBEST, KEEMING and SAMAIDEN. Contrarian names are SUNMED, PCHEM and WPRTS. KLCI earnings fell an estimated 1% QoQ but rose 11% YoY; 4 of the 6 KLCI banks earned less QoQ because of high bond yields, which Kenanga believes have since reversed."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/Market-Strategy-3QCY26-Report-Card-261202-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": "MP",
+   "prevTp": 0.38,
+   "ticker": "D&O",
+   "name": "D&O Green Technologies Berhad",
+   "type": "Company Updates",
+   "rating": "MP",
+   "tp": 0.38,
+   "price": 0.395,
+   "divYield": null,
+   "high52": 0.865,
+   "low52": 0.31,
+   "mktSrc": "https://stockanalysis.com/quote/klse/D_O/",
+   "flag": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>No pick language.</b> A search for all the conviction terms in rules/signals.md &sect;2 found none, so the Kenanga Signal reads None stated. (2) <b>The EPS lines do not match the profit lines.</b> The valuation table labels FY26F EPS of -9.4 sen as core EPS, but that matches the RM117m reported net loss; the RM6m core loss would be about -0.5 sen, which is what the peer table shows. FY27F EPS is 2.0 sen, although RM34m of core net profit on 1,239.5m shares is about 2.7 sen (computed here); the peer table shows 2.1 sen. The RM0.38 target equals 19x 2.0 sen. This row does not try to reconcile them. (3) <b>Provision figures are a scenario.</b> The RM100-110m of cumulative provisions is management's illustration assuming no further inventory recovery or review, not a forecast. (4) <b>Continuity and market data.</b> The unchanged RM0.38 target and MARKET PERFORM match this board's 30 November row. stockanalysis.com, not Kenanga, gives a 1 December close of RM0.395 (matching the cover), a 52-week range of RM0.31-0.865 (Kenanga: RM0.32-0.84) and no dividend. The 1.3% FY26F yield is Kenanga's forecast and is not used as the yield. No non-Kenanga search was run for this row, because it declares no Kenanga conviction and carries no results (rules/daily-run.md step 8).",
+   "catalyst": "After D&amp;O's 3QFY26 briefing, Kenanga <b>narrows its FY26 core net loss forecast to RM6m from RM21m</b> and keeps FY27. Management sees its <b>c.16% gross margin as sustainable</b> but <b>does not expect a return to historical 25-30% margins</b> in the near to medium term. Kenanga keeps <b>MARKET PERFORM</b> and its <b>RM0.38 target</b>.",
+   "quote": "Management does not envisage a return to historical GP margins of 25\u201330% in the near to medium term, given the stronger MYR, elevated material costs and limited pricing flexibility.",
+   "summary": [
+    "The call. Kenanga keeps MARKET PERFORM and its RM0.38 target, on an unchanged 19x FY27F PER, which it says is 1 standard deviation below the 5-year mean. That is 3.8% below the RM0.395 price (computed here). It narrows its FY26 core net loss forecast to RM6m from RM21m after raising gross margin assumptions, and keeps FY27 (core net profit RM34m in its table).",
+    "Margins. Management believes the current gross margin of about 16% is sustainable if monthly revenue stays at RM86-90m. Its Reset & Remodel programme delivered RM47.3m of gross benefits by September 2026, mainly material cost savings (RM27.1m) and selective price increases (RM18.0m). Further savings should slow, and management does not expect a return to 25-30% margins soon, citing a stronger ringgit, high material costs and limited pricing power.",
+    "Inventory. Gross inventory fell to RM299m in September 2026 from RM322m at end-FY25. About RM150m of gross legacy inventory remains, against provisions of about RM85m; if nothing more is recovered, cumulative provisions could reach RM100-110m in FY27, though recoveries could reverse some. The legacy review is targeted for 1HFY27 but could run into 3QFY27.",
+    "Demand. Management expects monthly revenue of RM86-90m in 4QFY26, a seasonally softer 1QFY27, and mid-to-high single-digit revenue growth in FY27, with limited visibility. Weaker car demand in China is partly offset by vehicle exports, and BMW's Neue Klasse iX3, with about 100,000 orders, could help its car LED sales. Plants are running at close to 90%, with selective expansion for smart LED and Spice products.",
+    "New businesses. Dominant Electronics should break even in 4QFY26 and turn profitable in FY27; programmes entering production rise from 4 in FY25 to 11 in FY26 and 14 in FY27, with OEM/Tier-1 customers up from 3 to 9. Proton, Perodua and PACCAR programmes are coming, some Proton ones from June-July 2027 subject to final nominations. D&amp;O has also finished core R&amp;D on its own smart RGB LED driver chip, which could allow 10-15% lower prices; trials are due in 2Q-3QFY27, launch in 4QFY27 and first revenue in 2QFY28."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/DO-261202-CU-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": "OP",
+   "prevTp": 3.23,
+   "ticker": "KEEMING",
+   "name": "Kee Ming Group Berhad",
+   "type": "Company Updates",
+   "rating": "OP",
+   "tp": 3.23,
+   "price": 2.13,
+   "divYield": null,
+   "high52": 2.92,
+   "low52": 0.6,
+   "mktSrc": "https://stockanalysis.com/quote/klse/KEEMING/",
+   "flag": "Five points of caution on this row, reported as printed rather than resolved. (1) <b>No pick declaration in this note.</b> The conviction-term search finds only 'We like KEEMING due to:' at the start of the investment case and 'positions KEEMING favourably'. This board treats 'we like' as investment-case language, not a pick, as with BAUTO (11 September) and KEYFIELD (18 September), so the Kenanga Signal reads None stated. Today's Market Strategy note lists KEEMING among its Top Small-Cap Picks (Exhibit 10) and in the utilities 'picks' column of Exhibit 7; that is recorded on the Market Strategy row, as KJTS was on 3 September. (2) <b>Two different totals for FY27 contract wins.</b> The note says this fourth win brings 'cumulative new wins to RM168m', which fits its statement that this is 11% above FY26 revenue of RM151.5m. It later gives 'YTD job wins of RM244m', 69% of its RM353m assumption. The note does not reconcile the two. (3) <b>Estimates and scenarios.</b> The RM12m gross profit assumes a 20% margin. The c.15x sector multiple is a scenario if up to 50% of data-centre exposure is at risk, not a target change. This board computes that 15x FY28F EPS of 14.7 sen would be about RM2.21; Kenanga does not state that figure. (4) <b>Peer table differs slightly.</b> Page 3 shows FY27 EPS of 10.2 sen and growth of 102.5%/44.5%, against 10.1 sen and 43.3%/44.9% in the summary table. This row uses the summary table. (5) <b>Continuity and market data.</b> The unchanged RM3.23 target and OUTPERFORM match this board's 5 November row. stockanalysis.com, not Kenanga, gives a 1 December close of RM2.13 (matching the cover), a 52-week range of RM0.60-2.92 (Kenanga: RM0.38-2.90; the lows differ widely) and no dividend. No non-Kenanga search was run for this row, because its own note declares no conviction and it carries no results (rules/daily-run.md step 8).",
+   "catalyst": "KEEMING won a <b>RM62m electrical subcontract for a data-centre development</b>, its fourth win of FY27 and its second large data-centre job within a month. Kenanga estimates the order book at <b>RM315m</b> and keeps forecasts, <b>OUTPERFORM</b> and its <b>RM3.23 target</b>, but warns it <b>may revise M&amp;E sector target PERs</b> on data-centre policy risk.",
+   "quote": "We expect KEEMING's DC order book replenishment to remain resilient in the near term, given its exclusive exposure to US hyperscalers, which are less exposed to risks arising from US chip export restrictions.",
+   "summary": [
+    "The call. Kenanga keeps OUTPERFORM and its RM3.23 target, on 22x FY28F EPS, 51.6% above the RM2.13 price (computed here; the peer table agrees). Forecasts are unchanged at FY27F core net profit of RM33.0m and FY28F RM47.7m (year to March), because the win falls within its RM353m FY27 order assumption.",
+    "The contract. KEEMING accepted a letter of award from a third-party contractor for RM62m of electrical works at a data-centre development, covering supply, installation, testing, commissioning, warranty and maintenance. Completion is due by 14 January 2028 (4QFY28), about 13.5 months. Kenanga estimates about RM12m of gross profit at an assumed 20% margin, mostly in FY28F. It is the fourth win of FY27, and two data-centre contracts worth RM106m came within a month.",
+    "Order and tender books. Kenanga estimates the outstanding order book at RM315m, 2.1x FY26 revenue, with data centres 39% and high-voltage (HV) work 27%. The tender book is about RM3b: data centres 43%, industrial 27% and clean energy 23%. The cover says non-data-centre projects are 57% of it.",
+    "Outlook. Kenanga expects data-centre orders to keep coming in the near term because all of KEEMING's data-centre clients are US hyperscalers, which it sees as less exposed to US chip export curbs. Beyond data centres, it sees HV infrastructure, semiconductor plants and solar interconnection as the next growth drivers. Its investment case also cites the solar-interconnection link through associate SLVEST and four completed data-centre projects.",
+    "The caveat. Given recent data-centre policy developments and weaker sentiment, Kenanga will reassess data-centre exposure across its M&E coverage and may cut target PERs. If up to 50% of that exposure faced slower growth, the sector multiple could fall to about 15x, against the 22x used here. Risks named are execution, reliance on subcontractors and working capital."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/KEEMING-261202-CU-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "flag": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>Continuity.</b> The October reading of 51.0 and the 5.3% 2026 GDP forecast match this board's 3 November PMI row. (2) <b>Digest headline.</b> Today's digest prints the macro headline 'Stalls at 50.0...' without its subject; it refers to Malaysia's manufacturing PMI. (3) <b>Charts.</b> Graphs 1-3 were read for titles only; figures here come from the text and Table 1. Table 1 shows the S&amp;P Global PMI for November as N/A. This is an Economic Viewpoint and carries no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought.",
+   "result": null,
+   "conviction": null,
+   "prevRating": null,
+   "prevTp": null,
+   "ticker": "Malaysia PMI (Nov-26)",
+   "name": "Malaysia Manufacturing PMI (Nov-26): Stalls at 50.0 as confidence sinks to a 15-month low",
+   "type": "Economic Viewpoint",
+   "rating": null,
+   "tp": null,
+   "price": null,
+   "macro": true,
+   "catalyst": "Malaysia's <b>manufacturing PMI fell to a neutral 50.0 in November</b> (Oct: 51.0) as new orders, output and export orders slipped, and <b>business confidence hit a 15-month low</b>. Kenanga sees stable but fading momentum in 4Q26 and <b>keeps its 2026 GDP forecast at 5.3%</b>, with risks tilted to the downside.",
+   "quote": "We maintain our 2026 GDP growth forecast at 5.3% (2025: 5.2%), but see risks tilted to the downside.",
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/EV_PMI_Nov26_261202-Kenanga.pdf",
+   "summary": [
+    "The headline. The PMI fell to 50.0 in November from 51.0, meaning flat conditions midway through 4Q26. Slight falls in output and new orders offset further gains in jobs and inventories. Table 1 shows readings of 49.9 in September and a 2025 average of 50.1.",
+    "Demand. New orders fell after rising in October, as firms reported fewer new clients and weak demand, and output slipped with sales. New export orders fell for the first time in three months.",
+    "Supply and prices. Purchasing fell as firms cut input buying, but stocks of purchases rose for a third month ahead of an expected pickup in sales. Supplier delivery times lengthened for a 12th month on geopolitical disruption, port congestion and slower customs clearance, though by the least since August. Input cost inflation eased and output prices rose more slowly.",
+    "Jobs, confidence and the region. Employment rose for a fourth month, but at the slowest pace of the run. Business confidence fell to a 15-month low as the Middle East war clouded the outlook. Elsewhere, Taiwan's PMI rose to 55.7 (Oct: 54.9) and Japan's to 53.6 (Oct: 53.3).",
+    "Outlook. Kenanga expects stable conditions in 4Q26 but fading momentum. With firms building stock despite weaker demand, inventory drawdowns in 1Q27 could weigh on output if sales do not improve; the Middle East war is the key risk. S&P Global's mapping puts a 50.0 reading at about 5.3% GDP growth, and Kenanga keeps its 2026 forecast at 5.3% (2025: 5.2%), with risks to the downside."
+   ]
+  },
+  {
+   "verified": true,
+   "flag": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>Two foreign-currency deposit growth figures.</b> The money-supply section gives 19.0% (Sep: 11.0%); the deposit section gives 15.4% (Sep: 4.6%). They probably measure different aggregates, but the note does not say. (2) <b>The forecast range has moved since this board's last Money &amp; Credit row.</b> On 1 September Kenanga forecast 5.0-5.5% loan growth for 2026 and expected BNM to hold the OPR at 2.75%. Today's note 'maintains' 5.5-6.0% and expects a hike, so both views were revised in notes not on this board. The OPR view matches this board's 30 November PPI row. (3) <b>'Highest since' claims.</b> Ones checkable against Table 1 (the M3 seven-month high, the deposit and LCR four-month highs, the 5.5% January-October loan average) agree with it. The rest (March 2019, May 2023, 27 and 29 months) go beyond the table and are Kenanga's. (4) <b>Charts.</b> Graphs 1-3 were read for titles only. This is an Economic Viewpoint and carries no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought.",
+   "result": null,
+   "conviction": null,
+   "prevRating": null,
+   "prevTp": null,
+   "ticker": "Money & Credit (Oct-26)",
+   "name": "Malaysia Money & Credit (Oct-26): Near the peak: BNM set for a one-and-done hike in 1Q27",
+   "type": "Economic Viewpoint",
+   "rating": null,
+   "tp": null,
+   "price": null,
+   "macro": true,
+   "catalyst": "Malaysia's <b>loan growth rose to 6.2% YoY in October</b>, a 27-month high, while <b>deposit growth jumped to 6.2%</b>, the highest since May 2023, and M3 growth rose to 5.8%. Kenanga <b>keeps its 5.5-6.0% loan growth forecast</b> for 2026 and 2027, and expects <b>a single 25bp OPR hike to 3.00% in 1Q27</b>, then a hold.",
+   "quote": "We expect BNM to deliver a single 25 bps OPR hike to 3.00% in 1Q27 and then stay on hold.",
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/EV_Money-Credit_Oct26_261202-Kenanga.pdf",
+   "summary": [
+    "Money supply. M3 growth rose to 5.8% YoY in October from 5.4%. Faster growth in demand deposits (8.0%) and foreign currency deposits (19.0%) contributed 3.9 percentage points (Sep: 3.0). Month on month, M3 rose 1.3%, a seven-month high, adding RM34.3b (Sep: RM22.6b).",
+    "Where it came from. Claims on the private sector rose 6.8%, the highest since March 2019, as private loans grew 6.6% and securities holdings 8.0%. Net foreign assets rose 10.9%, a 29-month high, driven by a 34.6% rise in the banking system's net foreign assets. Growth in net claims on government eased to 1.6% from 1.8%.",
+    "Loans. Loan growth rose to 6.2% from 6.1%, a 27-month high. By purpose, working capital (7.4%), construction (7.6%) and non-residential property (8.3%) contributed 2.8 points. By sector, manufacturing (7.5%), information and communication (52.5%) and transport and storage (6.9%) contributed 1.2 points. Month on month, net new lending slowed to RM16.3b from RM20.9b.",
+    "Deposits. Deposit growth jumped to 6.2% from 5.2%, the highest since May 2023. Foreign currency deposits rose 15.4%, a four-month high, and demand deposits 7.4%, more than offsetting slower savings deposits (1.7%). Deposits rose RM26.4b in the month. The liquidity coverage ratio rose to 149.3% from 144.8%, which Kenanga says shows no funding pressure.",
+    "Outlook. Kenanga keeps its 5.5-6.0% loan growth forecast for 2026 (2025: 4.8%) and the same range for 2027. January-October growth averaged 5.5%. It expects softer global growth, rising costs and a higher base to slow borrowing in 2027 from about 6.0% at end-2026, especially by companies. It expects one 25bp OPR hike to 3.00% in 1Q27, calling it normalisation rather than the start of a tightening cycle, to avoid wider rate gaps and pressure on the ringgit. October headline inflation was 1.9%."
+   ]
+  }
+ ]
+}
