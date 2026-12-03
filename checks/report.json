@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T13:41:42.009Z",
+ "generatedAt": "2026-12-03T15:37:52.017Z",
  "dates": [
   "2026-08-24",
   "2026-08-26",
@@ -60,10 +60,11 @@
   "2026-11-23",
   "2026-11-30",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
- "rows": 269,
- "verified": 268,
+ "rows": 271,
+ "verified": 270,
  "checksRun": [
   "C01-parse",
   "C02-schema",
@@ -1260,6 +1261,18 @@
    "date": "2026-12-02",
    "row": "Money & Credit (Oct-26)",
    "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>Two foreign-currency deposit growth figures.</b> The money-supply section gives 19.0% (Sep: 11.0%); the deposit section gives 15.4% (Sep: 4.6%). They probably measure different aggregates, but the note does not say. (2) <b>The forecast range has moved since this board's last Money &amp; Credit row.</b> On 1 September Kenanga forecast 5.0-5.5% loan growth for 2026 and expected BNM to hold the OPR at 2.75%. Today's note 'maintains' 5.5-6.0% and expects a hike, so both views were revised in notes not on this board. The OPR view matches this board's 30 November PPI row. (3) <b>'Highest since' claims.</b> Ones checkable against Table 1 (the M3 seven-month high, the deposit and LCR four-month highs, the 5.5% January-October loan average) agree with it. The rest (March 2019, May 2023, 27 and 29 months) go beyond the table and are Kenanga's. (4) <b>Charts.</b> Graphs 1-3 were read for titles only. This is an Economic Viewpoint and carries no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-03",
+   "row": "GAMUDA",
+   "msg": "Six points of caution on this row, reported as printed rather than resolved. (1) <b>'We continue to like' is not a pick declaration.</b> A search for all the conviction terms in rules/signals.md &sect;2 found only the investment-case wording 'We continue to like GAMUDA for...', which is treated as None stated, as on the 15 October and 17 November rows. Yesterday's Market Strategy note said 'we prefer GAMUDA' among data-centre plays; that is in a different report, so it does not set this row's signal (same treatment as KEEMING on 2 December). (2) <b>Parramatta contract described in the wrong currency.</b> Today's note lists the earlier award as 'AUD2.0b Parramatta ISD (Sep 2026)'. This board's 7 September row, from Kenanga's own note, recorded station works of AUD880m (c.RM2.54b) with Gamuda's share at RM2.0b. 'AUD2.0b' looks like a slip for RM2.0b (inferred). That row also gave a 6%-8% PBT margin for Parramatta; today's Pyrmont contract is put at 6%. (3) <b>IJM target differs from this board.</b> The valuation paragraph cites IJM (OP; TP: RM3.63). This board's latest IJM row (13 October) shows RM3.35, and the 17 November GAMUDA note also cited RM3.35. No IJM note with RM3.63 is on this board. It is not used as a figure here. (4) <b>Order-book arithmetic.</b> 17 November's record RM66.0b plus today's RM2.10b is about RM68.1b, against the RM68.0b stated; YTD wins of RM16.9b plus RM2.10b give RM19.0b, which matches (computed here). (5) <b>Carried over from earlier notes.</b> The SoP deducts net debt of RM1,656.2m, while the balance sheet implies about RM7,944m for FY27F (borrowings RM9,148m less cash RM1,204m, computed here). The ratio table's ROE (3.9%) and ROA (8.8%) for FY26 still look swapped against the DuPont ROE of 8.3% (inferred). The SoP divides by 6,049.0m shares; Stock Information shows 6,069.6m. (6) <b>Market data.</b> Kenanga's 52-week range is RM3.73-5.30; stockanalysis.com, not Kenanga, gives RM3.70-5.28, a previous close of RM4.59 (matching the cover), a 3 December close of RM4.63 and a 2.16% trailing yield. No results and no Kenanga conviction, so no non-Kenanga search was run (rules/daily-run.md step 8) and the Analyst Signal is not shown."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-03",
+   "row": "MY Sovereign Rating (Fitch)",
+   "msg": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>Budget note date.</b> The note refers to 'our Budget 2027 view (10 October)'; 10 October 2026 was a Saturday, and this board holds no Kenanga Budget 2027 review dated that day. The date is reported as printed. (2) <b>Fitch's 2027 deficit.</b> Table 1 shows Fitch's 2027 fiscal deficit forecast as N/A; the text says Fitch cites the Budget 2027 target of 3.3%, which is the MoF figure, not a Fitch forecast. (3) <b>Charts.</b> Graph 1 (rating history) is an image and was read for its title only; no figure here comes from it. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
   }
  ],
  "verdict": "PASS"

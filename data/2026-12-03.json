@@ -1,0 +1,240 @@
+{
+ "date": "2026-12-03",
+ "schema": 1,
+ "daily": {
+  "klci": 1602.7,
+  "chg": -5.67,
+  "pct": -0.35,
+  "inst": 84.5,
+  "instPct": 41.6,
+  "retail": -11.3,
+  "retailPct": 23.6,
+  "foreign": -72.2,
+  "foreignPct": 34.8,
+  "ideas": "Company Update: GAMUDA; Economic Viewpoint: MY Sovereign Credit Rating",
+  "news": [
+   {
+    "h": "Spritzer proposes one-for-one bonus issue, ESOS scheme",
+    "body": "Spritzer Bhd has proposed a one-for-one bonus issue of up to 644.6m new shares to boost trading liquidity after a share-price rally this year, plus an employees' share option scheme of up to 64.5m options. (The Edge Malaysia)",
+    "takeaways": [
+     "Spritzer proposes a one-for-one bonus issue of up to 644.6m new shares, to improve trading liquidity after this year's share-price rally.",
+     "The bonus shares will be issued in a single tranche; the entitlement date is still to be fixed.",
+     "Separately, it proposes a five-year ESOS of up to 64.5m options, 5.0% of the enlarged share base.",
+     "The ESOS is meant to reward and retain staff and align them with shareholders.",
+     "This board holds no Kenanga coverage of Spritzer. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Adnex secures RM28.5m Menara TNB Gold fit-out contract",
+    "body": "Adnex Group Bhd has secured a RM28.5m interior fit-out contract at Menara TNB Gold in Kuala Lumpur, lifting its order book by 84.0% to RM62.5m from RM34.0m at end-September. (The Edge Malaysia)",
+    "takeaways": [
+     "Adnex won a RM28.5m contract for interior fit-out works and services at Menara TNB Gold, Kuala Lumpur.",
+     "Its order book rises 84.0% to RM62.5m, from RM34.0m at end-September.",
+     "Subsidiary Adnex Interior Solution Sdn Bhd accepted the letter of award.",
+     "The award came from Cushman and Wakefield Malaysia Sdn Bhd.",
+     "This board holds no Kenanga coverage of Adnex. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "AWC secures ECRL maintenance works contract",
+    "body": "AWC Bhd has secured a two-year, RM8.4m contract to carry out maintenance works on the East Coast Rail Link. (The Edge Malaysia)",
+    "takeaways": [
+     "AWC won a two-year, RM8.4m maintenance contract on the East Coast Rail Link.",
+     "The work covers inspections and minor repairs on building, water supply and drainage equipment.",
+     "Subsidiary Ambang Wira Sdn Bhd was awarded the contract by ECRL Operation Sdn Bhd.",
+     "AWC says it expands its presence in rail infrastructure maintenance.",
+     "This board holds no Kenanga coverage of AWC. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "IWCity to dispose of Johor land for RM16.9m",
+    "body": "Iskandar Waterfront City Bhd's subsidiary Bayou Management Sdn Bhd is selling 1.07 hectares of freehold vacant land in Johor to Nexa Southern Sdn Bhd for RM16.9m. (The Edge Malaysia)",
+    "takeaways": [
+     "IWCity's wholly owned unit Bayou Management is selling 1.07 hectares of freehold vacant land in Johor for RM16.9m.",
+     "The buyer is Nexa Southern Sdn Bhd; the agreement was signed on 1 December.",
+     "Payment is RM11.5m in cash and RM5.4m in kind.",
+     "The in-kind part is three commercial units to be built on the land, each valued at RM1.8m.",
+     "This board holds no Kenanga coverage of IWCity. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Tegra sells 8.5% stake in Microlink for RM13.7m, cuts holding to below 10.0%",
+    "body": "Tegra Bhd, formerly Omesti Bhd, has sold an 8.5% stake in Microlink Solutions Bhd for RM13.7m in cash to fund working capital, cutting its holding to about 9.9%. (The Edge Malaysia)",
+    "takeaways": [
+     "Tegra (formerly Omesti) sold 8.5% of Microlink Solutions for RM13.7m in cash.",
+     "Its holding falls to about 9.9%.",
+     "Subsidiary Omesti Holdings sold 137.0m shares at 10 sen each in off-market deals on 30 November.",
+     "The proceeds fund working capital; the buyers were not named.",
+     "This board holds no Kenanga coverage of Tegra or Microlink. Digest context only; sourced to The Edge Malaysia."
+    ]
+   }
+  ],
+  "macro": [
+   {
+    "h": "Japan's Katayama to hold online talks with US Treasury's Bessent, TV Asahi says",
+    "region": "Global",
+    "body": "Japan's Finance Minister Satsuki Katayama will hold an online meeting with US Treasury Secretary Scott Bessent on Thursday to discuss the yen's recent weakness, TV Asahi reported. (Reuters)",
+    "takeaways": [
+     "Japan's finance minister is to hold online talks with the US Treasury Secretary on Thursday.",
+     "The topic is the yen's recent weakness.",
+     "The digest's forex table shows USD/YEN at 161.38 on 2 December, up 1.01% on the day.",
+     "The report comes from broadcaster TV Asahi; no outcome is given.",
+     "Digest context only; sourced to Reuters."
+    ]
+   },
+   {
+    "h": "Fitch outlook turns positive for the first time in 18 years",
+    "region": "Malaysia",
+    "body": "On 1 December, Fitch Ratings affirmed Malaysia's long-term foreign-currency IDR at BBB+ and revised the outlook to positive from stable. Market impact: supportive for the medium term, not a near-term driver. (Kenanga Economic Viewpoint)",
+    "takeaways": [
+     "Fitch affirmed Malaysia at BBB+ on 1 December and moved the outlook to positive from stable.",
+     "Kenanga calls it supportive for the medium term, not a near-term market driver.",
+     "It is Fitch's first positive outlook on Malaysia since January 2008.",
+     "Full detail is in today's Economic Viewpoint row on this board.",
+     "Source: Kenanga Economic Viewpoint, summarised in the digest."
+    ]
+   },
+   {
+    "h": "Anwar says govt mulling multi-tier electricity rates for data centres, no hike for domestic users",
+    "region": "Malaysia",
+    "body": "The government will study a multi-tier water and electricity tariff policy for data centres, multinationals and high-profit companies, without raising rates for domestic consumers, said Prime Minister Datuk Seri Anwar Ibrahim. (The Edge Malaysia)",
+    "takeaways": [
+     "The government will study multi-tier water and electricity tariffs for data centres, multinationals and high-profit companies.",
+     "Rates for domestic consumers would not rise, the Prime Minister said.",
+     "It is a study, not a decided policy; no rates or timeline are given.",
+     "Today's Kenanga GAMUDA note names data-centre tenders as part of its investment case; the digest does not link the two.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Govt mulls new legal framework to regulate private hospital charges, says Amir Hamzah",
+    "region": "Malaysia",
+    "body": "The government is studying a new legal framework to regulate private hospital charges amid concerns that rising healthcare costs are pushing up medical insurance and takaful premiums. (The Edge Malaysia)",
+    "takeaways": [
+     "The government is studying a new legal framework to regulate private hospital charges.",
+     "The concern is that rising healthcare costs are pushing up medical insurance and takaful premiums.",
+     "The digest attributes the remarks to Amir Hamzah.",
+     "No draft, timeline or price caps are given.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Govt to present progressive wage policy assessment on Dec 15",
+    "region": "Malaysia",
+    "body": "The government will present an assessment of the Progressive Wage Policy to the Economy Ministry on Dec 15, covering its impact on workers, employers and the sustainability of wage increases. (The Malaysian Reserve)",
+    "takeaways": [
+     "An assessment of the Progressive Wage Policy goes to the Economy Ministry on 15 December.",
+     "It covers the impact on workers and employers.",
+     "It also covers whether the wage increases are sustainable.",
+     "The digest gives no findings.",
+     "Digest context only; sourced to The Malaysian Reserve."
+    ]
+   },
+   {
+    "h": "Nga: eSPA to be made mandatory for housing transactions from Jan 1, 2027",
+    "region": "Malaysia",
+    "body": "The Housing and Local Government Ministry will make the electronic sale and purchase agreement (eSPA) mandatory for all housing development transactions under Act 118, effective Jan 1, 2027. (The Edge Malaysia)",
+    "takeaways": [
+     "Electronic sale and purchase agreements become mandatory for housing development transactions from 1 January 2027.",
+     "The rule applies under the Housing Development (Control and Licensing) Act 1966 (Act 118).",
+     "The Ministry of Housing and Local Government (KPKT) will enforce it.",
+     "The digest attributes the announcement to Nga.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "China confident in achieving 2026 economic targets, premier says",
+    "region": "Asia Pacific",
+    "body": "China's Premier Li Qiang expressed confidence that the economy would hit its annual targets and pledged to improve policy effectiveness, Xinhua reported. (Reuters)",
+    "takeaways": [
+     "China's premier said the economy would meet its 2026 targets.",
+     "He pledged to make policy more effective.",
+     "The remarks were reported by state media Xinhua on Wednesday.",
+     "The digest does not state the targets or any new measures.",
+     "Digest context only; sourced to Reuters."
+    ]
+   },
+   {
+    "h": "US companies added 76,000 jobs in November, ADP data show",
+    "region": "Americas",
+    "body": "US private-sector payrolls rose by 76,000 in November after a revised 67,000 increase in October, according to ADP Research. (The Edge Malaysia)",
+    "takeaways": [
+     "US private payrolls rose 76,000 in November, per ADP.",
+     "October was revised to a 67,000 gain.",
+     "The digest reads it as evidence of a stable labour market.",
+     "The data were released on Wednesday, 2 December.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "November inflation drop not a game changer for ECB, Kocher says",
+    "region": "Europe",
+    "body": "A bigger-than-expected drop in euro zone inflation in November does not fundamentally alter the outlook and a rate hike may be needed this month, ECB policymaker Martin Kocher said. (Reuters)",
+    "takeaways": [
+     "Euro zone inflation fell more than expected in November.",
+     "ECB policymaker Martin Kocher said that does not fundamentally change the outlook.",
+     "He said a rate hike may be needed this month.",
+     "He cited upside risks from wages, food and energy. The digest gives no inflation figure.",
+     "Digest context only; sourced to Reuters."
+    ]
+   }
+  ],
+  "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/Kenanga-Today-261203-Kenanga.pdf"
+ },
+ "reports": [
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": "OP",
+   "prevTp": 5.9,
+   "ticker": "GAMUDA",
+   "name": "Gamuda Berhad",
+   "type": "Company Updates",
+   "rating": "OP",
+   "tp": 5.9,
+   "price": 4.59,
+   "divYield": 2.16,
+   "high52": 5.28,
+   "low52": 3.7,
+   "mktSrc": "https://stockanalysis.com/quote/klse/GAMUDA/",
+   "flag": "Six points of caution on this row, reported as printed rather than resolved. (1) <b>'We continue to like' is not a pick declaration.</b> A search for all the conviction terms in rules/signals.md &sect;2 found only the investment-case wording 'We continue to like GAMUDA for...', which is treated as None stated, as on the 15 October and 17 November rows. Yesterday's Market Strategy note said 'we prefer GAMUDA' among data-centre plays; that is in a different report, so it does not set this row's signal (same treatment as KEEMING on 2 December). (2) <b>Parramatta contract described in the wrong currency.</b> Today's note lists the earlier award as 'AUD2.0b Parramatta ISD (Sep 2026)'. This board's 7 September row, from Kenanga's own note, recorded station works of AUD880m (c.RM2.54b) with Gamuda's share at RM2.0b. 'AUD2.0b' looks like a slip for RM2.0b (inferred). That row also gave a 6%-8% PBT margin for Parramatta; today's Pyrmont contract is put at 6%. (3) <b>IJM target differs from this board.</b> The valuation paragraph cites IJM (OP; TP: RM3.63). This board's latest IJM row (13 October) shows RM3.35, and the 17 November GAMUDA note also cited RM3.35. No IJM note with RM3.63 is on this board. It is not used as a figure here. (4) <b>Order-book arithmetic.</b> 17 November's record RM66.0b plus today's RM2.10b is about RM68.1b, against the RM68.0b stated; YTD wins of RM16.9b plus RM2.10b give RM19.0b, which matches (computed here). (5) <b>Carried over from earlier notes.</b> The SoP deducts net debt of RM1,656.2m, while the balance sheet implies about RM7,944m for FY27F (borrowings RM9,148m less cash RM1,204m, computed here). The ratio table's ROE (3.9%) and ROA (8.8%) for FY26 still look swapped against the DuPont ROE of 8.3% (inferred). The SoP divides by 6,049.0m shares; Stock Information shows 6,069.6m. (6) <b>Market data.</b> Kenanga's 52-week range is RM3.73-5.30; stockanalysis.com, not Kenanga, gives RM3.70-5.28, a previous close of RM4.59 (matching the cover), a 3 December close of RM4.63 and a 2.16% trailing yield. No results and no Kenanga conviction, so no non-Kenanga search was run (rules/daily-run.md step 8) and the Analyst Signal is not shown.",
+   "catalyst": "Gamuda won its <b>fourth Sydney Metro West contract</b>, the AUD762m (c.RM2.10b) Pyrmont Integrated Station Development, plus <b>50:50 rights to a c.RM1.7b GDV</b> residential development. FY27 YTD wins reach <b>RM19.0b</b> (63% of Kenanga's RM30.0b assumption) and the order book a <b>record RM68.0b</b>. Forecasts, <b>OUTPERFORM and the RM5.90 SoP target</b> are unchanged, 28.5% above RM4.59.",
+   "quote": "This award lifts YTD FY27 job wins to RM19.0b (63% of our RM30.0b FY27 target) and expands the outstanding order book to an all-time high of RM68.0b, easily surpassing management\u2019s RM50.0b end-2026 target.",
+   "summary": [
+    "The award. On 2 December Gamuda announced that its indirect wholly owned subsidiary Gamuda Engineering Pty Ltd won the AUD762m (c.RM2.10b) Sydney Metro West Pyrmont Integrated Station Development contract from Sydney Metro. Works on the station and related infrastructure start immediately, with completion targeted by April 2031. Kenanga expects a 6% PBT margin.",
+    "The property kicker. The award also gives Gamuda (Australia) Pty Ltd 50:50 development rights, with Pyrmont Lane Pty Ltd, for a transport-oriented residential project near Darling Harbour, with an estimated GDV of about AUD630m (c.RM1.7b). Kenanga keeps its forecasts unchanged and does not discuss a value for these rights.",
+    "The order book. This is Gamuda Engineering's fourth Sydney Metro West contract since 2022, after the Western Tunnelling Package (Mar 2022), Station Package West (Dec 2025) and Parramatta ISD (Sep 2026). FY27 YTD job wins reach RM19.0b, 63% of Kenanga's RM30.0b full-year assumption, and the outstanding order book hits a record RM68.0b, well past management's RM50.0b end-2026 target.",
+    "The pipeline. Kenanga calls Gamuda the frontrunner for upcoming tenders at the Springhill data centre campus, having won all four contracts awarded there since April. At home it points to the Northern Perak water project. Abroad, Gamuda is shortlisted for the NSW high-speed rail project, infrastructure projects in Brisbane and New Zealand's Northland Corridor highway.",
+    "The call. Forecasts are maintained: job wins of RM30b (FY27) and RM25b (FY28), property sales of RM3.5b and RM4.5b, and core net profit of RM1,388m (+31.9%) and RM1,780m (+28.2%), against consensus of RM1,424m and RM1,830m. OUTPERFORM and the RM5.90 SoP target are unchanged, with construction at 22x CY27 PER and a 5% premium for a 4-star ESG rating; the peer table shows 28.5% upside and a 2.2% yield. Risks are local project delays, input costs and labour shortages, overseas policy and forex risk, and liquidated damages."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/GAMUDA-261203-CU-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "flag": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>Budget note date.</b> The note refers to 'our Budget 2027 view (10 October)'; 10 October 2026 was a Saturday, and this board holds no Kenanga Budget 2027 review dated that day. The date is reported as printed. (2) <b>Fitch's 2027 deficit.</b> Table 1 shows Fitch's 2027 fiscal deficit forecast as N/A; the text says Fitch cites the Budget 2027 target of 3.3%, which is the MoF figure, not a Fitch forecast. (3) <b>Charts.</b> Graph 1 (rating history) is an image and was read for its title only; no figure here comes from it. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought.",
+   "result": null,
+   "conviction": null,
+   "prevRating": null,
+   "prevTp": null,
+   "ticker": "MY Sovereign Rating (Fitch)",
+   "name": "Malaysia Sovereign Credit Rating: Fitch outlook turns positive for the first time in 18 years",
+   "type": "Economic Viewpoint",
+   "rating": null,
+   "tp": null,
+   "price": null,
+   "macro": true,
+   "catalyst": "On 1 December <b>Fitch affirmed Malaysia at BBB+ and moved the outlook to positive</b> from stable, its first positive outlook since January 2008. Kenanga now expects a <b>Fitch upgrade to A- in 1H28</b>, after GE16, and calls the move <b>supportive for the medium term, not a near-term market driver</b>.",
+   "quote": "Our view: we now see a Fitch upgrade to A- in 1H28, after GE16 (4Q27 is the upside case); we still see S&P moving to A in 2029, with Moody's likely to follow",
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/EV_MY_Sovereign-Credit-Rating_261203-Kenanga.pdf",
+   "summary": [
+    "The action. On 1 December Fitch affirmed Malaysia's long-term foreign-currency issuer default rating at BBB+ and revised the outlook to positive from stable. It is Fitch's first positive outlook on Malaysia since January 2008, and its first positive action since it cut the rating to BBB+ from A- in December 2020. Kenanga says this runs ahead of its own Budget 2027 view, which expected all three ratings to hold through 2027; Moody's (A3) and S&P (A-) remain on stable outlooks.",
+    "Fitch's reasons. Fitch ties the outlook to strong medium-term growth, driven by manufacturing investment and Malaysia's role in chip supply chains, which it expects to support fiscal consolidation. It forecasts GDP growth of 5.3% in 2026, 4.8% in 2027 and 4.3% in 2028 (Kenanga: 5.3% and 5.0%). It expects data centre construction to slow, and Kenanga flags the US licence requirement on advanced AI chip shipments to Malaysia, in force since 19 November, as the risk to watch.",
+    "Fiscal path. Fitch sees the federal deficit narrowing to 3.6% of GDP in 2026 from 3.8% (Kenanga and MoF: 3.6%) and expects the 3.0% legal target to be met by 2028. Subsidy and social assistance allocations rise by nearly 35%; MoF figures put that line at RM74.5b in 2026 (2025: RM55.3b). Fitch-measured general government debt falls to about 69% of GDP by 2028 from 74.3% in 2025; Kenanga sees federal debt at 63.6% of GDP in 2026 and 62.1% in 2027.",
+    "Buffers and politics. Current account surpluses have run for almost three decades, and reserves rose to USD132.6b in October from USD125.5b at end-2025. Fitch flags rising political uncertainty ahead of GE16, due by February 2028. Kenanga assumes a June-July 2027 election and no RON95 subsidy rationalisation before it. An upgrade needs growth to hold through the AI investment cycle and debt to fall towards 60% of GDP; the main risk is a return to stable, not a downgrade.",
+    "Kenanga's view and markets. Kenanga expects a Fitch upgrade to A- in 1H28 (4Q27 upside case), S&P to A in 2029 and Moody's likely to follow. The outlook change was a non-event for the ringgit, and Kenanga keeps its end-2027 USDMYR forecast at 3.90. An upgrade would put Malaysia in the single-A band with all three agencies, supporting demand for government bonds; Kenanga's 10-year MGS forecast is 3.60% by end-2027 (1 Dec: 3.79%)."
+   ]
+  }
+ ]
+}
