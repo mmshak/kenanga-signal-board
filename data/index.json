@@ -305,6 +305,11 @@
    "date": "2026-12-03",
    "reports": 2,
    "verified": 2
+  },
+  {
+   "date": "2026-12-04",
+   "reports": 5,
+   "verified": 5
   }
  ]
 }

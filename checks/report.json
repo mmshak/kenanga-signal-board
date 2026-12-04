@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T17:58:00.482Z",
+ "generatedAt": "2026-12-04T13:38:02.236Z",
  "dates": [
   "2026-08-24",
   "2026-08-26",
@@ -61,10 +61,11 @@
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
-  "2026-12-03"
+  "2026-12-03",
+  "2026-12-04"
  ],
- "rows": 271,
- "verified": 270,
+ "rows": 276,
+ "verified": 275,
  "checksRun": [
   "C01-parse",
   "C02-schema",
@@ -1273,6 +1274,36 @@
    "date": "2026-12-03",
    "row": "MY Sovereign Rating (Fitch)",
    "msg": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>Budget note date.</b> The note refers to 'our Budget 2027 view (10 October)'; 10 October 2026 was a Saturday, and this board holds no Kenanga Budget 2027 review dated that day. The date is reported as printed. (2) <b>Fitch's 2027 deficit.</b> Table 1 shows Fitch's 2027 fiscal deficit forecast as N/A; the text says Fitch cites the Budget 2027 target of 3.3%, which is the MoF figure, not a Fitch forecast. (3) <b>Charts.</b> Graph 1 (rating history) is an image and was read for its title only; no figure here comes from it. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-04",
+   "row": "Mechanical & Electrical",
+   "msg": "Six points of caution on this row, reported as printed rather than resolved. (1) <b>The Kenanga Signal rests on Kenanga's own words.</b> Page 1 ends 'KEEMING remains our sector top pick.' and page 7 repeats 'KEEMING (OP; TP: RM2.64) remains our sector top pick'. That is a pick declaration under rules/signals.md &sect;2, as on the 27 October M&amp;E row. The other search hits, 'We continue to favour contractors with diversified earnings streams...' and 'We favour contractors serving a diversified customer base...', describe a style, not a named stock, and are recorded, not used. (2) <b>Previous targets match this board.</b> KEEMING RM3.23 matches the 2 December row, SCGBHD RM2.98 the 27 August row, CHEEDING RM0.80 the 17 November row and KENERGY RM0.38 the 28 September row. This is a sector note, so it carries no target of its own and the new targets are not entered as stock rows. (3) <b>Exhibit 10's percentages are slightly off.</b> On the printed figures, KEEMING's cut is -18.3% (printed -18.18%) and upside 22.2% (printed 22.35%; the peer table says 22.2%); SCGBHD's cut is -10.1% (printed -10.00%) and upside 21.3% (printed 21.36%) (all computed here). (4) <b>The combined scenario is milder than Scenario 1 for two names.</b> Exhibit 5 (Scenario 1, Chinese slowdown) shows stressed FY28F profit of RM44m for KEEMING and RM34m for HEGROUP. Exhibit 6 (combined Chinese and US slowdown) shows RM47m and RM36m, which is a smaller haircut. RM47m matches the 5% US-only haircut the text describes for Scenario 2 (49 x 0.95, computed here), so Exhibit 6 may show the US haircut alone for those two (an inference). The peer averages of 20% and 19% are reported as printed. (5) <b>Two TNB capacity figures.</b> Page 1 cites TENAGA's latest disclosure of 9.7GW of signed ESAs (48.5%, 4.7GW, from Chinese and Singaporean developers), matching this board's 30 November TENAGA row. Page 2 applies the customer mix to an older 8.35GW from TNB's 2Q26 presentation. The note does not reconcile the two. Exhibit 5 and 6 PERs use mid-October prices, before the sell-off. (6) <b>Peer table and charts.</b> The peer table lists seven covered stocks, but its Sector Aggregate market cap of RM165,196.9m is far larger than those seven (about RM8.3b, computed here), so the aggregate appears to describe a wider universe (an inference, as on 27 October). PEKAT (OP, -6.7% upside) and SOLARVEST (OP, 0.5%) sit below Kenanga's 10% OUTPERFORM band even with their yields added (computed here). CBHB, SSB8, HEGROUP, MNHLDG, UUE and JATI are not rated by Kenanga; their FY28F figures use Bloomberg consensus, per the note. Exhibits 4 and 7-9 are charts and were not read. This row has no rating, target or share price, so those columns are empty by design."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-04",
+   "row": "PPB",
+   "msg": "Six points of caution on this row, reported as printed rather than resolved. (1) <b>Previous target left blank on purpose.</b> The note cuts the target 'from RM12.90'. This board's last PPB row (27 August) shows RM13.40. Kenanga's 26 November results note (PPB-261126-3Q26-RN-Kenanga.pdf, read in this run; not on this board) explains the gap: it kept OUTPERFORM and trimmed the target 'by 4% to RM12.90'. As on the 30 November AXIATA row, the previous-target field is empty so the cross-date check does not report a contradiction that is not there. The previous rating, OUTPERFORM, agrees with both notes. (2) <b>The size of the target cut is misstated.</b> The note says 'We are cutting our TP by 11%, from RM12.90 to RM8.80'. On those figures the cut is about 32% (computed here). The RM4.10 deduction for impairment risk is stated and reconciles (12.90 less 4.10 is 8.80). (3) <b>Valuation steps.</b> 16x on FY27F CEPS of 112.2 sen gives RM17.95, which the next line calls RM17.92; a 20% holding-company discount gives RM14.36, and a further 10% gives about RM12.92, rounded to the old RM12.90 (computed here). The stake in Wilmar is given as 19% on page 1 and 18.8% later. (4) <b>The fine is described two ways.</b> Page 1 says Wilmar faces a 'USD243m fine'; the detail says Yunnan Huijia and Wilmar's unit Guangzhou Yihai were 'jointly fined RMN1.88b (RM1.1b)'. The note does not reconcile these. USD243m is about RM1.01b at the digest's 4.1685 (computed here). The text also calls the state trading company both 'AH' and 'AI', and 'RMN' looks like a typo for RMB. (5) <b>Peer table differs from the summary table.</b> The peer table shows a core PER of 9.9x, a 4.9% yield and a RM13,111.8m market cap; the summary table shows 10.2x, 4.7% and RM13,110.4m. This row uses the summary table. The -4.7% upside matches. The price was RM8.42 in the 26 November note, so the share is up about 9.6% since (computed here); the digest lists PPB as a top loser on 3 December, down 2.8% to RM9.23. (6) <b>Signal and market data.</b> No conviction-search term appears in the note; 'We continue to see long-term values in PPB and WIL' is not a pick, so the Kenanga Signal reads None stated. Not a results note and no Kenanga conviction, so no non-Kenanga search was run (rules/daily-run.md step 8) and the Analyst Signal is not shown. Kenanga's 52-week range is RM8.32-12.20; stockanalysis.com, not Kenanga, gives RM8.23-12.28, a 4 December close of RM9.28 and a 4.53% yield on RM0.42 of dividends."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-04",
+   "row": "PWROOT",
+   "msg": "Five points of caution on this row, reported as printed rather than resolved. (1) <b>'We like PWROOT' is not a pick declaration.</b> The only conviction-search hit is 'We like PWROOT for:' at the start of the investment case, which this board treats as investment-case wording (as with KEEMING on 2 December). 'Increasingly positive' is not a pick either. The Kenanga Signal reads None stated. (2) <b>Two FY27F core profit figures.</b> The summary table gives FY27F core net profit of RM30m (net profit RM34m); the income statement's 'Core Net Profit' row gives RM34m. Core EPS of 7.3 sen on 407.2m shares is about RM29.7m, which fits RM30m (computed here). The income statement's 'Net Profit' row (-1 to -4) looks like minority interests mislabelled (an inference). (3) <b>FY28F figures differ slightly.</b> The summary table shows FY28F EPS of 8.7 sen and a 14.1x PER; the ratio table and peer table show 8.8 sen and 13.9x. This row uses the summary table. (4) <b>First PWROOT row on this board.</b> The previous MARKET PERFORM rating and RM1.08 target are as printed; no earlier PWROOT note is on this board, and the 2QFY27 results note that preceded this briefing was not read. The 8.2% price upside is below Kenanga's 10% OUTPERFORM band on its own, but adding the 5.7% FY27F net yield gives about 13.9% total return (computed here; an approximation, not Kenanga's method statement). (5) <b>Market data.</b> Kenanga's 52-week range of RM1.01-1.26 matches stockanalysis.com, not Kenanga, which also gives a 3 December close of RM1.22 (matching the cover), a 3.48% trailing yield on RM0.04 and an ex-dividend date of 11 December. Not a results note and no Kenanga conviction, so no non-Kenanga search was run (rules/daily-run.md step 8) and the Analyst Signal is not shown."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-04",
+   "row": "MY Bond Market Weekly",
+   "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>The ringgit forecast path has changed.</b> Table 1 now shows USDMYR at 4.15 for Q4-26, then 4.11, 4.09 and 3.97 through Q3-27. This board's 16 November row recorded 4.00, 4.05, 4.02 and 3.95. Today's Ringgit note says an upcoming thematic will revise end-2026 to 4.15 from 4.00, so the table already reflects it. The MGS, UST and OPR paths are unchanged, except that the Q3-26 MGS actual reads 4.00 against 3.99 on 16 November. (2) <b>Gap in this board's weekly series.</b> The board holds no 20 or 27 November date, so today's 'last week' (26 November) readings have no matching row here. (3) <b>Spread computed here.</b> The note gives no MGS-UST spread this week. Table 4 implies about -127bps (3.823% less 5.089%), from about -107bps a week earlier (all computed here). The text's 'between -2.1 bps to 5.8 bps' and the UST range of 17.6-27.2bps match Table 4. (4) Pages 2-3 carry a '6 S' date fragment and a Level 12 address, as in earlier weeks. Graphs 1-7 are images and were not read. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-04",
+   "row": "Ringgit Weekly",
+   "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>The year-end target is being cut.</b> The text says an upcoming thematic revises end-2026 to 4.15 from 4.00 'on timing' and holds end-2027 at 3.90. Table 1 already shows the new path: 4.15, 4.11, 4.09, 3.97 and 3.90 through Q4-27, against 4.00, 4.05, 4.02, 3.95 and 3.90 on this board's 16 November row. The thematic itself is not yet on this board. (2) <b>Gap in this board's weekly series.</b> The board holds no 20 or 27 November date, so last week's 4.116 has no matching row here. Today's digest prints USD/MYR at 4.1685 for 3 December, matching 4.169. (3) <b>Technical signal.</b> Table 1's short-term trend symbol reads as bearish for the USD (&#9660;) in the extracted text, consistent with the text's 'pullback that favours MYR'; the 7-day RSI of 89.6 is above the note's own 80 overbought line. The symbol was read from extracted text, not the rendered page. 'Favours MYR' is a conviction-search hit but refers to a currency move, not a stock pick. (4) Graphs 1-3 are images and were not read. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
   }
  ],
  "verdict": "PASS"

@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-04",
+ "schema": 1,
+ "daily": {
+  "klci": 1596.1,
+  "chg": -6.65,
+  "pct": -0.41,
+  "inst": 44.6,
+  "instPct": 39.6,
+  "retail": -27.0,
+  "retailPct": 25.6,
+  "foreign": -17.6,
+  "foreignPct": 34.8,
+  "ideas": "Sector Update: Mechanical & Electrical; Company Update: PPB, PWROOT; Rating Summary; Economic Viewpoint: Bond Market Weekly Outlook, Ringgit Weekly Outlook",
+  "news": [
+   {
+    "h": "Vestland bags RM175.0m flood mitigation contract in Kelantan, new job wins hit record RM2.0b",
+    "body": "Vestland Bhd has secured a RM175.2m contract for construction works on a flood mitigation and infrastructure project in Kelantan, bringing its new job wins this year to a record of nearly RM2.0b. (The Edge Malaysia)",
+    "takeaways": [
+     "Vestland won a RM175.2m construction contract for a flood mitigation and infrastructure development project in Kelantan.",
+     "New job wins so far this year reach a record of nearly RM2.0b.",
+     "Indirect wholly owned unit Vestland Infra Sdn Bhd accepted the award from Johnson Fluid Engineering Sdn Bhd, covering retaining walls and associated works under Package 2 of the Integrated River Basin Development project.",
+     "Works start on 10 December 2026 and are due for completion by 14 April 2028.",
+     "This board holds no Kenanga coverage of Vestland. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "PTT Synergy secures RM89.0m infrastructure job from Sime Darby Property",
+    "body": "PTT Synergy Group Bhd has secured an RM89.0m contract from a unit of Sime Darby Property Bhd for infrastructure works in Gombak, Selangor. (The Edge Malaysia)",
+    "takeaways": [
+     "PTT Synergy won an RM89.0m infrastructure contract from a Sime Darby Property unit.",
+     "Wholly owned subsidiary Pembinaan Tetap Teguh Sdn Bhd received the letter of award on 3 December from Sime Darby Property (Elmina North) Sdn Bhd.",
+     "The work covers main infrastructure and ancillary works for Stage 1 (Package 1) at Lagong Mas.",
+     "The site is in Rawang, within the Gombak district of Selangor.",
+     "This board holds no Kenanga coverage of PTT Synergy. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Farmiera opens first hatchery with annual capacity of up to 24.0m chicks",
+    "body": "Farmiera Bhd has opened its first hatchery in Bahau, Negeri Sembilan, with estimated annual capacity of 23.0m to 24.0m day-old chicks, to strengthen its vertically integrated poultry operations. (The Star)",
+    "takeaways": [
+     "Farmiera opened its first hatchery, in Bahau, Negeri Sembilan, through wholly owned Farmiera Breeder Farm Sdn Bhd.",
+     "Estimated annual capacity is 23.0m to 24.0m day-old chicks.",
+     "The 36,000 sq ft facility runs on a 21-day incubation cycle.",
+     "The company says being close to its broiler farms cuts transport distances and improves efficiency.",
+     "This board holds no Kenanga coverage of Farmiera. Digest context only; sourced to The Star."
+    ]
+   },
+   {
+    "h": "Hextar Capital triggers RM11.9m disposal option for 2 units of its associate",
+    "body": "Hextar Capital Bhd, formerly Opcom Holdings Bhd, has exercised an option to sell two subsidiaries of its 49.0%-owned associate Transgrid Ventures Sdn Bhd to Transgrid's two controlling shareholders for RM11.94m. (The Edge Malaysia)",
+    "takeaways": [
+     "Hextar Capital exercised an option to dispose of two subsidiaries of its 49.0%-owned associate Transgrid Ventures for RM11.94m.",
+     "The units are Transmission Grid Ventures Sdn Bhd and Raub Energy Ventures (RE) Sdn Bhd.",
+     "The buyers are Transgrid's two controlling shareholders, Datuk Seri JO Nantha Kumar JC Ramalu and Datin Seri M Saraswathy Manikum.",
+     "The option comes from agreements signed on 1 August 2023; Hextar Capital was formerly Opcom Holdings.",
+     "This board holds no Kenanga coverage of Hextar Capital. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Meridian to be delisted on Dec 8 after Bursa rejects recovery plan deadline extension",
+    "body": "Meridian Bhd will be delisted next Tuesday after Bursa Malaysia Securities dismissed its appeal for more time to submit a regularisation plan, citing no material development and a lack of clarity over the plan. (The Edge Malaysia)",
+    "takeaways": [
+     "Meridian will be delisted from Bursa Malaysia on 8 December.",
+     "Bursa Malaysia Securities dismissed its appeal for more time to submit a regularisation plan.",
+     "Bursa cited no material development and a lack of clarity or certainty over finalising and submitting the plan.",
+     "The company had triggered the Practice Note 17 (PN17) criteria because of its financial problems.",
+     "This board holds no Kenanga coverage of Meridian. Digest context only; sourced to The Edge Malaysia."
+    ]
+   }
+  ],
+  "macro": [
+   {
+    "h": "Japan, US finance chiefs reaffirm FX cooperation as yen slumps",
+    "region": "Global",
+    "body": "Japanese Finance Minister Satsuki Katayama said on Thursday she had agreed with US Treasury Secretary Scott Bessent to maintain close coordination and vigilance over foreign exchange, highlighting concern over the yen's renewed slide. (The Edge Malaysia)",
+    "takeaways": [
+     "Japan's finance minister and the US Treasury Secretary agreed to keep close coordination and vigilance over foreign exchange.",
+     "The statement highlights concern over the yen's renewed slide against the dollar.",
+     "This follows the online talks reported in yesterday's digest.",
+     "The digest's forex table shows USD/YEN at 160.44 on 3 December, down 0.58% on the day.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Intra-Asean trade has significant room for growth — Anwar",
+    "region": "Malaysia",
+    "body": "Intra-Asean trade has significant room for growth, as its current level remains relatively low despite improving, said Prime Minister Datuk Seri Anwar Ibrahim. (The Edge Malaysia)",
+    "takeaways": [
+     "The Prime Minister says intra-Asean trade has significant room for growth.",
+     "He says its current level remains relatively low.",
+     "He notes that it is improving.",
+     "No targets or figures are given in the digest.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Additional US tariffs: Local exporters need not worry — Sim",
+    "region": "Malaysia",
+    "body": "Local exporters need not worry about possible additional US tariffs over excess production capacity, as current tariff rates remain unchanged and negotiations with the US will continue. (The Edge Malaysia)",
+    "takeaways": [
+     "Exporters are told not to worry about possible additional US tariffs over excess production capacity.",
+     "Current tariff rates remain unchanged, the digest reports.",
+     "Negotiations with the US will continue.",
+     "Today's Kenanga Ringgit note refers to a proposed 18% to 25% Section 301 tariff, with a decision due in 1Q27; the digest item does not name it.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Malaysia to prioritise OGSE export contracts, emerging energy opportunities in 2027 — economy minister",
+    "region": "Malaysia",
+    "body": "Malaysia will prioritise turning global market access into export contracts and capturing opportunities in emerging energy value chains for its oil and gas services and equipment (OGSE) industry in 2027. (The Edge Malaysia)",
+    "takeaways": [
+     "Malaysia's 2027 priority for the OGSE industry is turning global market access into export contracts.",
+     "It also aims to capture opportunities in emerging energy value chains.",
+     "OGSE stands for oil and gas services and equipment.",
+     "The digest attributes the remarks to the economy minister and gives no figures.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Domestic tourism expenditure rises to RM33.6b in 3Q",
+    "region": "Malaysia",
+    "body": "Domestic tourism spending rose 12.7% to RM33.6b in the third quarter, from RM29.8b a year earlier, indicating sustained demand for domestic travel. (The Edge Malaysia)",
+    "takeaways": [
+     "Domestic tourism spending rose to RM33.6b in the third quarter.",
+     "That is up 12.7% from RM29.8b a year earlier.",
+     "The digest reads it as sustained demand for domestic travel.",
+     "No breakdown by category is given.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "China's services activity growth quickens, but employment falls, private PMI shows",
+    "region": "Asia Pacific",
+    "body": "The RatingDog China General Services PMI rose to 51.4 in November from 50.8 in October, but staffing levels fell for the first time since April. (Reuters)",
+    "takeaways": [
+     "China's RatingDog General Services PMI rose to 51.4 in November from 50.8.",
+     "It stays above the 50 mark that separates growth from contraction.",
+     "Staffing levels fell for the first time since April.",
+     "The survey was released on Thursday.",
+     "Digest context only; sourced to Reuters."
+    ]
+   },
+   {
+    "h": "US services sector activity rises in November as orders jump to near five-year high",
+    "region": "Americas",
+    "body": "US services activity picked up in November, with orders at the highest in nearly five years, though employment contracted and input prices stayed elevated. (The Edge Malaysia)",
+    "takeaways": [
+     "US services activity picked up in November.",
+     "New orders rose to the highest level in nearly five years.",
+     "Employment in the sector contracted.",
+     "Input prices remained elevated.",
+     "Digest context only; sourced to The Edge Malaysia. Today's Kenanga Bond note cites the same ISM services strength."
+    ]
+   },
+   {
+    "h": "US jobless claims drop to lowest since 1960s in holiday week",
+    "region": "Americas",
+    "body": "Applications for US unemployment benefits fell last week to the lowest since the 1960s, highlighting the stability of the labour market. (The Edge Malaysia)",
+    "takeaways": [
+     "US initial jobless claims fell last week to the lowest since the 1960s.",
+     "The week included a holiday.",
+     "The digest reads it as a sign of a stable labour market.",
+     "No claims figure is given in the digest.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "UK services firms performed better than thought in November, PMI shows",
+    "region": "Europe",
+    "body": "British services companies performed much better than initially estimated in November, reporting their strongest month since the start of the US-Iran conflict in February. (Reuters)",
+    "takeaways": [
+     "UK services firms did much better in November than the initial estimate showed.",
+     "It was their strongest month since the US-Iran conflict began in February.",
+     "The source is a PMI survey released on Thursday.",
+     "No index level is given in the digest.",
+     "Digest context only; sourced to Reuters."
+    ]
+   }
+  ],
+  "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/Kenanga-Today-261204-Kenanga.pdf"
+ },
+ "reports": [
+  {
+   "verified": true,
+   "result": null,
+   "prevRating": null,
+   "prevTp": null,
+   "type": "Sector Updates",
+   "rating": null,
+   "tp": null,
+   "price": null,
+   "divYield": null,
+   "high52": null,
+   "low52": null,
+   "mktSrc": null,
+   "ticker": "Mechanical & Electrical",
+   "name": "Mechanical &amp; Electrical: How Much Bad News Is Priced In?",
+   "conviction": "\"KEEMING remains our sector top pick.\"",
+   "flag": "Six points of caution on this row, reported as printed rather than resolved. (1) <b>The Kenanga Signal rests on Kenanga's own words.</b> Page 1 ends 'KEEMING remains our sector top pick.' and page 7 repeats 'KEEMING (OP; TP: RM2.64) remains our sector top pick'. That is a pick declaration under rules/signals.md &sect;2, as on the 27 October M&amp;E row. The other search hits, 'We continue to favour contractors with diversified earnings streams...' and 'We favour contractors serving a diversified customer base...', describe a style, not a named stock, and are recorded, not used. (2) <b>Previous targets match this board.</b> KEEMING RM3.23 matches the 2 December row, SCGBHD RM2.98 the 27 August row, CHEEDING RM0.80 the 17 November row and KENERGY RM0.38 the 28 September row. This is a sector note, so it carries no target of its own and the new targets are not entered as stock rows. (3) <b>Exhibit 10's percentages are slightly off.</b> On the printed figures, KEEMING's cut is -18.3% (printed -18.18%) and upside 22.2% (printed 22.35%; the peer table says 22.2%); SCGBHD's cut is -10.1% (printed -10.00%) and upside 21.3% (printed 21.36%) (all computed here). (4) <b>The combined scenario is milder than Scenario 1 for two names.</b> Exhibit 5 (Scenario 1, Chinese slowdown) shows stressed FY28F profit of RM44m for KEEMING and RM34m for HEGROUP. Exhibit 6 (combined Chinese and US slowdown) shows RM47m and RM36m, which is a smaller haircut. RM47m matches the 5% US-only haircut the text describes for Scenario 2 (49 x 0.95, computed here), so Exhibit 6 may show the US haircut alone for those two (an inference). The peer averages of 20% and 19% are reported as printed. (5) <b>Two TNB capacity figures.</b> Page 1 cites TENAGA's latest disclosure of 9.7GW of signed ESAs (48.5%, 4.7GW, from Chinese and Singaporean developers), matching this board's 30 November TENAGA row. Page 2 applies the customer mix to an older 8.35GW from TNB's 2Q26 presentation. The note does not reconcile the two. Exhibit 5 and 6 PERs use mid-October prices, before the sell-off. (6) <b>Peer table and charts.</b> The peer table lists seven covered stocks, but its Sector Aggregate market cap of RM165,196.9m is far larger than those seven (about RM8.3b, computed here), so the aggregate appears to describe a wider universe (an inference, as on 27 October). PEKAT (OP, -6.7% upside) and SOLARVEST (OP, 0.5%) sit below Kenanga's 10% OUTPERFORM band even with their yields added (computed here). CBHB, SSB8, HEGROUP, MNHLDG, UUE and JATI are not rated by Kenanga; their FY28F figures use Bloomberg consensus, per the note. Exhibits 4 and 7-9 are charts and were not read. This row has no rating, target or share price, so those columns are empty by design.",
+   "catalyst": "Kenanga keeps M&amp;E at <b>OVERWEIGHT</b> after the sector sell-off but <b>lowers target PERs and targets</b>: <b>KEEMING to RM2.64</b> (from RM3.23), <b>SCGBHD to RM2.68</b> (from RM2.98) and <b>CHEEDING to RM0.69</b> (from RM0.80); KENERGY stays at RM0.38. Its stress test of nine contractors cuts average FY26-28F earnings growth from <b>22% to 19%</b>, and it sees the bigger risk in <b>order-book replenishment from 2HCY27</b>. Ratings and forecasts are unchanged, and <b>KEEMING remains its sector top pick</b>.",
+   "quote": "We see greater risks to order book replenishment than to near-term earnings delivery, given secured order books.",
+   "summary": [
+    "The question. M&amp;E stocks have de-rated sharply on worries about Chinese data-centre investment in Malaysia and possible reshoring by US hyperscalers. Kenanga says investor concern has moved from near-term earnings to order-book replenishment and growth beyond FY27F, and asks whether the de-rating is justified. It points to the US Bureau of Industry and Security's 16 November rule on remote access to advanced chips, which it says creates a US versus non-US split in risk.",
+    "How Chinese is the pipeline. Kenanga mapped 36 Malaysian data-centre projects totalling about 7.4GW. Chinese and likely Chinese-linked projects make up about 1.6GW, or 22%, against the US at 27%, Singapore 19% and Malaysia 13%. Counting all Singapore-based operators as Chinese-linked, the conservative case, lifts that to about 3.0GW or 41%, which Kenanga uses for its sensitivity work. It stresses that 41% exposure does not mean 41% of demand is at risk.",
+    "Reshoring has limits. By workload, Kenanga estimates only about 36% of overseas US hyperscaler capacity could move back to the US: training and batch AI can move, but real-time inference, content delivery and regulated workloads mostly cannot. It also estimates a US data-centre power gap of about 105GW by 2030. Applying 36% to the US's 27% share suggests about 10% of Malaysia's pipeline could be affected, which sets its 10% haircut for US exposure.",
+    "The stress test. Across nine contractors, a 40% FY28F haircut on Chinese exposure (Scenario 1) cuts average FY26-28F earnings growth to 20% from 22%; adding a 10% haircut on US exposure takes it to about 19%. TNB-linked CHEEDING and UUE are unaffected, and SCGBHD (assumed 10% data-centre exposure) is hit lightly. Kenanga expects any slowdown to bite on order books from 2HCY27, not near-term earnings, and notes the peers traded at about 11x FY28F earnings on 2 December, implying about 16% growth against 19% in its stress case.",
+    "The call. Target PERs fall to 18x for KEEMING (from 22x) and SCGBHD (from 20x), about one standard deviation above the stressed sector average, and to 13x for CHEEDING (from 15x). Targets fall to RM2.64, RM2.68 and RM0.69, implying 22.2%, 21.3% and 70.4% upside on printed prices (computed here); KENERGY stays at RM0.38 on 9x. Earnings forecasts and ratings are unchanged, the sector stays OVERWEIGHT, and KEEMING remains the top pick for its mix of data-centre, renewable-energy and industrial work."
+   ],
+   "analyst": {
+    "v": null,
+    "house": null,
+    "date": null,
+    "opp": false,
+    "note": "<b>Checked for KEEMING, the stock this note names as its sector top pick.</b> The most recent dated call from a named non-Kenanga house read in this run is <b>Maybank Investment Bank</b>, reported by the New Straits Times on <b>28 October 2026</b>, 37 days before this note: <b>Buy</b>, with a sum-of-the-parts target raised to RM3.10 from RM2.42. The article contains no pick language, so the Analyst Signal reads <b>None stated</b>. Under the most-recent-statement rule it supersedes the 18 August Maybank HOLD recorded on this board's 27 October M&amp;E row; Buy is the same direction as Kenanga's OUTPERFORM, so no divergence is recorded. A BusinessToday article dated 2 December ('Kee Ming's Exposure To US Hyperscalers Leaves It Less Vulnerable') surfaced in search but returned HTTP 403 and was not read; it is not used. Consensus pages were not used (rules/signals.md &sect;1). <b>One of the nine houses</b> this board searches (Maybank IB) yielded a dated, publicly retrievable call; the full nine-house sweep was not repeated. <b>None stated means no conviction was found in accessible sources, not that no house holds a view.</b>",
+    "cites": [
+     [
+      "New Straits Times, 28 Oct 2026 &mdash; &lsquo;Kee Ming earnings set to jump on data centre, solar projects&rsquo; (Maybank IB)",
+      "https://www.nst.com.my/amp/business/corporate/2026/10/1565159/kee-ming-earnings-set-jump-data-centre-solar-projects"
+     ]
+    ]
+   },
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/Mechanical-Electrical-261204-SU-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": "OP",
+   "prevTp": null,
+   "ticker": "PPB",
+   "name": "PPB Group Berhad",
+   "type": "Company Updates",
+   "rating": "MP",
+   "tp": 8.8,
+   "price": 9.23,
+   "divYield": 4.53,
+   "high52": 12.28,
+   "low52": 8.23,
+   "mktSrc": "https://stockanalysis.com/quote/klse/PPB/",
+   "flag": "Six points of caution on this row, reported as printed rather than resolved. (1) <b>Previous target left blank on purpose.</b> The note cuts the target 'from RM12.90'. This board's last PPB row (27 August) shows RM13.40. Kenanga's 26 November results note (PPB-261126-3Q26-RN-Kenanga.pdf, read in this run; not on this board) explains the gap: it kept OUTPERFORM and trimmed the target 'by 4% to RM12.90'. As on the 30 November AXIATA row, the previous-target field is empty so the cross-date check does not report a contradiction that is not there. The previous rating, OUTPERFORM, agrees with both notes. (2) <b>The size of the target cut is misstated.</b> The note says 'We are cutting our TP by 11%, from RM12.90 to RM8.80'. On those figures the cut is about 32% (computed here). The RM4.10 deduction for impairment risk is stated and reconciles (12.90 less 4.10 is 8.80). (3) <b>Valuation steps.</b> 16x on FY27F CEPS of 112.2 sen gives RM17.95, which the next line calls RM17.92; a 20% holding-company discount gives RM14.36, and a further 10% gives about RM12.92, rounded to the old RM12.90 (computed here). The stake in Wilmar is given as 19% on page 1 and 18.8% later. (4) <b>The fine is described two ways.</b> Page 1 says Wilmar faces a 'USD243m fine'; the detail says Yunnan Huijia and Wilmar's unit Guangzhou Yihai were 'jointly fined RMN1.88b (RM1.1b)'. The note does not reconcile these. USD243m is about RM1.01b at the digest's 4.1685 (computed here). The text also calls the state trading company both 'AH' and 'AI', and 'RMN' looks like a typo for RMB. (5) <b>Peer table differs from the summary table.</b> The peer table shows a core PER of 9.9x, a 4.9% yield and a RM13,111.8m market cap; the summary table shows 10.2x, 4.7% and RM13,110.4m. This row uses the summary table. The -4.7% upside matches. The price was RM8.42 in the 26 November note, so the share is up about 9.6% since (computed here); the digest lists PPB as a top loser on 3 December, down 2.8% to RM9.23. (6) <b>Signal and market data.</b> No conviction-search term appears in the note; 'We continue to see long-term values in PPB and WIL' is not a pick, so the Kenanga Signal reads None stated. Not a results note and no Kenanga conviction, so no non-Kenanga search was run (rules/daily-run.md step 8) and the Analyst Signal is not shown. Kenanga's 52-week range is RM8.32-12.20; stockanalysis.com, not Kenanga, gives RM8.23-12.28, a 4 December close of RM9.28 and a 4.53% yield on RM0.42 of dividends.",
+   "catalyst": "<b>Downgraded to MARKET PERFORM</b> from OUTPERFORM, with the target <b>cut to RM8.80 from RM12.90</b>, 4.7% below RM9.23. On 1 December a Chinese court <b>dismissed Wilmar's appeal</b> in a palm oil trading fraud case, leaving it facing a USD243m fine. Kenanga cuts FY26 net profit by <b>RM170m (13%)</b> but keeps core earnings intact, and takes <b>RM4.10 off the target</b> for possible impairment of PPB's Wilmar stake.",
+   "quote": "However, investors might have imputed in some impairment risk already given PPB’s higher carrying value of WIL (c.RM16.6b) over its share of WIL’s market capitalisation (RM10.7b) hence our call downgrade from OUTPERFORM to MARKET PERFORM as we cut our TP to reflect some of such impairment risk to RM8.80.",
+   "summary": [
+    "The ruling. PPB's 19%-owned associate Wilmar International lost its appeal in a palm oil trading fraud case. In November 2025 the Huaibei Intermediate People's Court found that Yunnan Huijia used forged transfer notices and falsified warehouse statements to underpay state-owned Anhui Huawen, causing RMB5.2b (RM3b) of losses between 2008 and 2014; a senior manager at Wilmar's warehousing unit Guangzhou Yihai was found complicit. On 1 December 2026 the Anhui Provincial High People's Court dismissed the appeal, and the unit's former general manager was sentenced to 19 years.",
+    "The earnings hit. Kenanga had expected Wilmar to win. It cuts FY26 net profit by RM170m, or 13%, to RM1,152.3m, but keeps core EPS at 93.0 sen for FY26 and 112.2 sen for FY27, so core net profit stays at RM1,323.1m and RM1,595.5m. Consensus core net profit is RM1,064m and RM1,205m.",
+    "Why the target falls. The old RM12.90 came from 16x FY27F core EPS, less a 20% holding-company discount and a further 10% for Indonesia's transfer-pricing probes into Wilmar. PPB carries Wilmar at about RM16.6b, above its 18.8% share of Wilmar's market value (RM10.7b) after Wilmar's share price fell. Management has not signalled further impairment beyond the 2025 goodwill write-down, but Kenanga says the market may already price the risk, so it deducts RM4.10 to reach RM8.80 (see flag on the stated 11%).",
+    "The rating. Kenanga still sees long-term value in PPB and Wilmar from their strong regional food FMCG positions, and calls PPB's valuation undemanding: 10.2x FY26F core earnings, 0.6x NTA and a 4.7% yield on a 45.0 sen dividend. But the fine, the Indonesian probe and possible impairment lead it to downgrade to MARKET PERFORM until clarity emerges over the coming months.",
+    "Context. Kenanga's 26 November results note, not on this board, had already cut forecasts after 9MFY26 core net profit fell 13% to 57% of its full-year estimate, trimming the target to RM12.90 at a RM8.42 share price. Today's note prices PPB at RM9.23, down 16.5% this year. Risks listed are weather effects on commodity supply and prices, regulatory changes on essential-goods prices, and production cost inflation."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/PPB-261204-CU-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": "MP",
+   "prevTp": 1.08,
+   "ticker": "PWROOT",
+   "name": "Power Root Berhad",
+   "type": "Company Updates",
+   "rating": "OP",
+   "tp": 1.32,
+   "price": 1.22,
+   "divYield": 3.48,
+   "high52": 1.26,
+   "low52": 1.01,
+   "mktSrc": "https://stockanalysis.com/quote/klse/PWROOT/",
+   "flag": "Five points of caution on this row, reported as printed rather than resolved. (1) <b>'We like PWROOT' is not a pick declaration.</b> The only conviction-search hit is 'We like PWROOT for:' at the start of the investment case, which this board treats as investment-case wording (as with KEEMING on 2 December). 'Increasingly positive' is not a pick either. The Kenanga Signal reads None stated. (2) <b>Two FY27F core profit figures.</b> The summary table gives FY27F core net profit of RM30m (net profit RM34m); the income statement's 'Core Net Profit' row gives RM34m. Core EPS of 7.3 sen on 407.2m shares is about RM29.7m, which fits RM30m (computed here). The income statement's 'Net Profit' row (-1 to -4) looks like minority interests mislabelled (an inference). (3) <b>FY28F figures differ slightly.</b> The summary table shows FY28F EPS of 8.7 sen and a 14.1x PER; the ratio table and peer table show 8.8 sen and 13.9x. This row uses the summary table. (4) <b>First PWROOT row on this board.</b> The previous MARKET PERFORM rating and RM1.08 target are as printed; no earlier PWROOT note is on this board, and the 2QFY27 results note that preceded this briefing was not read. The 8.2% price upside is below Kenanga's 10% OUTPERFORM band on its own, but adding the 5.7% FY27F net yield gives about 13.9% total return (computed here; an approximation, not Kenanga's method statement). (5) <b>Market data.</b> Kenanga's 52-week range of RM1.01-1.26 matches stockanalysis.com, not Kenanga, which also gives a 3 December close of RM1.22 (matching the cover), a 3.48% trailing yield on RM0.04 and an ex-dividend date of 11 December. Not a results note and no Kenanga conviction, so no non-Kenanga search was run (rules/daily-run.md step 8) and the Analyst Signal is not shown.",
+   "catalyst": "<b>Upgraded to OUTPERFORM</b> from MARKET PERFORM after the 2QFY27 briefing, with the target <b>raised 22% to RM1.32</b> from RM1.08 on rolling valuation to FY28F, 8.2% above RM1.22. Middle East sales are <b>rebuilding after the GCC sugar tax reset</b>, and management now expects 2HFY27 export sales to match 2Q rather than peak there. Kenanga cites a <b>c.6% dividend yield</b>.",
+   "quote": "We raise our TP by 22% to RM1.32 (from RM1.08) upon rolling forward to FY28F.",
+   "summary": [
+    "The Middle East. Management now expects overseas sales in 3Q-4QFY27 to stay at 2Q levels, against earlier guidance for a 2Q peak, partly on distributor restocking. Most products are now exempt from sugar tax under the revised GCC regime, so consumers are switching back to 3-in-1 products. Monthly GCC sell-out is 33-35k cartons, against a 40k target within 3-6 months and a 48k historical peak.",
+    "More upside abroad. Saudi prices are still 10-12% below target because of cheaper parallel imports, and further price adjustments are planned from April 2027. Power Root is moving to stronger distributors in Qatar and Kuwait, with orders expected to resume in December 2026, and may raise prices in both markets.",
+    "At home. Domestic sales growth is modest and underlying offtake broadly flat, with soft sentiment and stiff competition in white coffee and ready-to-drink. Management is relying on new products, including pandan-flavoured Ah Huat white coffee, Oligo collaborations and the XP carbonated energy drink, plus cheaper 3-in-1 products, while keeping A&amp;P spending selective.",
+    "Costs. Coffee and creamer costs are locked in for at least 18 and 12 months, and higher freight to the Middle East has largely been offset through price adjustments and cost-sharing with distributors. To absorb a minimum-wage rise costing about RM2m a year, automated pouch packing will extend to 4-5 more lines, each saving up to eight workers per shift. A c.RM1.5m switch from diesel to natural gas for ready-to-drink production should pay back within a year.",
+    "The call. FY27F forecasts are largely unchanged and FY28F is introduced: core net profit of RM30m and RM36m, against consensus net profit of RM31m and RM39m (see flag). The target uses an unchanged 15x PER, now on FY28F, below the 20x food-and-beverage average because of a narrower product range; the 3-star ESG rating means no adjustment. Kenanga expects 7.0 sen and 7.5 sen of dividends, a 5.7%-6.1% yield. Risks are inflation hitting spending, a weak ringgit raising imported costs, and food commodity prices."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/PWROOT-261204-CU-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": null,
+   "prevTp": null,
+   "type": "Economic Viewpoint",
+   "rating": null,
+   "tp": null,
+   "price": null,
+   "macro": true,
+   "ticker": "MY Bond Market Weekly",
+   "name": "Bond Market Weekly Outlook: Fed's last hike: MGS drifts up, UST to retrace",
+   "flag": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>The ringgit forecast path has changed.</b> Table 1 now shows USDMYR at 4.15 for Q4-26, then 4.11, 4.09 and 3.97 through Q3-27. This board's 16 November row recorded 4.00, 4.05, 4.02 and 3.95. Today's Ringgit note says an upcoming thematic will revise end-2026 to 4.15 from 4.00, so the table already reflects it. The MGS, UST and OPR paths are unchanged, except that the Q3-26 MGS actual reads 4.00 against 3.99 on 16 November. (2) <b>Gap in this board's weekly series.</b> The board holds no 20 or 27 November date, so today's 'last week' (26 November) readings have no matching row here. (3) <b>Spread computed here.</b> The note gives no MGS-UST spread this week. Table 4 implies about -127bps (3.823% less 5.089%), from about -107bps a week earlier (all computed here). The text's 'between -2.1 bps to 5.8 bps' and the UST range of 17.6-27.2bps match Table 4. (4) Pages 2-3 carry a '6 S' date fragment and a Level 12 address, as in earlier weeks. Graphs 1-7 are images and were not read. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought.",
+   "catalyst": "MGS yields rose only modestly while <b>USTs sold off sharply</b>: the <b>10-year MGS rose 4.1bps to 3.823%</b>, against a <b>23.5bps jump in the 10-year UST to 5.089%</b>. Fitch's positive outlook capped the MGS rise, and foreigners bought <b>RM1.4b</b> of government bonds. Kenanga expects a <b>final 25bps Fed hike to 4.25%</b> next week, then an extended pause, and sees the 10-year UST at <b>5.00% by end-year</b>.",
+   "quote": "MGS yields may edge higher ahead of next week’s FOMC, where we expect a final 25 bps hike followed by an extended pause, with US core CPI due the following day.",
+   "summary": [
+    "MGS drifted up. MGS and GII yields mostly rose, moving between -2.1 and 5.8bps. The 10-year MGS rose 4.1bps to 3.823% and the 10-year GII 2.5bps to 3.850%; only the 30-year MGS (-2.1bps) and 20-year GII (-0.9bps) fell. Kenanga calls the rise a fraction of the UST move. Domestic sentiment was mixed: the November manufacturing PMI eased to 50.0 from 51.0, and concerns over AI chip diversion to China revived US scrutiny of Malaysia.",
+    "What held it back. Fitch affirmed Malaysia at BBB+ and moved the outlook to positive, its first outlook upgrade in 18 years, which capped the rise. Foreign investors bought RM1.4b of government bonds in the week to 27 November. The final auction of the year, a new 30-year MGS 12/56, drew moderate demand: a 2.05x bid-to-cover on RM3.0b at an average 4.305%, plus RM2.0b privately placed, for RM5.0b in total.",
+    "The UST sell-off. UST yields rose 17.6 to 27.2bps, led by the belly. The 10-year rose 23.5bps to 5.089% and the 2-year 23.5bps to 4.877%. A rebound in equities cut safe-haven demand, and strong data reinforced a hike next week: ISM manufacturing beat forecasts with firmer employment, JOLTS openings beat as layoffs fell, jobless claims stayed near multi-decade lows, and ISM services stayed in expansion with stronger new orders.",
+    "Outlook. Kenanga expects MGS yields may edge higher before next week's FOMC, where it sees a final 25bps hike to 4.25% and an extended pause, with US core CPI due the next day. Solid domestic fundamentals should cap the rise; risks are chip-diversion scrutiny, the Section 301 tariff decision due in 1Q27, and Gulf tensions. For USTs, payrolls (consensus 90k, October 165k) and core CPI on 10 December matter; markets price two more hikes in 2027, so a dovish dot plot would pull front-end yields lower and the 10-year to 5.00% by end-year.",
+    "Forecasts and the year. Table 1 keeps the 10-year MGS at 3.88% for end-2026, then 3.87%, 3.78% and 3.65% through Q3-27, the 10-year UST at 5.00%, 4.75%, 4.69% and 4.58%, and the OPR at 2.75%, rising to 3.00% from Q1-27. USDMYR is revised up to 4.15 for end-2026 (see flag). Year to date the 10-year MGS is up 33.1bps and the 10-year UST 92.2bps. In 2026, MGS issuance comprised RM70.0b of reopenings and RM20.0b of new issues, and GII RM70.5b and RM15.0b."
+   ],
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/EV_Bond_Market_Weekly_Outlook_261204-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": null,
+   "prevTp": null,
+   "type": "Economic Viewpoint",
+   "rating": null,
+   "tp": null,
+   "price": null,
+   "macro": true,
+   "ticker": "Ringgit Weekly",
+   "name": "Ringgit Weekly Outlook: MYR stays on the back foot until the Fed calls time on hikes",
+   "flag": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>The year-end target is being cut.</b> The text says an upcoming thematic revises end-2026 to 4.15 from 4.00 'on timing' and holds end-2027 at 3.90. Table 1 already shows the new path: 4.15, 4.11, 4.09, 3.97 and 3.90 through Q4-27, against 4.00, 4.05, 4.02, 3.95 and 3.90 on this board's 16 November row. The thematic itself is not yet on this board. (2) <b>Gap in this board's weekly series.</b> The board holds no 20 or 27 November date, so last week's 4.116 has no matching row here. Today's digest prints USD/MYR at 4.1685 for 3 December, matching 4.169. (3) <b>Technical signal.</b> Table 1's short-term trend symbol reads as bearish for the USD (&#9660;) in the extracted text, consistent with the text's 'pullback that favours MYR'; the 7-day RSI of 89.6 is above the note's own 80 overbought line. The symbol was read from extracted text, not the rendered page. 'Favours MYR' is a conviction-search hit but refers to a currency move, not a stock pick. (4) Graphs 1-3 are images and were not read. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought.",
+   "catalyst": "The ringgit <b>fell 1.3% to 4.169/USD</b> as firm US data, tariff worries and renewed <b>AI chip-diversion scrutiny</b> weighed. Kenanga expects a <b>final Fed hike next week</b>, then a pause, and sees the ringgit at <b>4.14-4.19 this week</b>. An upcoming thematic <b>revises its end-2026 forecast to 4.15 from 4.00</b> and holds end-2027 at 3.90.",
+   "quote": "We see MYR at 4.14 to 4.19.",
+   "summary": [
+    "The week. The ringgit fell 1.3% to 4.169 against the US dollar, trading between 4.126 and 4.169. Renewed concern over AI chips being diverted to China revived US export scrutiny of Malaysia, and the ringgit slid past 4.16 midweek despite the Prime Minister's pledge to negotiate the proposed 18% to 25% Section 301 tariff. Firm ISM manufacturing and JOLTS data kept December and January Fed hikes priced, and rebounding equities fed hike bets rather than weakening the dollar.",
+    "Data ahead. US payrolls come first (consensus 90k, October 165k), then China's November trade and inflation data. 10 December is the key day: US core CPI (consensus 0.2% MoM, October 0.3%) lands with the FOMC, where Kenanga expects a 25bps hike to 4.25%. Markets price two more hikes in 2027, so soft CPI and a dovish dot plot would trim January hike bets.",
+    "Outlook. Kenanga expects a final Fed hike next week and then an extended pause. Houthi strikes on Riyadh keep Gulf risks high, and chip scrutiny plus the unresolved Section 301 tariff, due in 1Q27, offset Malaysia's export strength. It expects dollar buyers to defend dips until the dot plot rules out a January hike, and sees the ringgit at 4.14-4.19 this week.",
+    "Forecasts. An upcoming thematic revises the end-2026 forecast to 4.15 from 4.00, on timing, and keeps end-2027 at 3.90 (see flag). Table 2 shows USDMYR up 2.83% year to date (from 4.054) and 1.14% from a year ago (4.122). The ringgit is stronger against the euro, with EURMYR down 4.96% this year. USDJPY closed at 160.44, up 0.72% on the week.",
+    "Technicals and peers. Kenanga says USDMYR's uptrend looks stretched: the 7-day RSI is 89.6 and the 5-day EMA 4.156, and overbought momentum flags a pullback that would favour the ringgit, though dip-buying may cap it. Resistance is 4.189, then 4.205; support is 4.141, then 4.110. Over the week USDPHP rose 0.66%, USDIDR 0.38% and USDSGD 0.25%, while USDTHB fell 0.75%."
+   ],
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/EV_Ringgit-Weekly-Outlook_261204-Kenanga.pdf"
+  }
+ ]
+}
