@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T09:24:48.148Z",
+ "generatedAt": "2026-12-08T02:49:35.833Z",
  "dates": [
   "2026-08-24",
   "2026-08-26",
@@ -62,10 +62,11 @@
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-08"
  ],
- "rows": 276,
- "verified": 275,
+ "rows": 279,
+ "verified": 278,
  "checksRun": [
   "C01-parse",
   "C02-schema",
@@ -1304,6 +1305,24 @@
    "date": "2026-12-04",
    "row": "Ringgit Weekly",
    "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>The year-end target is being cut.</b> The text says an upcoming thematic revises end-2026 to 4.15 from 4.00 'on timing' and holds end-2027 at 3.90. Table 1 already shows the new path: 4.15, 4.11, 4.09, 3.97 and 3.90 through Q4-27, against 4.00, 4.05, 4.02, 3.95 and 3.90 on this board's 16 November row. The thematic itself is not yet on this board. (2) <b>Gap in this board's weekly series.</b> The board holds no 20 or 27 November date, so last week's 4.116 has no matching row here. Today's digest prints USD/MYR at 4.1685 for 3 December, matching 4.169. (3) <b>Technical signal.</b> Table 1's short-term trend symbol reads as bearish for the USD (&#9660;) in the extracted text, consistent with the text's 'pullback that favours MYR'; the 7-day RSI of 89.6 is above the note's own 80 overbought line. The symbol was read from extracted text, not the rendered page. 'Favours MYR' is a conviction-search hit but refers to a currency move, not a stock pick. (4) Graphs 1-3 are images and were not read. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-08",
+   "row": "IHH",
+   "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>'We continue to like IHH' is not a pick declaration.</b> The note uses that phrase in its valuation section. As on this board's 30 November IHH row and the 11 September BAUTO row, 'continue to like' language is an investment case, not a pick, so the Kenanga Signal reads None stated (rules/signals.md &sect;2). (2) <b>Fortis stake given two ways.</b> The cover calls Fortis '31.4%-owned', while the detail and the stake-change figures use 31.2%. This row uses 31.2%, because 31.2% to 35.4% is the 4.2-point rise the note itself cites. (3) <b>Target arithmetic.</b> The sum-of-parts table totals RM80,057m over 8,836m shares, which works out to about RM9.06 a share (computed here). The table prints RM9.10, unchanged from earlier notes. The note also gives a 2026F net yield of 1.5% in its summary table, against 1.4% in its financial table and 1.3% in its peer table. (4) <b>India margin targets measure different things.</b> Today's note says Fortis aims to lift <i>Gleneagles India's</i> EBITDA margin from about 10% to 18-19%. This board's 30 November row quoted a 22-25% target, which applied to the combined India business. The two are not in conflict. <b>Continuity and market data.</b> The OUTPERFORM rating and RM9.10 target match this board's 30 November row. stockanalysis.com, not Kenanga, gives a 7 December close of RM7.57 (matching the cover), a 52-week range of RM7.53-9.58 (matching Kenanga) and a 1.45% yield on RM0.11 of dividends. No non-Kenanga search was run for this row: it is not a results note and declares no Kenanga conviction (rules/daily-run.md step 8), so the Analyst Signal is not shown."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-08",
+   "row": "OCK",
+   "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>No conviction language.</b> None of the search terms appears in the note. 'We came away more optimistic' and 'our optimism on OCK' are not pick declarations, so the Kenanga Signal reads None stated. (2) <b>Two FY26 earnings bases.</b> Kenanga's summary table shows FY26 net profit of RM46.7m and revenue of RM728.8m. The pro forma table, sourced to the company, uses audited FY26 PATAMI of RM44.3m and revenue of RM728.5m. The 47% pro forma uplift is calculated on RM44.3m. The note does not reconcile the two. (3) <b>Pro forma arithmetic.</b> RM82.7m less RM17.5m of financing cost gives RM65.2m (computed here); the table prints RM65.3m, a rounding difference. Pages 2-7 carry a 'Results Note' header, but the filename and cover say Company Update, and this row is filed as one. (4) <b>Market data differ from Kenanga.</b> stockanalysis.com, not Kenanga, gives a 7 December close of RM0.38 (matching the cover) and a 52-week range of RM0.345-0.515; Kenanga prints RM0.34-0.50. stockanalysis.com shows a 1.32% yield on RM0.01 of dividends, while Kenanga's own table shows a 1.8 sen FY26 DPS and a 4.7% yield. The yield column uses stockanalysis.com. <b>Continuity.</b> The OUTPERFORM rating and RM0.55 target match this board's 1 September row. No non-Kenanga search was run for this row: it is not a results note and declares no Kenanga conviction (rules/daily-run.md step 8), so the Analyst Signal is not shown."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-08",
+   "row": "SIME",
+   "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>'We like SIME for...' is not a pick declaration.</b> The phrase matches the 'we like' search term, but it introduces an investment case. As with the 11 September BAUTO row, the Kenanga Signal reads None stated (rules/signals.md &sect;2). (2) <b>Financial-table anomalies.</b> The note's income statement prints EBITDA (RM438m for FY26A, RM33m for FY27F) below operating profit (RM2,494m and RM2,190m), with EBITDA margins of 0-1%. Its 'PBT Margin' row repeats the PBT growth figures. This row uses only the summary earnings table and the text, which agree on net profit (RM1,547m FY26A, RM1,557m FY27F). (3) <b>Yield and arithmetic.</b> The cover cites an '8% dividend yield'; the summary table gives 7.8% on a 16.0 sen FY27F dividend. The sum-of-parts adds up: RM22,999m less RM3,591m net debt is RM19,408m, or RM2.85 a share over 6,800m shares (computed here). The 5% target cut from RM3.00 also checks. (4) <b>Market data differ slightly from Kenanga.</b> stockanalysis.com, not Kenanga, gives a 7 December close of RM2.06 (matching the cover), a 52-week range of RM1.87-2.68 (Kenanga: RM1.88-2.65) and a 6.80% yield on RM0.14 of dividends. <b>Continuity.</b> The previous target of RM3.00 and the OUTPERFORM rating match this board's 28 August row, the last SIME row it holds. No non-Kenanga search was run for this row: it is not a results note and declares no Kenanga conviction (rules/daily-run.md step 8), so the Analyst Signal is not shown."
   }
  ],
  "verdict": "PASS"

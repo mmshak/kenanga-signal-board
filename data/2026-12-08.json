@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-08",
+ "schema": 1,
+ "daily": {
+  "klci": 1565.4,
+  "chg": -17.01,
+  "pct": -1.07,
+  "inst": -53,
+  "instPct": 41.4,
+  "retail": 29.2,
+  "retailPct": 27.3,
+  "foreign": 23.7,
+  "foreignPct": 31.3,
+  "ideas": "Company Update: IHH, OCK, SIME",
+  "news": [
+   {
+    "h": "Powerwell bags RM47.8m switchboard orders for hyperscale data centre in Port Dickson",
+    "body": "Powerwell Holdings Bhd has secured purchase orders worth RM47.8m to supply switchboards for a hyperscale data centre project in Port Dickson, Negeri Sembilan. (The Edge Malaysia)",
+    "takeaways": [
+     "Powerwell won RM47.8m of purchase orders to supply switchboards for a hyperscale data centre project in Port Dickson, Negeri Sembilan.",
+     "The orders went to wholly owned subsidiary Kejuruteraan Powerwell Sdn Bhd. The customer is not disclosed.",
+     "Delivery is expected by the end of 2027, contributing to earnings for the financial years ending 31 March 2027 and 31 March 2028.",
+     "The group reported an order book of about RM376.7m as at end-September.",
+     "This board holds no Kenanga coverage of Powerwell. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "ES Sunlogy clinches RM57.5m TNB contract to supply power to Intel Penang",
+    "body": "ES Sunlogy Bhd has secured a RM57.5m contract from Tenaga Nasional Bhd (TNB) to build a high-voltage switching station supplying electricity to Intel's operations in Penang. (The Edge Malaysia)",
+    "takeaways": [
+     "ES Sunlogy won a RM57.5m contract from TNB to build a high-voltage switching station supplying electricity to Intel in Penang.",
+     "Wholly owned subsidiary Savelite Engineering Sdn Bhd received TNB's letter of acceptance on 4 December.",
+     "The job is a 275kV transmission main intake (PMU) gas-insulated switching station.",
+     "Work began on 4 December and is due for completion within 540 days, about 18 months.",
+     "This board holds no Kenanga coverage of ES Sunlogy; TNB appears on this board as TENAGA, but this item is not from a Kenanga note on it. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "MGB inks JV for housing project on 13.39 acres of Rawang Malay reserve land",
+    "body": "MGB Bhd has entered into a joint venture with Prisma Craft Sdn Bhd for a proposed residential development in Rawang, Selangor. (The Edge Malaysia)",
+    "takeaways": [
+     "MGB signed a joint venture with Prisma Craft Sdn Bhd for a proposed residential development in Rawang, Selangor.",
+     "The agreement was signed through indirect wholly owned subsidiary MGB Development Sdn Bhd.",
+     "It covers five parcels of Malay reserve leasehold land totalling 13.39 acres in Selangor's Gombak district.",
+     "The gross development value was not disclosed.",
+     "This board holds no Kenanga coverage of MGB. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Jaycorp teams up with Chinese firm to look into building waste-to-energy plant in Sabah",
+    "body": "Jaycorp Bhd is exploring the feasibility of developing a waste-to-energy plant in Sabah jointly with China Tianying Inc. (The Edge Malaysia)",
+    "takeaways": [
+     "Jaycorp is studying the feasibility of a waste-to-energy plant in Sabah with a Chinese environmental services company.",
+     "It signed a memorandum of agreement with China Tianying Inc.",
+     "The proposed plant would handle 500 tonnes of municipal waste a day, in Kimanis.",
+     "The memorandum is valid for two years and may be extended. No cost figure is given in the digest.",
+     "This board holds no Kenanga coverage of Jaycorp. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "XOX and KTM ink MOU on mobile connectivity for railway network",
+    "body": "XOX Bhd has signed a memorandum of understanding with Keretapi Tanah Melayu Bhd (KTMB) to explore ways to improve mobile connectivity across the train operator's railway network. (The Edge Malaysia)",
+    "takeaways": [
+     "XOX signed an MOU with KTMB to explore better mobile connectivity across the railway network.",
+     "The MOU also covers potential new mobile telecommunications products, digital service integration and joint marketing.",
+     "XOX says the two companies could tap each other's customer base and networks to develop new service offerings.",
+     "No financial terms are given in the digest.",
+     "This board holds no Kenanga coverage of XOX. Digest context only; sourced to The Edge Malaysia."
+    ]
+   }
+  ],
+  "macro": [
+   {
+    "h": "EU to launch tariff, export curb plan to break China dependence",
+    "region": "Global",
+    "body": "The European Union will propose a mix of tariffs, quotas, minimum prices and export restrictions to reduce reliance on high-risk foreign suppliers of critical goods and services, particularly from China. (The Edge Malaysia)",
+    "takeaways": [
+     "The EU will propose measures to cut reliance on high-risk foreign suppliers of critical goods and services.",
+     "The tools named are tariffs, quotas, minimum prices and export restrictions.",
+     "The digest says the plan is aimed particularly at suppliers from China.",
+     "It is described as a proposal; no timetable is given in the digest.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Miti: Nod given for 60 data centre projects worth RM368.0b in Peninsular Malaysia as of November 2026",
+    "region": "Malaysia",
+    "body": "Investments totalling RM368.39b for 60 data centre projects have been approved in Peninsular Malaysia as of 1 November 2026, according to Miti. (The Edge Malaysia)",
+    "takeaways": [
+     "Miti says 60 data centre projects have been approved in Peninsular Malaysia.",
+     "Approved investment totals RM368.39b.",
+     "The figure is as of 1 November 2026.",
+     "Today's Kenanga notes on OCK and SIME both cite data centre demand, for OCK's EI Power order book and SIME's genset business; the digest item does not name them.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Miti: Govt working on measures to protect EV owners from battery depreciation",
+    "region": "Malaysia",
+    "body": "The government is taking preparatory measures to keep consumer confidence in electric vehicles intact and ensure owners are not burdened by depreciation from uncertainty over battery lifespan. (The Edge Malaysia)",
+    "takeaways": [
+     "The government says it is preparing measures to protect EV owners from battery-related depreciation.",
+     "The aim is to keep consumer confidence in EVs intact.",
+     "The concern is uncertainty over battery lifespan.",
+     "No specific measures are listed in the digest.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "BNM's international reserves at USD131.3b as at Nov 30, 2026",
+    "region": "Malaysia",
+    "body": "Bank Negara Malaysia's international reserves stood at USD131.3b as at 30 November 2026, compared with USD132.1b as at 13 November 2026. (The Edge Malaysia)",
+    "takeaways": [
+     "BNM's international reserves were USD131.3b on 30 November 2026.",
+     "That compares with USD132.1b on 13 November 2026.",
+     "The decline is about USD0.8b over the fortnight (computed here).",
+     "The digest gives no breakdown of the change.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "New US ambassador to drive economic growth, strengthen partnership with Malaysia",
+    "region": "Malaysia",
+    "body": "Newly appointed US ambassador to Malaysia Joshua Harris has reaffirmed the US commitment to strengthening economic cooperation with Malaysia. (The Edge Malaysia)",
+    "takeaways": [
+     "New US ambassador Joshua Harris reaffirmed the US commitment to economic cooperation with Malaysia.",
+     "He cited driving growth, creating jobs and building more resilient global supply chains.",
+     "The two countries are approaching 70 years of diplomatic relations.",
+     "No specific agreements are mentioned in the digest.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Japan's Takaichi says defence budget undecided as US urges more spending",
+    "region": "Asia Pacific",
+    "body": "Japan's Prime Minister Sanae Takaichi told lawmakers that a plan to lower the sales tax on food for two years won't affect the nation's defence, as US pressure to boost defence outlays mounts. (The Edge Malaysia)",
+    "takeaways": [
+     "Prime Minister Takaichi says the defence budget is undecided.",
+     "She told lawmakers a two-year cut to the sales tax on food will not affect defence.",
+     "The US is pressing Japan to increase defence spending.",
+     "The digest's forex table shows USD/YEN at 160.31 on 7 December, against 160.72 on 4 December.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "China vows to push industrial upgrading as exports carry its economy",
+    "region": "Asia Pacific",
+    "body": "China promised to modernise its industrial complex and \"lead a technological revolution\" next year, as Beijing tries to prop up an economy increasingly reliant on exports. (The Edge Malaysia)",
+    "takeaways": [
+     "China pledged to modernise its industry next year.",
+     "Beijing says it will \"lead a technological revolution\", the digest reports.",
+     "The economy is described as stuttering and increasingly reliant on exports.",
+     "Trade tensions with the US and other countries are growing.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Brazil unveils new fiscal package worth USD17.7 billion, tests investor confidence",
+    "region": "Americas",
+    "body": "Brazil's government unveiled a fiscal package targeting a combined 100.4b reais (USD17.7b) of spending cuts and additional revenue next year; investors reacted cautiously. (Reuters)",
+    "takeaways": [
+     "Brazil announced a fiscal package targeting 100.4b reais (USD17.7b) for next year.",
+     "It combines spending cuts and additional revenue.",
+     "Investors reacted cautiously.",
+     "The concern is the country's rapidly rising debt burden.",
+     "Digest context only; sourced to Reuters."
+    ]
+   },
+   {
+    "h": "ECB's next boss de Cos backs 'measured' tightening",
+    "region": "Europe",
+    "body": "The ECB's likely next president, Pablo Hernandez de Cos, backed the ECB's \"measured\" pace of policy tightening, arguing the inflationary impact of the latest oil-price shock has so far been small. (Reuters)",
+    "takeaways": [
+     "Pablo Hernandez de Cos is described as the ECB's likely next president.",
+     "He backed the ECB's 'measured' pace of tightening.",
+     "He argued the inflationary impact of the latest oil-price shock has so far been small.",
+     "The digest's key stats show Nymex crude at USD81.6/bbl on 7 December, down 1.88% on the day.",
+     "Digest context only; sourced to Reuters."
+    ]
+   }
+  ],
+  "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/Kenanga-Today-261208-Kenanga.pdf"
+ },
+ "reports": [
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": "OP",
+   "prevTp": 9.1,
+   "ticker": "IHH",
+   "name": "IHH Healthcare Berhad",
+   "type": "Company Updates",
+   "rating": "OP",
+   "tp": 9.1,
+   "price": 7.57,
+   "divYield": 1.45,
+   "high52": 9.58,
+   "low52": 7.53,
+   "mktSrc": "https://stockanalysis.com/quote/klse/IHH/",
+   "flag": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>'We continue to like IHH' is not a pick declaration.</b> The note uses that phrase in its valuation section. As on this board's 30 November IHH row and the 11 September BAUTO row, 'continue to like' language is an investment case, not a pick, so the Kenanga Signal reads None stated (rules/signals.md &sect;2). (2) <b>Fortis stake given two ways.</b> The cover calls Fortis '31.4%-owned', while the detail and the stake-change figures use 31.2%. This row uses 31.2%, because 31.2% to 35.4% is the 4.2-point rise the note itself cites. (3) <b>Target arithmetic.</b> The sum-of-parts table totals RM80,057m over 8,836m shares, which works out to about RM9.06 a share (computed here). The table prints RM9.10, unchanged from earlier notes. The note also gives a 2026F net yield of 1.5% in its summary table, against 1.4% in its financial table and 1.3% in its peer table. (4) <b>India margin targets measure different things.</b> Today's note says Fortis aims to lift <i>Gleneagles India's</i> EBITDA margin from about 10% to 18-19%. This board's 30 November row quoted a 22-25% target, which applied to the combined India business. The two are not in conflict. <b>Continuity and market data.</b> The OUTPERFORM rating and RM9.10 target match this board's 30 November row. stockanalysis.com, not Kenanga, gives a 7 December close of RM7.57 (matching the cover), a 52-week range of RM7.53-9.58 (matching Kenanga) and a 1.45% yield on RM0.11 of dividends. No non-Kenanga search was run for this row: it is not a results note and declares no Kenanga conviction (rules/daily-run.md step 8), so the Analyst Signal is not shown.",
+   "catalyst": "IHH proposes to <b>transfer its loss-making Gleneagles India unit to 31.2%-owned Fortis Healthcare</b> for c.INR21.8b (RM981m) in new Fortis shares. It will also <b>subscribe for INR20b (RM899m) of new Fortis shares in cash</b>. Together these lift its Fortis stake to <b>35.4%</b>. Kenanga calls the deal earnings-accretive and keeps forecasts, its <b>RM9.10 target and OUTPERFORM</b>.",
+   "quote": "We are positive on this deal because while transferring GHIPL reduces IHH’s effective interest, the latter is expected to have incremental annual profit contribution from the additional 4.2% stake.",
+   "summary": [
+    "The deal. IHH unit Northern TK Venture will transfer its 99.2% stake in Gleneagles Healthcare India (GHIPL) to Fortis Healthcare for an equity value of about INR21,823m (RM981m). Payment is 25.7m new Fortis shares at INR850, a 2% discount to Fortis's last price of INR871. IHH's slides put the price at 14x FY28F EV/EBITDA.",
+    "The cash top-up. Northern TK will also subscribe for 23.8m new Fortis shares at INR839 each, INR20b (RM899m) in cash. Both steps are due to complete by 1QCY27, pending Fortis shareholder and regulatory approval. They lift IHH's Fortis stake from 31.2% to 35.4%, in line with its longer-term aim of 51%.",
+    "Why Kenanga calls it accretive. IHH's effective interest in GHIPL falls from 99.2% to 35.1%. Because GHIPL lost RM23m in FYMar26, IHH also takes a smaller share of those losses. Kenanga estimates the extra 4.2% of Fortis adds about RM22m a year in profit, based on Fortis's annualised 1HFY27 net profit of RM266m.",
+    "The India strategy. The move puts IHH's Indian hospitals, GHIPL and Fortis, on one platform, following their July 2025 operations and maintenance agreement. Fortis now runs five of the six Gleneagles India hospitals and aims to lift their EBITDA margin from about 10% to 18-19%. The cash is expected to speed IHH's target of 12,000 beds in 3-5 years. India was about 16% of IHH's FY25 revenue and 14% of its EBITDA.",
+    "The call. Kenanga keeps its forecasts, its RM9.10 sum-of-parts target (20.2% above RM7.57) and OUTPERFORM, with no ESG adjustment. It cites pricing power, recovering patient numbers and IHH's market position, and names Greater China, where 9MFY26 losses narrowed 43%, as a re-rating catalyst. Risks listed are regulation and overseas operations."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/IHH-261208-CU-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": "OP",
+   "prevTp": 0.55,
+   "ticker": "OCK",
+   "name": "OCK Group Berhad",
+   "type": "Company Updates",
+   "rating": "OP",
+   "tp": 0.55,
+   "price": 0.38,
+   "divYield": 1.32,
+   "high52": 0.515,
+   "low52": 0.345,
+   "mktSrc": "https://stockanalysis.com/quote/klse/OCK/",
+   "flag": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>No conviction language.</b> None of the search terms appears in the note. 'We came away more optimistic' and 'our optimism on OCK' are not pick declarations, so the Kenanga Signal reads None stated. (2) <b>Two FY26 earnings bases.</b> Kenanga's summary table shows FY26 net profit of RM46.7m and revenue of RM728.8m. The pro forma table, sourced to the company, uses audited FY26 PATAMI of RM44.3m and revenue of RM728.5m. The 47% pro forma uplift is calculated on RM44.3m. The note does not reconcile the two. (3) <b>Pro forma arithmetic.</b> RM82.7m less RM17.5m of financing cost gives RM65.2m (computed here); the table prints RM65.3m, a rounding difference. Pages 2-7 carry a 'Results Note' header, but the filename and cover say Company Update, and this row is filed as one. (4) <b>Market data differ from Kenanga.</b> stockanalysis.com, not Kenanga, gives a 7 December close of RM0.38 (matching the cover) and a 52-week range of RM0.345-0.515; Kenanga prints RM0.34-0.50. stockanalysis.com shows a 1.32% yield on RM0.01 of dividends, while Kenanga's own table shows a 1.8 sen FY26 DPS and a 4.7% yield. The yield column uses stockanalysis.com. <b>Continuity.</b> The OUTPERFORM rating and RM0.55 target match this board's 1 September row. No non-Kenanga search was run for this row: it is not a results note and declares no Kenanga conviction (rules/daily-run.md step 8), so the Analyst Signal is not shown.",
+   "catalyst": "After a briefing on OCK's proposed <b>USD81.0m (c.RM327.8m) purchase of 80% of edotco Cambodia</b>, Kenanga came away more optimistic. OCK expects the deal to lift its <b>pro forma FY26 PATAMI by 47% to RM65.3m</b>, net of financing, while debt/EBITDA <b>improves to 3.60x from 3.90x</b>. Kenanga keeps forecasts pending completion, its <b>RM0.55 target and OUTPERFORM</b>.",
+   "quote": "We came away more optimistic on OCK following a briefing on its proposed acquisition of an 80% stake in edotco Cambodia (ECC).",
+   "summary": [
+    "The acquisition. OCK proposes to buy 80% of edotco Cambodia (ECC) for an initial USD81.0m (about RM327.8m), or 5.4x EV/EBITDA. Smart Axiata keeps the other 20% and is the anchor tenant under a 10-year master service agreement signed in 2025. The deal adds 3,800+ towers to OCK's 5,500+, for a combined 9,400+.",
+    "Earnings uplift. OCK expects to lift ECC's profit after tax 29%, from RM37.1m in FY25 to RM48.0m, soon after completion. The gain comes from removing holding-company management fees and the absence of FY25 asset write-offs. Further growth is planned from bringing tower maintenance in-house, cost savings, higher tenancy (now 1.5x) and build-to-suit towers as Cambodia's operators roll out 5G.",
+    "Group impact. On FY26 pro forma figures, OCK's PATAMI would rise 47% to RM65.3m from RM44.3m. That is after RM17.5m of financing costs, assuming the deal is funded entirely by sukuk at 5.33%. With completion targeted for 2HCY27, Kenanga estimates ECC could lift FY28F core net profit by 21.1%, or up to 28.8% on OCK's own target. It has not added this to forecasts.",
+    "Balance sheet. OCK guides that debt/EBITDA improves to 3.60x from 3.90x after the deal, on annualised 1QFY27 results, with borrowings rising to about RM1.4b. That leaves room under its 5.0x covenant. About 70% of existing debt is backed by recurring tower cash flows. Its sukuk programmes total about RM1.5b, with RM750m unused before this deal, and an upsizing is being explored.",
+    "TowerCo plans and the call. Tower arm OCK SEA Towers targets EBITDA of RM200-210m and PAT of RM90-100m within 2-3 years, supporting a valuation above RM2b. OCK prefers a trade sale of 30-40% over an IPO. It estimates selling 40% at RM2b could raise about RM800m and cut debt/EBITDA to about 1.5x. Kenanga keeps its RM0.55 target (5.7x FY27F EV/EBITDA, 44.7% above RM0.38, computed here) and OUTPERFORM. Risks include Myanmar impairments, the deal not completing, and leverage rising if ECC falls short."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/OCK-261208-CU-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": "OP",
+   "prevTp": 3,
+   "ticker": "SIME",
+   "name": "Sime Darby Berhad",
+   "type": "Company Updates",
+   "rating": "OP",
+   "tp": 2.85,
+   "price": 2.06,
+   "divYield": 6.8,
+   "high52": 2.68,
+   "low52": 1.87,
+   "mktSrc": "https://stockanalysis.com/quote/klse/SIME/",
+   "flag": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>'We like SIME for...' is not a pick declaration.</b> The phrase matches the 'we like' search term, but it introduces an investment case. As with the 11 September BAUTO row, the Kenanga Signal reads None stated (rules/signals.md &sect;2). (2) <b>Financial-table anomalies.</b> The note's income statement prints EBITDA (RM438m for FY26A, RM33m for FY27F) below operating profit (RM2,494m and RM2,190m), with EBITDA margins of 0-1%. Its 'PBT Margin' row repeats the PBT growth figures. This row uses only the summary earnings table and the text, which agree on net profit (RM1,547m FY26A, RM1,557m FY27F). (3) <b>Yield and arithmetic.</b> The cover cites an '8% dividend yield'; the summary table gives 7.8% on a 16.0 sen FY27F dividend. The sum-of-parts adds up: RM22,999m less RM3,591m net debt is RM19,408m, or RM2.85 a share over 6,800m shares (computed here). The 5% target cut from RM3.00 also checks. (4) <b>Market data differ slightly from Kenanga.</b> stockanalysis.com, not Kenanga, gives a 7 December close of RM2.06 (matching the cover), a 52-week range of RM1.87-2.68 (Kenanga: RM1.88-2.65) and a 6.80% yield on RM0.14 of dividends. <b>Continuity.</b> The previous target of RM3.00 and the OUTPERFORM rating match this board's 28 August row, the last SIME row it holds. No non-Kenanga search was run for this row: it is not a results note and declares no Kenanga conviction (rules/daily-run.md step 8), so the Analyst Signal is not shown.",
+   "catalyst": "At a corporate day SIME unveiled a three-year plan targeting <b>RM2.0b core net profit and 10% core ROE by FY29</b> (FY26: RM1.5b, 8%). Management guides <b>flattish FY27 earnings</b> after a weak industrials start. Kenanga <b>cuts FY27F net profit by 3%</b> and its <b>target 5% to RM2.85 from RM3.00</b>, keeping <b>OUTPERFORM</b>.",
+   "quote": "We are supportive of its strategy, with further rationalisation of its loss-making China automotive operations potentially offering the quickest route to earnings and ROE improvement.",
+   "summary": [
+    "The plan. SIME's three-year MY Value Up plan targets core net profit of RM2.0b and core ROE of 10% by FY29, from RM1.5b and 8% in FY26, a 9% annual growth rate. It rests on growing recurring income, cost and productivity gains, possible exits from underperforming businesses, and tighter capital discipline. The targets exclude any gain from selling Malaysia Vision Valley land.",
+    "Near-term guidance. Management expects flattish group earnings in FY27, after weaker product support and lower parts pricing in industrials. It expects a stronger recovery in FY28-29 from deferred mining machinery repairs and rebuilds, fleet replacements and higher-margin data centre gensets. The industrials order book was RM6.1b at 1QFY27, up 27% year on year. Packaged gensets earn double-digit margins against about 7% for conventional machinery.",
+    "China autos. Chinese carmakers now hold about 70% of China's car market, up from 52% in CY23. SIME's China, Hong Kong, Macau and Taiwan operations lost RM48m in 1QFY27, against a RM20m profit a year earlier. A market exit is not ruled out, though no decision has been made. Kenanga estimates removing those losses alone could lift core ROE to about 8.5%.",
+    "Malaysia autos. Perodua expects lower CY26 sales as Proton competes harder, but aims to keep its market share above 40%. A new-generation Myvi is likely in 2QCY27. Monthly production of the QV-E electric car has risen to 400 from 250 units, with about 2.7k bookings outstanding and 1k units a month targeted from January 2027. Local assembly of BYD's Shark 6 at Inokom starts in January 2027.",
+    "Costs, capital and the call. Overheads rose to RM7.7b in FY26 from RM5.2b in FY21, but fell to 11.1% of revenue from 12.9%. Debt has dropped to RM8.6b from a RM13.2b peak in FY24, and operating cash flow rose to RM2.8b. Kenanga cuts FY27F net profit 3% to RM1,557m and its sum-of-parts target to RM2.85 (38.3% above RM2.06, computed here). It keeps OUTPERFORM, citing a long-term positive outlook and an 8% yield."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/SIME-261208-CU-Kenanga.pdf"
+  }
+ ]
+}
