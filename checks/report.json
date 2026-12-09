@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T01:44:48.136Z",
+ "generatedAt": "2026-12-09T12:25:05.661Z",
  "dates": [
   "2026-08-24",
   "2026-08-26",
@@ -63,10 +63,11 @@
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-09"
  ],
- "rows": 279,
- "verified": 278,
+ "rows": 283,
+ "verified": 282,
  "checksRun": [
   "C01-parse",
   "C02-schema",
@@ -1323,6 +1324,30 @@
    "date": "2026-12-08",
    "row": "SIME",
    "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>'We like SIME for...' is not a pick declaration.</b> The phrase matches the 'we like' search term, but it introduces an investment case. As with the 11 September BAUTO row, the Kenanga Signal reads None stated (rules/signals.md &sect;2). (2) <b>Financial-table anomalies.</b> The note's income statement prints EBITDA (RM438m for FY26A, RM33m for FY27F) below operating profit (RM2,494m and RM2,190m), with EBITDA margins of 0-1%. Its 'PBT Margin' row repeats the PBT growth figures. This row uses only the summary earnings table and the text, which agree on net profit (RM1,547m FY26A, RM1,557m FY27F). (3) <b>Yield and arithmetic.</b> The cover cites an '8% dividend yield'; the summary table gives 7.8% on a 16.0 sen FY27F dividend. The sum-of-parts adds up: RM22,999m less RM3,591m net debt is RM19,408m, or RM2.85 a share over 6,800m shares (computed here). The 5% target cut from RM3.00 also checks. (4) <b>Market data differ slightly from Kenanga.</b> stockanalysis.com, not Kenanga, gives a 7 December close of RM2.06 (matching the cover), a 52-week range of RM1.87-2.68 (Kenanga: RM1.88-2.65) and a 6.80% yield on RM0.14 of dividends. <b>Continuity.</b> The previous target of RM3.00 and the OUTPERFORM rating match this board's 28 August row, the last SIME row it holds. No non-Kenanga search was run for this row: it is not a results note and declares no Kenanga conviction (rules/daily-run.md step 8), so the Analyst Signal is not shown."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-09",
+   "row": "DPHARMA",
+   "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>'We like DPHARMA for...' is not a pick declaration.</b> It is the only hit for the conviction search terms, and it introduces an investment case. As on this board's 18 November DPHARMA row, the Kenanga Signal reads None stated (rules/signals.md &sect;2). The 28 August row quoted 'our Top Pick for the healthcare sector'; today's note, like the 18 November one, does not repeat that phrase. This board has not established whether the pick was withdrawn. (2) <b>Forecast against run-rate.</b> The note keeps FY26F revenue at RM1,152.1m, up 23.7%, while saying 9MFY26 revenue fell 2%. Against the RM692.3m 9M revenue on the 18 November row, that implies about RM460m in 4Q (computed here). The 18 November note said government sales usually taper in 4Q. Today's note does not reconcile this. (3) <b>Table anomalies.</b> The financial table prints FY26F PER of 11.3x and a 3.5% yield, while the summary table gives 9.5x and 4.2%. The financial table fits a share price of about RM1.30 (computed here), so it may not have been updated. FY27F operating margin is printed as 47%. The summary table's 2025A net profit of RM87.5m differs from the income statement's RM96.9m, which matches the summary's core figure. Page 5 is headed 'Company Update Results Note'. Arithmetic that checks (computed here): 15x 11.5 sen = RM1.725; RM1.72 is 57.8% above RM1.09 (peer table: 58%); 961.9m shares x RM1.09 = RM1,048.5m; RM1.4m is 1.2% of RM116.5m. (4) <b>Market data differ from Kenanga.</b> stockanalysis.com, not Kenanga, gives a previous close of RM1.10, against RM1.09 on the cover, and a 9 December close of RM1.08. It gives a 52-week range of RM1.00-1.57 (Kenanga: RM1.03-1.55) and a 4.21% yield on RM0.05 of dividends. This board's 18 November row used a RM1.06 low from the same source; the RM1.00 low is shown as reported and has not been checked. <b>Continuity.</b> The OUTPERFORM rating and RM1.72 target match the 18 November row, and 9MFY26 net profit of 'RM89m' matches that row's RM88.6m. No non-Kenanga search was run: this is not a results note and declares no Kenanga conviction (rules/daily-run.md step 8), so the Analyst Signal is not shown."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-09",
+   "row": "BNM International Reserves",
+   "msg": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>Month-end exchange rate.</b> Table 1 prints a November end-period USDMYR of 4.0784, and RM535.5b divided by USD131.3b gives 4.078 (computed here), so the ringgit total uses that rate. But the text puts the ringgit at 4.12 in the third week and says it held there in the final week. Today's companion ringgit note also says it closed 4 December at 4.19. The note does not reconcile these, and this board does not resolve it. The 10 November row's end-October rate was 4.0792, so Table 1 implies an almost unchanged month-end rate. (2) <b>Unchecked claims.</b> 'Steepest monthly drop since March' and other reserve assets at 'the lowest since May 2020' cannot be confirmed from Table 1. (3) <b>Graphs not read.</b> Graphs 1-3 are images, so the takeaways rely on the text and Table 1. The figures reconcile with this board's 10 November reserves row (computed here): USD132.6b less USD1.3b is USD131.3b; RM540.9b less RM5.4b is RM535.5b; FX reserves USD116.8b less USD1.3b is USD115.5b; gold USD6.2b plus USD0.1b is USD6.3b; and the September net figures (USD97.6b, USD81.9b) match. The RM2.1b of net foreign outflows matches the capital-market outflow in today's Bond Flows note. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-09",
+   "row": "MY Bond Flows",
+   "msg": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>Treasury bill figures repeated.</b> Table 1 prints identical MTB (RM3.51b) and MITB (RM0.98b) holdings for October and November. The MTB ownership share still changes, from 58.5% to 50.2%, while the MITB share stays at 27.9%. The November values may have been carried forward; the note does not say. (2) <b>GE16 timing.</b> This note places GE16 uncertainty 'around mid-2027', while this board's 10 November Bond Flows row placed it in 1Q27. This board's 3 December Fitch row records Kenanga assuming a June-July 2027 election. The timing assumption has moved; no figure conflicts. (3) <b>Graphs not read.</b> Graphs 1-3 are images. The figures reconcile (computed here): holdings of RM325.53b less RM323.55b is RM1.98b; Table 1 changes are MGS -RM8.07b, GII +RM3.78b and CBS +RM2.32b, summing to -RM1.97b; -RM2.0b plus the RM5.7b maturity gives RM3.7b; bonds -RM2.0b plus equities -RM0.1b gives the -RM2.1b capital-market figure, or +RM3.6b excluding the maturity. November government holdings (MGS, GII, MTB, MITB) sum to RM280.40b, matching today's ringgit note. October comparatives match this board's 10 November row. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-09",
+   "row": "Ringgit Thematic (Dec-26)",
+   "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>Repeated passage.</b> The paragraph on RM123.5b of approved data centre investment (35.2% of 9M26 approvals) is printed twice across pages 4 and 5; it was read once. (2) <b>Reference rates differ from earlier rows.</b> This note and today's reserves Table 1 use an end-2025 USDMYR of 4.062, while this board's 4 December Ringgit Weekly row cited a year-to-date base of 4.054. That row's week-close of 4.169 also differs from the 4.19 close here for 4 December. The two notes use different cut-offs and reference rates, and this board does not reconcile them. (3) <b>Arithmetic, computed here.</b> A 0.81 beta on a 6.5% DXY rise gives about 5.3% (printed 'about 5.2%'). 4.062 rising 5.2% gives about 4.27. 4.19 is about 3.2% above 4.062 (printed -3.1% for the ringgit), a rounding gap. 4.19 to 4.00 is a 4.5% move, and 4.14 to 4.00 is 3.4%. 4.03 less 3.90 is 0.13. 3.90 is 5.3% below the 4.12 NDF. The 2027 quarterly averages (4.13, 4.10, 4.02, 3.93) average 4.045 against the printed 4.05. Compounding Table 1 places the MYR third in Asia since end-2024, behind the KRW and CNY, with five currencies ahead of their USD-implied paths, as stated. Government bond holdings of RM280.4b match today's Bond Flows Table 1. (4) <b>Not independently checkable.</b> The models' parameters are kept in-house, and Graph 1 is an image. The previous forecasts in Table 6 match this board: 1Q27 at 4.05 on the 10 November reserves row, and the 4.15 revision previewed on the 4 December rows. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
   }
  ],
  "verdict": "PASS"

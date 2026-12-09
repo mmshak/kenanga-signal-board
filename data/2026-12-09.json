@@ -1,0 +1,290 @@
+{
+ "date": "2026-12-09",
+ "schema": 1,
+ "daily": {
+  "klci": 1547.3,
+  "chg": -18.1,
+  "pct": -1.16,
+  "inst": -123.2,
+  "instPct": 40.1,
+  "retail": 145.3,
+  "retailPct": 24.8,
+  "foreign": -22.1,
+  "foreignPct": 35.1,
+  "ideas": "Company Update: DPHARMA",
+  "news": [
+   {
+    "h": "Vantris Energy JV bags second Petrobras job in a month, this time for RM1.8b",
+    "body": "Vantris Energy Bhd's indirect 50.0%-owned joint venture has bagged another contract from Petrobras, this time for offshore pipe-laying support vessel (PLSV) services worth USD427.0m (RM1.8b). (The Edge Malaysia)",
+    "takeaways": [
+     "Vantris Energy's indirect 50.0%-owned joint venture won another contract from Brazil's state-owned Petrobras, its second in a month.",
+     "The job is for offshore pipe-laying support vessel (PLSV) services worth USD427.0m (RM1.8b).",
+     "It follows a USD410.0m (RM1.7b) subsea engineering and installation services contract won on 16 November.",
+     "Work is expected to start in January 2028 and run for four years, contributing from the financial year ending 31 January 2029.",
+     "This board holds no Kenanga coverage of Vantris Energy. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "AWC's JV bags 10-year RM260.8m concession to manage federal govt buildings in Sarawak",
+    "body": "A joint venture involving AWC Bhd is undertaking a 10-year concession worth an estimated RM260.8m to manage and maintain federal government buildings in Sarawak. (The Edge Malaysia)",
+    "takeaways": [
+     "A joint venture involving AWC won a 10-year concession, worth an estimated RM260.8m, to manage and maintain federal government buildings in Sarawak.",
+     "Special-purpose vehicle Gerbang Borneo Sepadu Sdn Bhd signed a public-private partnership agreement with the government, represented by the Works Ministry, on 7 December.",
+     "AWC's wholly owned Ambang Wira Sdn Bhd holds 30.0% of the vehicle.",
+     "On the same day Ambang Wira signed a joint venture agreement with Mexajati Sdn Bhd and Pembinaan Kuantiti Sdn Bhd.",
+     "This board holds no Kenanga coverage of AWC. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Aemulus to acquire 7.7% stake in China-based semiconductor test equipment maker",
+    "body": "Aemulus Holdings Bhd has proposed to invest up to CNY12.0m (RM7.5m) to subscribe for a 7.7% stake in a China-based firm that makes semiconductor test equipment for advanced packaging. (The Edge Malaysia)",
+    "takeaways": [
+     "Aemulus proposes to invest up to CNY12.0m (RM7.5m) for a 7.7% stake in a Chinese semiconductor test equipment maker.",
+     "The target is Voker Precision Technology (Shaoxing) Co Ltd, which makes test equipment for advanced packaging.",
+     "Aemulus points to Voker's development of co-packaged optics-related test systems.",
+     "It says the products complement its own automated test equipment business and should strengthen its presence in China's test equipment market.",
+     "This board holds no Kenanga coverage of Aemulus. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Econpile bags RM45.0m earthworks contract, second win from KL City Gateway in less than a month",
+    "body": "Econpile Holdings Bhd has secured a RM45.0m contract to undertake earthworks and substructure works for a proposed 44-storey apartment block in Kampung Baru, Kuala Lumpur. (The Edge Malaysia)",
+    "takeaways": [
+     "Econpile won a RM45.0m earthworks and substructure contract for a proposed 44-storey apartment block in Kampung Baru, Kuala Lumpur.",
+     "Wholly owned Econpile (M) Sdn Bhd received the letter of award from KL City Gateway Sdn Bhd.",
+     "The headline describes it as Econpile's second win from KL City Gateway in less than a month.",
+     "The scope covers site clearance, earthworks, removal of underground pipes and drains, basement retaining walls, bored piling and pile caps.",
+     "This board holds no Kenanga coverage of Econpile. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Haily bags RM28.8m contract from Genting Property to build 120 houses in Johor",
+    "body": "Johor-based Haily Group Bhd has secured a RM28.8m contract from Genting Property Sdn Bhd, the property division of Genting Plantations Bhd, to build 120 double-storey terraced houses in Kulai, Johor. (The Edge Malaysia)",
+    "takeaways": [
+     "Haily Group won a RM28.8m contract to build 120 double-storey terraced houses in Kulai, Johor.",
+     "The client is Genting Property Sdn Bhd, the property division of Genting Plantations.",
+     "Wholly owned Haily Construction Sdn Bhd accepted the award for Package 1 of Phase 4B-1 of the development.",
+     "The contract also covers a double-chamber Tenaga Nasional substation.",
+     "This board holds no Kenanga coverage of Haily or Genting Plantations; TNB appears on this board as TENAGA, but this item is not from a Kenanga note on it. Digest context only; sourced to The Edge Malaysia."
+    ]
+   }
+  ],
+  "macro": [
+   {
+    "h": "China approves first US gallium shipment since 2023 — Reuters",
+    "region": "Global",
+    "body": "Chinese authorities have approved the first shipment of gallium to the US since introducing export controls on the strategic metal in 2023, according to three people familiar with the matter. (The Edge Malaysia)",
+    "takeaways": [
+     "China has approved its first gallium shipment to the US since 2023.",
+     "Gallium has been under Chinese export controls since 2023.",
+     "The report cites three people familiar with the matter; it is not an official announcement.",
+     "No shipment size is given in the digest.",
+     "Digest context only; sourced to The Edge Malaysia, citing Reuters."
+    ]
+   },
+   {
+    "h": "Anwar: Malaysia-Thailand bilateral trade increases 29.8% to RM127.3b",
+    "region": "Malaysia",
+    "body": "Malaysia-Thailand bilateral trade increased 29.8% to RM127.3 billion from January to October this year, exceeding the target set for 2027, said Prime Minister Datuk Seri Anwar Ibrahim. (The Edge Malaysia)",
+    "takeaways": [
+     "Malaysia-Thailand trade rose 29.8% to RM127.3b in January-October 2026.",
+     "The Prime Minister says this already exceeds the target set for 2027.",
+     "The figure covers ten months, not a full year.",
+     "The digest does not give the 2027 target figure.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Meeting with Thai companies focuses on investment, collaboration opportunities in Malaysia — Johari Ghani",
+    "region": "Malaysia",
+    "body": "Malaysia is eyeing higher investment inflows and expansion of foreign companies' operations into the local market after a roundtable with 17 leading Thai companies on Tuesday. (The Edge Malaysia)",
+    "takeaways": [
+     "Malaysia held a roundtable with 17 leading Thai companies on Tuesday.",
+     "The aim is higher investment inflows and expansion of foreign companies' operations in Malaysia.",
+     "The statement is attributed to Johari Ghani.",
+     "No investment commitments or amounts are given in the digest.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "MOF: Govt continues to study SST improvements with technical assistance from World Bank",
+    "region": "Malaysia",
+    "body": "The government will continue to study improvements to the Sales and Service Tax (SST) with technical assistance from organisations such as the World Bank, and through engagement with stakeholders, according to the Ministry of Finance. (The Edge Malaysia)",
+    "takeaways": [
+     "The Finance Ministry says it is still studying improvements to the Sales and Service Tax (SST).",
+     "It is drawing on technical assistance from organisations such as the World Bank, plus stakeholder engagement.",
+     "The stated aim is to protect the public and limit the impact on consumers, industries and businesses.",
+     "No specific change or timetable is given in the digest.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "RM150.0m loan from Singapore for Sabah, Sarawak's development did not materialise, minister clarifies",
+    "region": "Malaysia",
+    "body": "The Malaysian government never obtained a RM150 million loan from the Singapore government for development in Sabah and Sarawak, as provided for under Paragraph 9, Annex J of the Malaysia Agreement 1963 (MA63). (The Edge Malaysia)",
+    "takeaways": [
+     "A minister says Malaysia never received a RM150m loan from Singapore for Sabah and Sarawak's development.",
+     "The loan was provided for under Paragraph 9, Annex J of the Malaysia Agreement 1963 (MA63).",
+     "The statement is a clarification about the past, not a new policy.",
+     "The digest does not name the minister.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Australia's central bank holds key rate to gauge impact of earlier tightening",
+    "region": "Asia Pacific",
+    "body": "Australia's central bank unanimously kept interest rates unchanged, pausing the developed world's most aggressive tightening campaign to assess its impact on the economy and on stubbornly strong inflation. (The Edge Malaysia)",
+    "takeaways": [
+     "Australia's central bank kept interest rates unchanged.",
+     "The decision was unanimous.",
+     "The digest calls its campaign the developed world's most aggressive tightening; the pause is to assess its impact.",
+     "Inflation is described as stubbornly strong. No rate level is given in the digest.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "China trade surplus swells closer to record despite import surge",
+    "region": "Asia Pacific",
+    "body": "China's trade surplus ballooned to USD1.16t through November, nearing last year's record as Beijing leans more heavily on exports to power growth. (The Edge Malaysia)",
+    "takeaways": [
+     "China's trade surplus reached USD1.16t through November.",
+     "That is close to last year's record.",
+     "The headline notes a surge in imports, but the surplus still grew.",
+     "The digest says Beijing is leaning ever more heavily on exports to drive growth.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "US trade deficit widens in October as imports surge to record high",
+    "region": "Americas",
+    "body": "The US trade deficit widened sharply in October as imports surged to a record high on robust domestic demand, suggesting trade could remain a drag on fourth-quarter growth. (The Edge Malaysia)",
+    "takeaways": [
+     "The US trade deficit widened sharply in October.",
+     "Imports rose to a record high.",
+     "The digest attributes this to robust domestic demand.",
+     "It suggests trade could keep dragging on US growth in the fourth quarter. No deficit figure is given in the digest.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "German production slumps the most since 2024 on car woes",
+    "region": "Europe",
+    "body": "German industrial production fell 2.8% in October, the biggest decline in 2½ years, weighed down by the automotive sector. (The Edge Malaysia)",
+    "takeaways": [
+     "German industrial production fell 2.8% in October.",
+     "It was the biggest monthly fall in two and a half years.",
+     "The automotive sector was the main drag.",
+     "The digest calls it a dismal start to the final quarter for Europe's largest economy.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   }
+  ],
+  "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/Kenanga-Today-261209-Kenanga.pdf"
+ },
+ "reports": [
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": "OP",
+   "prevTp": 1.72,
+   "ticker": "DPHARMA",
+   "name": "Duopharma Biotech Berhad",
+   "type": "Company Updates",
+   "rating": "OP",
+   "tp": 1.72,
+   "price": 1.09,
+   "divYield": 4.21,
+   "high52": 1.57,
+   "low52": 1.0,
+   "mktSrc": "https://stockanalysis.com/quote/klse/DPHARMA/",
+   "flag": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>'We like DPHARMA for...' is not a pick declaration.</b> It is the only hit for the conviction search terms, and it introduces an investment case. As on this board's 18 November DPHARMA row, the Kenanga Signal reads None stated (rules/signals.md &sect;2). The 28 August row quoted 'our Top Pick for the healthcare sector'; today's note, like the 18 November one, does not repeat that phrase. This board has not established whether the pick was withdrawn. (2) <b>Forecast against run-rate.</b> The note keeps FY26F revenue at RM1,152.1m, up 23.7%, while saying 9MFY26 revenue fell 2%. Against the RM692.3m 9M revenue on the 18 November row, that implies about RM460m in 4Q (computed here). The 18 November note said government sales usually taper in 4Q. Today's note does not reconcile this. (3) <b>Table anomalies.</b> The financial table prints FY26F PER of 11.3x and a 3.5% yield, while the summary table gives 9.5x and 4.2%. The financial table fits a share price of about RM1.30 (computed here), so it may not have been updated. FY27F operating margin is printed as 47%. The summary table's 2025A net profit of RM87.5m differs from the income statement's RM96.9m, which matches the summary's core figure. Page 5 is headed 'Company Update Results Note'. Arithmetic that checks (computed here): 15x 11.5 sen = RM1.725; RM1.72 is 57.8% above RM1.09 (peer table: 58%); 961.9m shares x RM1.09 = RM1,048.5m; RM1.4m is 1.2% of RM116.5m. (4) <b>Market data differ from Kenanga.</b> stockanalysis.com, not Kenanga, gives a previous close of RM1.10, against RM1.09 on the cover, and a 9 December close of RM1.08. It gives a 52-week range of RM1.00-1.57 (Kenanga: RM1.03-1.55) and a 4.21% yield on RM0.05 of dividends. This board's 18 November row used a RM1.06 low from the same source; the RM1.00 low is shown as reported and has not been checked. <b>Continuity.</b> The OUTPERFORM rating and RM1.72 target match the 18 November row, and 9MFY26 net profit of 'RM89m' matches that row's RM88.6m. No non-Kenanga search was run: this is not a results note and declares no Kenanga conviction (rules/daily-run.md step 8), so the Analyst Signal is not shown.",
+   "catalyst": "After DPHARMA's 3QFY26 post-results briefing, Kenanga says the group is <b>expanding into biologics, vaccines and export markets</b> to reduce its reliance on public-sector (APPL) contracts. It calls this a step in the right direction but says <b>meaningful earnings will take longer</b>. The tender for the <b>new APPL cycle is hoped for in 2HCY27</b>. Kenanga keeps its forecasts, its <b>RM1.72 target and OUTPERFORM</b>.",
+   "quote": "We think it’s a step in the right direction, but any significant earnings contribution can only be felt over the longer term.",
+   "summary": [
+    "Revenue mix. 9MFY26 revenue fell 2% YoY: public/APPL made up 50%, private 42% and exports 8%. Public-sector sales fell 11%, offset by local private sales (+5%) and exports (+31%). Delays in releasing the second-half procurement budget held back July and August orders, but take-up resumed in September. Private and export sales now make up close to half of revenue. ASEAN, 90% of exports, rose 31% to RM55m, led by Singapore, the Philippines and Brunei.",
+    "APPL contracts. DPHARMA's supply contracts on the Ministry of Health's approved products purchase list (APPL) were extended six months to 30 June 2027. The group hopes the tender for the new cycle comes out in 2HCY27, and would be 'least surprised' by a further extension. It plans to bid for more than the 100 products in the current cycle, focusing on niche high-margin items, which typically earn gross margins above 40% but sell in low volumes. 3QFY26 net profit rose 24% YoY to RM28m, taking 9MFY26 to RM89m (+29%).",
+    "The biologics pivot. DPHARMA is moving into biologics, vaccines and exports to offset its shrinking domestic share of human insulin. Kenanga says biologics margins average 20%-30% higher than generics. The group is shifting from standard human insulin to higher-value insulin analogues. Trading remains a bridge to local manufacturing: in October 2026 it signed an exclusive five-year deal with Taiwan's Enimmune Corporation to distribute hand, foot and mouth disease vaccines in Malaysia. Partners Biocon and PanGen supply diabetes, oncology, ophthalmology and renal products. Kenanga estimates a 10% rise in biologics revenue would lift FY27F net profit by 2%.",
+    "Costs, capacity and demand. Minimum wage changes add about RM1.4m a year, 1.2% of FY27F net profit. Those costs cannot be passed on under fixed-price APPL contracts, but can in the private sector. The new K3 tablet and capsule plant in Klang runs at 60% utilisation and should be full within three years. Budget 2027 raises the health ministry's allocation 2.52% to RM47.7b and gives sales tax relief on eligible pharmaceutical inputs. Consumer healthcare, 12-15% of revenue, grew 10% YoY in 9MFY26 on flu and vitamin demand (Uphamol, Flavettes). A RM155m MOH insulin (RHI) contract running from 3 June 2026 to 2 June 2029 adds revenue in CY2027.",
+    "The call. Kenanga keeps its forecasts (FY26F net profit RM110.5m, FY27F RM116.5m), its RM1.72 target and OUTPERFORM. The target is 15x FY26F EPS, a 15% premium to peers for DPHARMA's dominant market position, with no ESG adjustment on a 3-star rating. The peer table shows 58% upside from RM1.09 and a 4.2% net yield on a 4.55 sen dividend. Kenanga likes the group's coverage of the whole pharmaceutical value chain and its lead in local generics. Risks listed are regulatory product approvals and lower-than-expected public-sector orders (see flag on table anomalies)."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/DPHARMA-261209-CU-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": null,
+   "prevTp": null,
+   "ticker": "BNM International Reserves",
+   "name": "BNM International Reserves (end-November): Buffers thin as a hawkish Fed keeps the ringgit on a short leash",
+   "type": "Economic Viewpoint",
+   "rating": null,
+   "tp": null,
+   "price": null,
+   "macro": true,
+   "flag": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>Month-end exchange rate.</b> Table 1 prints a November end-period USDMYR of 4.0784, and RM535.5b divided by USD131.3b gives 4.078 (computed here), so the ringgit total uses that rate. But the text puts the ringgit at 4.12 in the third week and says it held there in the final week. Today's companion ringgit note also says it closed 4 December at 4.19. The note does not reconcile these, and this board does not resolve it. The 10 November row's end-October rate was 4.0792, so Table 1 implies an almost unchanged month-end rate. (2) <b>Unchecked claims.</b> 'Steepest monthly drop since March' and other reserve assets at 'the lowest since May 2020' cannot be confirmed from Table 1. (3) <b>Graphs not read.</b> Graphs 1-3 are images, so the takeaways rely on the text and Table 1. The figures reconcile with this board's 10 November reserves row (computed here): USD132.6b less USD1.3b is USD131.3b; RM540.9b less RM5.4b is RM535.5b; FX reserves USD116.8b less USD1.3b is USD115.5b; gold USD6.2b plus USD0.1b is USD6.3b; and the September net figures (USD97.6b, USD81.9b) match. The RM2.1b of net foreign outflows matches the capital-market outflow in today's Bond Flows note. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought.",
+   "catalyst": "BNM international reserves <b>fell USD1.3b (-1.0% MoM) to USD131.3b</b> at 30 November, which the note calls the steepest monthly drop since March. Foreign currency reserves drove the fall while gold rose for a third month. In ringgit terms reserves fell to <b>RM535.5b</b>, a three-month low. Kenanga keeps its call for <b>one OPR hike to 3.00% in 1Q27</b> and <b>revises its end-2026 USDMYR forecast to 4.15 from 4.00</b>, keeping end-2027 at 3.90.",
+   "quote": "A higher starting point and a Fed that stays hawkish for longer delay ringgit gains but do not reverse them.",
+   "summary": [
+    "The headline. Reserves fell USD1.3b (-1.0% MoM) to USD131.3b at 30 November, which the note calls the steepest monthly drop since March (see flag). The net series lag a month: net of drains, total reserves rose to USD97.9b in October (September: USD97.6b) and FX reserves to USD82.1b (USD81.9b), so November's drop has yet to show up. The September figures match this board's 10 November row.",
+    "What drove it. Foreign currency reserves fell USD1.3b (-1.1%) to USD115.5b. Kenanga says net foreign outflows of RM2.1b (about USD0.5b) explain only part of the fall. It attributes the rest to likely valuation losses on non-USD assets as the DXY rose 1.0%, and possibly BNM smoothing the ringgit. Other reserve assets fell USD0.1b to USD2.2b. Gold rose USD0.1b (+2.0%) to USD6.3b, a third straight monthly gain, after BNM raised its holdings to 1.49m troy ounces in October (September: 1.44m). SDRs and the IMF position were broadly flat.",
+    "Ringgit terms and FX. Total reserves fell RM5.4b (-1.0%) to RM535.5b, a three-month low. The ringgit weakened 0.2% to average 4.09/USD (October: 4.08), its third straight monthly loss but the smallest among ASEAN-5 currencies. It firmed to 4.05 in the first week as Brent fell below USD95/bbl, slipped to 4.09 after a hot US CPI print, and reached 4.12 in the third week on tighter US AI-chip curbs and hawkish FOMC minutes. The DXY rose 1.0% to average 103.1; the IDR fell 1.1%, the PHP 0.7%, and the THB and SGD 0.5% each.",
+    "The OPR call. Kenanga keeps its call for a 25bps normalisation hike to 3.00% in 1Q27, then a hold through 2027. If the Fed ends at 4.25% after a final December hike, the policy gap narrows to 1.25 ppts from 1.50 ppts. Higher ringgit deposit rates also reduce the yield exporters give up by converting foreign currency deposits, which were 12.0% of total deposits in October. The OPR call matches this board's 10 November reserves row.",
+    "The ringgit forecast. Kenanga revises end-2026 USDMYR to 4.15 from 4.00 (2025: 4.06) and keeps end-2027 at 3.90. It now sees the 4.00 handle in 3Q27, with GE16 keeping the ringgit near 4.10 through 2Q27 (1Q27: 4.11; 2Q27: 4.09). Deposit conversion, a firmer CNY and post-election relief then take it to 3.90. Risks lean towards a weaker ringgit: another Fed hike in 1Q27, a prolonged US chip halt, or an information shock after GE16. Today's digest shows USD/MYR at 4.1420 on 8 December."
+   ],
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/EV_BNM-International-Reserves_Nov26_261209-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": null,
+   "prevTp": null,
+   "ticker": "MY Bond Flows",
+   "name": "Malaysia Bond Flows (Nov-26): Underlying demand holds, but the Fed, Iran and GE16 cap the upside",
+   "type": "Economic Viewpoint",
+   "rating": null,
+   "tp": null,
+   "price": null,
+   "macro": true,
+   "flag": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>Treasury bill figures repeated.</b> Table 1 prints identical MTB (RM3.51b) and MITB (RM0.98b) holdings for October and November. The MTB ownership share still changes, from 58.5% to 50.2%, while the MITB share stays at 27.9%. The November values may have been carried forward; the note does not say. (2) <b>GE16 timing.</b> This note places GE16 uncertainty 'around mid-2027', while this board's 10 November Bond Flows row placed it in 1Q27. This board's 3 December Fitch row records Kenanga assuming a June-July 2027 election. The timing assumption has moved; no figure conflicts. (3) <b>Graphs not read.</b> Graphs 1-3 are images. The figures reconcile (computed here): holdings of RM325.53b less RM323.55b is RM1.98b; Table 1 changes are MGS -RM8.07b, GII +RM3.78b and CBS +RM2.32b, summing to -RM1.97b; -RM2.0b plus the RM5.7b maturity gives RM3.7b; bonds -RM2.0b plus equities -RM0.1b gives the -RM2.1b capital-market figure, or +RM3.6b excluding the maturity. November government holdings (MGS, GII, MTB, MITB) sum to RM280.40b, matching today's ringgit note. October comparatives match this board's 10 November row. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought.",
+   "catalyst": "Foreign holdings of Malaysian bonds <b>fell RM2.0b in November</b> (October: +RM7.2b) to <b>RM323.6b</b> (13.4% of outstanding debt). The note attributes this to a <b>30 November MGS maturity that repaid about RM5.7b</b> to non-residents; excluding it, foreigners added about RM3.7b. GII and corporate bonds drew inflows. Kenanga expects foreign bond flows to hold steady and keeps its <b>end-2026 10-year MGS forecast at 3.88%</b>.",
+   "quote": "We therefore keep our end-2026 10Y MGS yield forecast at 3.88% as it is close to the current yield (around 3.84%).",
+   "summary": [
+    "The headline. Foreign holdings eased to RM323.6b (October: RM325.5b), trimming the foreign share of outstanding debt to 13.4% from 13.5%. Flows were volatile but stayed positive until the last day of the month. The RM5.7b drop on 30 November reflected an MGS maturity repaying non-resident holders, not active selling; excluding it, foreigners added about RM3.7b. The October comparatives match this board's 10 November row.",
+    "By segment. MGS swung to RM8.1b of outflows (October: +RM4.7b), about RM5.7b of it from the maturity, and foreign ownership fell to 32.8% (33.1%). GII swung to RM3.8b of inflows (October: -RM1.3b), lifting ownership to 7.0% (6.5%). Corporate bonds and sukuk drew RM2.3b, down from RM4.3b, but ownership still rose to 4.2% (4.0%).",
+    "How the month unfolded. Government bonds drew RM1.1b in the first week, helped by sentiment after the US midterms, Malaysia's manufacturing PMI returning to expansion and BNM holding the OPR at 2.75%. Flows reversed to RM1.0b of outflows the next week, as hotter US inflation firmed bets on a December Fed hike. Selling eased mid-month as firmer 3Q26 GDP growth offset concern over tighter US curbs on AI chip exports. Demand then rebounded, with RM2.8b of inflows on 23-24 November, RM2.1b of it into government bonds.",
+    "Equities and the capital account. Foreign investors sold a net RM0.1b of equities (October: -RM0.9b). They bought RM0.4b in the first week as BNM held, then sold RM0.5b over the next two weeks as the hot CPI print and US chip curbs hit technology stocks, before buying a net RM0.2b on 30 November. The capital market saw net outflows of RM2.1b (October: +RM6.3b), or net inflows of about RM3.6b excluding the maturity. In today's digest, foreign investors were net sellers of RM22.1m on Bursa on 8 December, 35.1% of value.",
+    "The outlook. Kenanga expects external factors to drive bonds near term. An AI-equity rebound and the US-Iran conflict could push UST yields higher, while a softer US labour market should temper this. It expects a final 25bps Fed hike to 4.25%, then an extended pause, and says gridlock after the Democrats' sweep of Congress anchors UST yields. At home it expects one OPR hike to 3.00% in 1Q27, then a pause, and cites Fitch's positive outlook. It keeps its end-2026 10-year MGS forecast at 3.88%, matching the 4 December Bond Market Weekly row, but warns that GE16 around mid-2027 and the Iran conflict could make flows volatile."
+   ],
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/EV_Bond_Flows_Nov26_261209-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": null,
+   "prevTp": null,
+   "ticker": "Ringgit Thematic (Dec-26)",
+   "name": "Ringgit: 4.00 Deferred, Not Denied — A firmer ringgit still lies ahead, but the Fed, chip curbs and GE16 set the pace",
+   "type": "Economic Viewpoint",
+   "rating": null,
+   "tp": null,
+   "price": null,
+   "macro": true,
+   "flag": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>Repeated passage.</b> The paragraph on RM123.5b of approved data centre investment (35.2% of 9M26 approvals) is printed twice across pages 4 and 5; it was read once. (2) <b>Reference rates differ from earlier rows.</b> This note and today's reserves Table 1 use an end-2025 USDMYR of 4.062, while this board's 4 December Ringgit Weekly row cited a year-to-date base of 4.054. That row's week-close of 4.169 also differs from the 4.19 close here for 4 December. The two notes use different cut-offs and reference rates, and this board does not reconcile them. (3) <b>Arithmetic, computed here.</b> A 0.81 beta on a 6.5% DXY rise gives about 5.3% (printed 'about 5.2%'). 4.062 rising 5.2% gives about 4.27. 4.19 is about 3.2% above 4.062 (printed -3.1% for the ringgit), a rounding gap. 4.19 to 4.00 is a 4.5% move, and 4.14 to 4.00 is 3.4%. 4.03 less 3.90 is 0.13. 3.90 is 5.3% below the 4.12 NDF. The 2027 quarterly averages (4.13, 4.10, 4.02, 3.93) average 4.045 against the printed 4.05. Compounding Table 1 places the MYR third in Asia since end-2024, behind the KRW and CNY, with five currencies ahead of their USD-implied paths, as stated. Government bond holdings of RM280.4b match today's Bond Flows Table 1. (4) <b>Not independently checkable.</b> The models' parameters are kept in-house, and Graph 1 is an image. The previous forecasts in Table 6 match this board: 1Q27 at 4.05 on the 10 November reserves row, and the 4.15 revision previewed on the 4 December rows. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought.",
+   "catalyst": "In a thematic note, Kenanga <b>revises its end-2026 USDMYR forecast to 4.15 from 4.00</b> and <b>keeps end-2027 at 3.90</b>, calling it 'a call on timing, not direction'. It blames a war-driven hawkish Fed, <b>US licensing of AI chip shipments to Malaysia</b> and BNM smoothing. It now expects the <b>4.00 handle in 3Q27</b>, with an end-2028 marker of about 3.82, and sees <b>RM333.5b of foreign currency deposits</b> as the catalyst once the USD turns.",
+   "quote": "We now move end-2026 to 4.15 and keep end-2027 at 3.90. This is a call on timing, not direction.",
+   "summary": [
+    "The revision. Kenanga set its end-2026 call at 3.95 in May 2025 and held it for 16 months before trimming it to 4.00. It now moves it to 4.15 and keeps end-2027 at 3.90. It cites three shocks: the US-Israel-Iran war from 28 February, which pushed the Fed back to hiking; a US rule, in force since 19 November, requiring licences for advanced AI chip shipments to Malaysia, after which Nvidia reportedly halted server shipments; and BNM smoothing. Reserve assets rose RM39.2b over four quarters, triple the prior year, while net errors and omissions swung to -RM24.3b.",
+    "Resilience and fundamentals. The DXY is up 6.5% this year. On the ringgit's 0.81 beta that implies USDMYR near 4.27, but it closed 4 December at 4.19, down 3.1%, about 2.1 ppts ahead of its USD-implied path. Since end-2024 it ranks third in Asia, behind the KRW and CNY. October exports rose 61.1% YoY and the 12-month trade surplus reached RM303.4b, but the four-quarter current account shrank to RM34.3b as the primary income deficit widened to RM113.0b on higher FDI profit payments. Fitch moved Malaysia to a positive outlook on 1 December; Kenanga expects an upgrade to A- in 1H28.",
+    "The deposit catalyst. Foreign currency deposits reached RM333.5b in October, 12.0% of all deposits, 2.2 standard deviations above the 8.9% average since 2016. Kenanga's model finds that a high deposit share has preceded ringgit gains, significant at 12 months. It fits about 4.15 in three months, 4.08 by 2Q27 and 3.96 by October 2027, used for direction and timing rather than level. The 1Q27 OPR hike to 3.00% supports the forecast but does not move it. Year to 30 November, foreigners bought RM1.2b of government bonds and RM21.6b of corporate bonds, and sold RM8.6b of Bursa equities.",
+    "The USD view. Kenanga expects one final Fed hike in December, to 4.25%, then a hold through 2027. Futures price about 4.65% for November 2027 and give its path only about a 7.0% chance. November payrolls fell 6,000, against 90,000 expected, and wage growth slowed to 3.0%. Another Fed hike in 1Q27 is the bear case, leaving end-2027 nearer 3.95. Faster Japanese repatriation is the upside case, at about 3.84. An AI bust (IMF: USD down about 6.0%) would imply about 3.71, on USD arithmetic alone.",
+    "Path, scenarios and risks. Four models put year-end between 4.14 and 4.19; Kenanga sets 4.15. Its scenarios: bull 20% (4.05-4.09), base 55% (4.14-4.18), bear 25% (4.23-4.27). The quarterly path is 4.11 in 1Q27 (previously 4.05), 4.09 in 2Q27 (4.02), including a 1.0% GE16 premium with the election pencilled in for June-July 2027, then 3.97 in 3Q27 and 3.90 in 4Q27. Consensus is 4.07 for end-2026 and 4.03 for end-2027. The ringgit traded near 4.14 on 8 December, matching the 4.1420 in today's digest."
+   ],
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/EV_Ringgit_Deferred-Not-Denied_261209-Kenanga.pdf"
+  }
+ ]
+}
