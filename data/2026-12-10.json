@@ -1,0 +1,314 @@
+{
+ "date": "2026-12-10",
+ "schema": 1,
+ "daily": {
+  "klci": 1538.8,
+  "chg": -8.51,
+  "pct": -0.55,
+  "inst": 128.5,
+  "instPct": 41.4,
+  "retail": 114.9,
+  "retailPct": 23.8,
+  "foreign": -243.4,
+  "foreignPct": 34.8,
+  "ideas": "Results Note: BAUTO, ECOWLD; Economic Viewpoint: US FOMC",
+  "news": [
+   {
+    "h": "VS Industry cautious on FY2027 as margin squeeze halves 1Q profit",
+    "body": "VS Industry Bhd's net profit for the quarter ended Oct 31, 2026 (1QFY2027) fell 52.8% to RM14.5m from RM30.6m, despite revenue rising 5.8% to RM1.14b from RM1.08b, as customers' cost optimisation initiatives squeezed margins. (The Edge Malaysia)",
+    "takeaways": [
+     "VS Industry's net profit for the quarter to 31 October 2026 (1QFY2027) fell 52.8% to RM14.5m from RM30.6m.",
+     "Revenue still rose 5.8% to RM1.14b from RM1.08b.",
+     "The digest puts the margin squeeze down to customers' cost optimisation initiatives.",
+     "The electronics manufacturing services provider is cautious on FY2027, which ends July 2027, citing global trade uncertainty and weak consumer demand in key markets.",
+     "This board holds no Kenanga coverage of VS Industry. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "LB Aluminium's 2Q profit falls 40.0% as aluminium margins narrow, property earnings decline",
+    "body": "LB Aluminium Bhd's net profit for the quarter ended Oct 31, 2026 (2QFY2027) fell to RM13.1m from RM22.0m, on narrower aluminium margins and weaker property development contributions. Revenue declined 5.8% YoY to RM255.1m. (The Edge Malaysia)",
+    "takeaways": [
+     "LB Aluminium's net profit for the quarter to 31 October 2026 (2QFY2027) fell to RM13.1m from RM22.0m.",
+     "The digest body gives the fall as 40.5%; its headline says 40.0%.",
+     "Earnings per share fell to 3.01 sen from 5.07 sen.",
+     "Revenue fell 5.8% YoY to RM255.1m from RM270.9m, on narrower aluminium margins and weaker property development contributions.",
+     "This board holds no Kenanga coverage of LB Aluminium. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Manforce inks MoU with Setlary to improve welfare of up to 6,000 workers",
+    "body": "Manforce Group Bhd has signed an MoU with Set Gaji Sdn Bhd (Setlary) to provide up to 6,000 workers with early access to earned wages and more affordable daily necessities. (The Star)",
+    "takeaways": [
+     "Manforce Group signed an MoU with Set Gaji Sdn Bhd (Setlary) covering up to 6,000 workers.",
+     "Workers get early access to earned wages and cheaper daily necessities.",
+     "Manforce, a foreign worker management services provider, says the aim is to ease cost-of-living pressure and cut reliance on high-cost short-term borrowing.",
+     "Through Setlary's earned wage access platform, eligible workers can draw part of their pay before payday with no transaction fees or interest.",
+     "This board holds no Kenanga coverage of Manforce. It is an MoU, and the digest gives no financial terms. Digest context only; sourced to The Star."
+    ]
+   },
+   {
+    "h": "Zelan faces delisting on Jan 13 after Bursa rejects regularisation plan",
+    "body": "Zelan Bhd faces delisting from Bursa Malaysia on Jan 13 after Bursa Malaysia Securities rejected its proposed regularisation plan. Trading will be suspended from Dec 17; it has until Jan 8 to appeal. (The Edge Malaysia)",
+    "takeaways": [
+     "Zelan faces delisting on 13 January after Bursa Malaysia Securities rejected its regularisation plan.",
+     "Bursa cited concerns over the group's financial viability and a potential conflict of interest involving principal adviser Malacca Securities.",
+     "Trading in the shares will be suspended from 17 December whether or not Zelan appeals.",
+     "Zelan has until 8 January to appeal; an appeal would put the delisting on hold pending Bursa Securities' decision.",
+     "This board holds no Kenanga coverage of Zelan. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Arka scraps RM43.0m disposal of entire 40.0% stake in IT associate Enfrasys",
+    "body": "Arka Bhd has called off the RM43.0m sale of its entire 40% stake in IT associate Enfrasys Solutions Sdn Bhd, opting to retain its interest. (The Edge Malaysia)",
+    "takeaways": [
+     "Logistics provider Arka called off the RM43.0m sale of its entire 40% stake in IT associate Enfrasys Solutions Sdn Bhd.",
+     "It will keep the stake so it continues to benefit from Enfrasys's earnings and dividends.",
+     "Arka and the buyer, Joy Jewel Sdn Bhd, agreed to end the 9 April share purchase agreement after reassessing their commercial interests.",
+     "Arka will refund Joy Jewel's RM860,000 deposit in full within 30 days. Neither side pays a penalty or compensation.",
+     "This board holds no Kenanga coverage of Arka. Digest context only; sourced to The Edge Malaysia."
+    ]
+   }
+  ],
+  "macro": [
+   {
+    "h": "Vietnam says US trade deal done days after unveiling Trump Tower",
+    "region": "Global",
+    "body": "Vietnam said on Dec 9 that it has concluded trade deal talks with the US, days after Hanoi unveiled plans for a proposed nearly US$1 billion (RM4.15 billion) Trump Tower complex. (The Edge Malaysia)",
+    "takeaways": [
+     "Vietnam said on 9 December that it has concluded trade deal talks with the US.",
+     "The announcement came days after Hanoi unveiled plans for a proposed Trump Tower complex.",
+     "The complex is put at nearly USD1b (RM4.15b).",
+     "The digest gives no terms of the trade deal.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Miti: Investments in Malaysia's semiconductor sector hit RM98.9b under NSS as of June 2026",
+    "region": "Malaysia",
+    "body": "Investments in Malaysia's semiconductor industry reached RM98.9 billion as of June 2026 through the National Semiconductor Strategy (NSS). (The Edge Malaysia)",
+    "takeaways": [
+     "Semiconductor investment in Malaysia reached RM98.9b as of June 2026 under the National Semiconductor Strategy (NSS).",
+     "The figure comes from the Ministry of Investment, Trade and Industry (Miti).",
+     "Miti says the NSS continues to show consistent progress.",
+     "The figure runs to June 2026, so it is about six months old.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "MOF monitoring macroeconomic impact data to assess policy effectiveness",
+    "region": "Malaysia",
+    "body": "The Finance Ministry is taking various approaches to prevent leakages in government spending, including macroeconomic impact assessments of policies. (The Edge Malaysia)",
+    "takeaways": [
+     "The Finance Ministry says it is taking various approaches to prevent leakages in government spending.",
+     "These include macroeconomic impact assessments.",
+     "The assessments are meant to judge how well policies improve people's well-being.",
+     "The digest names no specific policies or figures.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Deputy minister: Over 300,000 jobs created in manufacturing sector from 2022 to September 2026",
+    "region": "Malaysia",
+    "body": "A total of 339,741 job opportunities were created through manufacturing projects supervised by Miti and Mida from 2022 to September 2026. (The Edge Malaysia)",
+    "takeaways": [
+     "Manufacturing projects created 339,741 job opportunities from 2022 to September 2026.",
+     "The count covers projects supervised by Miti and the Malaysian Investment Development Authority (Mida).",
+     "The figure was given by a deputy minister.",
+     "It is a cumulative count over almost five years, not an annual figure.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Agro-commodity sector contributes RM65.94b to GDP as at 3Q 2026 \u2014 Noraini",
+    "region": "Malaysia",
+    "body": "The agro-commodity sector contributed RM65.94 billion to Malaysia's GDP as at 3Q 2026, a slight increase from RM65.85 billion in the same period last year. (The Edge Malaysia)",
+    "takeaways": [
+     "The agro-commodity sector contributed RM65.94b to Malaysia's GDP as at 3Q 2026.",
+     "That compares with RM65.85b in the same period last year, a slight increase.",
+     "The statement is attributed to Noraini.",
+     "The digest does not give the sector's share of total GDP.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "China's producer price inflation eases in November amid lower oil prices, soft demand",
+    "region": "Asia Pacific",
+    "body": "China's producer price inflation cooled in November and consumer inflation edged down, with price pressures easing on lower oil prices and weak demand. (The Edge Malaysia)",
+    "takeaways": [
+     "China's producer price inflation cooled in November.",
+     "The consumer inflation rate also edged down.",
+     "The digest attributes the easing to lower oil prices and weak demand.",
+     "No index readings are given in the digest.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Fed raises interest rates, signals more hikes on the way",
+    "region": "Americas",
+    "body": "Federal Reserve officials voted unanimously to raise interest rates by a quarter percentage point and signalled more hikes are likely next year. (The Edge Malaysia)",
+    "takeaways": [
+     "The Fed raised interest rates by a quarter percentage point in a unanimous vote.",
+     "It signalled that more hikes are likely next year to combat persistent inflation.",
+     "The digest says officials ignored President Trump's calls to lower borrowing costs.",
+     "Kenanga's own Economic Viewpoint on this meeting is on this board today as US FOMC (Dec-26).",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Bank of Canada hikes rates to 2.75%, sees neutral stance appropriate",
+    "region": "Americas",
+    "body": "The Bank of Canada hiked interest rates, saying a more neutral policy level positions officials to manage risks ahead. (The Edge Malaysia)",
+    "takeaways": [
+     "The Bank of Canada raised its policy rate to 2.75%.",
+     "It says bringing policy to a more neutral level leaves officials better placed to manage risks ahead.",
+     "Kenanga's FOMC note today lists the same 2.75% (+0.25%) for Canada in December.",
+     "The digest does not give the vote or forward guidance in detail.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "ECB to hike rates on December 17 and again next quarter, economists say",
+    "region": "Europe",
+    "body": "The ECB will raise its deposit rate to 2.75% on December 17, according to all economists polled by Reuters, with a slim majority expecting another hike next quarter. (Reuters)",
+    "takeaways": [
+     "All economists in a Reuters poll expect the ECB to raise its deposit rate to 2.75% on 17 December.",
+     "A slim majority expect another hike next quarter.",
+     "The poll describes inflation as war-fuelled and running at around double the 2% target.",
+     "This is a forecast poll, not a decision.",
+     "Digest context only; sourced to Reuters."
+    ]
+   }
+  ],
+  "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/Kenanga-Today-261210-Kenanga.pdf"
+ },
+ "reports": [
+  {
+   "verified": true,
+   "result": "inline",
+   "conviction": null,
+   "prevRating": "OP",
+   "prevTp": 1.3,
+   "ticker": "BAUTO",
+   "name": "Bermaz Auto Berhad",
+   "type": "Results Note",
+   "rating": "OP",
+   "tp": 1.3,
+   "price": 0.77,
+   "divYield": 11.04,
+   "high52": 1.12,
+   "low52": 0.67,
+   "mktSrc": "https://stockanalysis.com/quote/klse/BAUTO/",
+   "flag": "Five points of caution on this row, reported as printed rather than resolved. (1) <b>'We favour BAUTO for' is not a pick declaration.</b> The investment case reads 'We favour BAUTO for: (i) its solid near-term earnings visibility... (ii) its premium mid-market Mazda brand... and (iii) its attractive dividend yield of c.13%'. This is the same investment-case wording as the 17 November note, which this board also read as None stated. It is not a Top Pick, sector pick or most-attractive statement. The other hits for the search terms are 'favourable sales mix' and 'favourable currency environment'. Under rules/signals.md &sect;2 the Kenanga Signal reads None stated. (2) <b>Profit growth given three ways.</b> The summary says core net profit 'soaring 221%', the text says 'surged 211%', and the results table shows 1HFY27 net profit up 210% (RM79.1m against RM25.5m; 3.10x, computed here). This row uses the table. (3) <b>The EPS column does not fit the net profit line.</b> The table prints 2QFY26 EPS of 0.7 sen and 1HFY26 EPS of 1.4 sen. But RM17.2m and RM25.5m over 1,120.4m shares give about 1.5 sen and 2.3 sen (computed here), so the printed EPS growth of 382% and 392% does not match the 124% and 210% net profit growth. The 2QFY27 EPS of 3.4 sen does fit. (4) <b>Market capitalisation and share count.</b> The stock box's RM862.7m equals RM0.77 x 1,120.4m shares. The peer table's RM894.0m implies about RM0.80 (computed here). The share count is 1,120.4m, against 1,123.2m in the 17 November note. The order backlog is now 1.6k units 'excluding XPeng'. The 17 November note gave 1.7k without saying whether XPeng was included, so the two are not directly comparable. (5) <b>Market data and analyst search.</b> Kenanga's 52-week range is RM0.66-1.10. stockanalysis.com, not Kenanga, gives RM0.67-1.12, a 9 December close of RM0.77 (matching Kenanga) and an 11.04% yield on RM0.09 of dividends. RM0.09 over RM0.77 would be 11.7% (computed here), so the site's figure is shown as reported. The note's own yields are 'c.13%' and 12.7% FY27F. The results were in line and the note declares no Kenanga conviction, so no Analyst Signal is shown (rules/daily-run.md step 8). A search of the permitted news sources found results coverage (New Straits Times, Business Today) but no dated named-house call. The CIMB 'preferred' mention recorded on this board's 9 October row was not re-checked. <b>Continuity.</b> OUTPERFORM and RM1.30 match the 17 November row, and the RM0.83 reference price matches that row's share price. Arithmetic that checks (computed here): RM1.30 is 68.8% above RM0.77; 9.8 sen is 12.7% of RM0.77; RM79.1m is 55.8% of RM141.7m; 6,887 + 537 = 7,424 units; RM0.83 to RM0.77 is -7.2%.",
+   "catalyst": "BAUTO's <b>1HFY27 results met expectations</b>. Core net profit roughly tripled YoY on a richer Mazda 3 mix, a lower tax rate and a turnaround in associates. A 2.0 sen second interim dividend takes 1HFY27 to 4.0 sen. Kenanga thinks the <b>earnings hit from XPeng's exit is priced in</b> and may be smaller than its earlier 4%-7% estimate. It keeps its forecasts, its <b>RM1.30 target and OUTPERFORM</b>, and cites an attractive dividend yield of about 13%.",
+   "quote": "We believe the earnings impact of XPeng\u2019s exit has been priced in and could be lower than previously estimated.",
+   "summary": [
+    "The half. 1HFY27 revenue rose 9% to RM1,138.0m and net profit to RM79.1m from RM25.5m. That is 56% of Kenanga's RM141.7m FY27F and 57% of consensus, which Kenanga calls within expectations. Mazda sold 6,671 units (+42%) and XPeng 753 (+0.4%). Kia sold none after being phased out (315 a year earlier). Malaysian sales rose 39% to 6,887 units, while the Philippines fell 34% to 537. The EBIT margin improved to 9.5% from 6.1% and the effective tax rate fell to 25.2% from 39.0%. Associates swung to a RM1.2m profit from a RM16.0m loss. The note gives growth as 221% and 211%; the table shows 210% (see flag).",
+    "Associates and the quarter. The associate turnaround came from Mazda Malaysia (RM4.6m profit, against RM0.7m) and narrower losses at Inokom (RM0.4m, against RM5.3m) and Kia Malaysia (RM3.0m, against RM11.0m). Quarter on quarter, 2QFY27 revenue rose 6% to RM584.9m and vehicle sales 1% to 3,728 units. Net profit still fell 5% to RM38.6m, as the EBIT margin eased to 9.1% from 9.9% and associates contributed RM0.2m (1QFY27: RM1.1m). XPeng sales fell 16% to 344 units ahead of the November cessation.",
+    "XPeng. Kenanga had estimated the cessation could cut FY27F earnings by 4%-7%. It now says the hit may be smaller, because discounting and extra overheads imposed by the principal had already squeezed XPeng's contribution. It believes the impact is priced in: the share price is down 7.2% from RM0.83 on 16 November, when the exit was announced. Longer term, it sees the exit reducing BAUTO's exposure to those margin pressures. The value of its 11.54% stake in contract assembler EP Manufacturing, whose line-up includes XPeng, GWM, BAIC and MG models, will increasingly depend on EPMB's wider portfolio.",
+    "Forecasts and the pipeline. Forecasts are maintained. Kenanga's FY28 net profit forecast of RM178.4m is above the RM141.4m consensus, because it thinks the market has not priced in the associate recovery. It expects no further Kia Malaysia losses in FY28, and an Inokom recovery once BYD production starts in January 2027 (3QFY27). Inokom contributed about RM25m in FY23, its best year. Management expects demand for the Mazda 3 and the new CX-5 to cushion margin pressure from year-end stock clearance. The CX-60 and CX-80 3.3 Turbo follow, then the Mazda 6e and CX-6e EVs in July 2027. Kenanga calls the EVs' market acceptance unproven.",
+    "The call. OUTPERFORM and RM1.30 are unchanged, on 9x CY27F PER. That is a 2x discount to both the sector's 11x average and BAUTO's five-year average, with no ESG adjustment on a 3-star rating. The peer table shows 68.8% upside from RM0.77 and a 12.7% FY27F net yield. The investment case cites a 1.6k-unit order backlog excluding XPeng (1.5k a year ago), the higher-margin Mazda brand, and a CBU/CKD mix moving to 80%/20% from 50%/50%, which benefits from a weaker yen. Risks: weaker big-ticket spending amid elevated inflation, supply-chain disruption, rising input costs and a weaker ringgit against the yen."
+   ],
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/BAUTO-261210-2Q27-RN-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": "inline",
+   "conviction": "\"ECOWLD is one of our sector picks for the quarter.\"",
+   "prevRating": "OP",
+   "prevTp": 2.35,
+   "ticker": "ECOWLD",
+   "name": "Eco World Development Group Berhad",
+   "type": "Results Note",
+   "rating": "OP",
+   "tp": 2.35,
+   "price": 1.67,
+   "divYield": 4.79,
+   "high52": 2.3,
+   "low52": 1.49,
+   "mktSrc": "https://stockanalysis.com/quote/klse/ECOWLD/",
+   "flag": "Six points of caution on this row, reported as printed rather than resolved. (1) <b>FY27 forecast given two ways.</b> The text says 'We keep our FY27 earnings forecast at RM545m'. The summary table shows FY27F core net profit of RM554m (net profit RM590m) with a 0.0% earnings revision. The note does not reconcile these; this row uses the table. (2) <b>Net profit on two bases.</b> The summary table's FY2026A net profit of RM570m differs from the results table's RM534.5m. RM534.5m plus RM35.3m of minorities and sukuk is RM569.8m (computed here), so the summary figure appears to be before minorities and sukuk (inferred). (3) <b>Margin and gearing.</b> The text says gross margin fell 5.1 ppts, but the table's 26.1% against 31.6% is a 5.5 ppt fall (computed here). Net gearing is 0.29x in the results table but 0.58x for FY2026A in the summary table. (4) <b>The RNAV table does not add up.</b> RM7,061.6m discounted RNAV plus RM529.0m data centre DCF is RM7,590.6m, but the table prints RM7,568.9m (computed here). Both figures, divided by 3,225.3m shares, round to RM2.35. This board's 25 September row reproduced the same table without noting the gap. The table uses 3,225.3m shares (stock box: 3,237.8m), labels shareholders' funds '2QFY26', and totals remaining area at 4,195.8 acres against 4,694 acres in the text. (5) <b>Unspecified macro risk.</b> The note cites 'recent unfavourable macro developments from the U.S. surrounding data centre developments in Malaysia' but does not say what they are, so this board does not characterise them. (6) <b>Market data.</b> Kenanga's 52-week range is RM1.49-2.30. stockanalysis.com, not Kenanga, gives the same range, a 9 December close of RM1.67 (matching Kenanga) and a 4.79% yield on RM0.08 of dividends. <b>Continuity.</b> OUTPERFORM and RM2.35 match the 25 September row. That note carried no pick language; today's adds 'one of our sector picks for the quarter', so this row reads Positive and the 25 September row correctly read None stated. Arithmetic that checks (computed here): RM2.35 is 40.7% above RM1.67; RM1.67 x 3,237.8m = RM5,407.1m; RM534.5m + RM26.9m = RM561.4m; RM608m is 9.7% above RM554m; 60% of RM11,769.3m = RM7,061.6m.",
+   "catalyst": "<b>FY26 core net profit of RM561m (+33%) met expectations.</b> Sales hit a <b>record RM5.55b</b>, 39% above the RM4.0b target, as industrial sales doubled. ECOWLD set an FY27 target of RM4.0b, now excluding land sales, which Kenanga calls conservative against its own RM4.6b assumption. Citing unfavourable US developments around Malaysian data centres, Kenanga keeps FY27F broadly flat and introduces FY28F with about 10% growth. <b>OUTPERFORM and RM2.35 are maintained</b>, and Kenanga names ECOWLD <b>one of its sector picks for the quarter</b>.",
+   "quote": "It also unveiled its FY27 sales target at RM4.0b which we deem as conservative as we have a sales assumption of RM4.6b for FY27.",
+   "summary": [
+    "The year. FY26 core net profit of RM561.4m rose 32.7%, making up 102% of Kenanga's forecast and 104% of consensus. Revenue grew 46.8% to RM4,302.0m, led by the industrial segment (+99%), with both the Eco Business Park series and Quantum Edge contributing. Reported net profit was RM534.5m (+22.0%). The RM26.9m difference is the table's 'Exceptional' line; the text describes core profit as excluding a one-off impairment and disposal gain. A 2 sen final dividend takes FY26 DPS to 8 sen (FY25: 7 sen), as expected. Gross margin fell to 26.1% from 31.6%. Kenanga attributes this to a more landed product mix the year before and smaller cost savings, and believes higher construction costs played a part.",
+    "The quarter. 4QFY26 revenue rose 21.4% QoQ to RM1,179.4m and core net profit 46.8% to RM164.7m. Kenanga credits more project completions and lower financing costs, which fell to RM27.8m from RM40.8m. Joint ventures swung to a RM36.9m loss from a RM6.1m profit, and gross margin fell to 22.1% from 27.2%. Reported 4Q net profit was RM136.8m, up 7.9% YoY.",
+    "Sales and launches. Sales of RM5.55b matched Kenanga's RM5.6b assumption. The FY27 target of RM4.0b is the same as FY26's but now excludes land sales. Two data centre land sales are pending: 50 acres to KNBDC for RM281m and 222 acres to Tera Data Centers for RM1.0b. Both should complete progressively from 2HFY27 to 1HFY28. Planned FY27 launches include Eco Radiance in Semenyih (RM4.6b GDV), Versione Lyna in Setia Alam (RM310m), Versione WKND in Johor Bahru (RM1.0b) and Eco Business Park 8 in Kulai (RM3.75b). The maiden Singapore residential project, estimated at SGD400m GDV, will likely start only in FY28.",
+    "Recurring income. At the Quantum Alpha Data Centre Campus, two buildings on 92 acres are under construction. They are on track to start earning rent from 2HCY27, with estimated rental income of RM4.8b over 20 years (RM240m a year) and Pearl Computing as one anchor tenant. The group aims for recurring income to contribute 20%-30% within the next three to four years. Remaining landbank is 4,694 acres: Eco Central 59%, Eco South 39% and Eco North 2% (see flag on acreage).",
+    "The call and the pick. Kenanga keeps OUTPERFORM and its RM2.35 target, based on an unchanged 40% RNAV discount (industry average: 50%) plus a data centre DCF. The peer table shows 40.7% upside from RM1.67 and a 4.8% yield. Kenanga cites strong branding, resale value and a flexible, geographically diversified product range. FY27F core net profit is broadly flat: RM554m in the summary table (-1.3%), RM545m in the text (see flag). FY28F is introduced at RM608m. The note says 'ECOWLD is one of our sector picks for the quarter', so the Kenanga Signal reads Positive. Risks: a slower property-market recovery, changes to mortgage rates and higher construction costs."
+   ],
+   "analyst": {
+    "v": null,
+    "house": null,
+    "date": null,
+    "opp": false,
+    "note": "<b>No named non-Kenanga house call dated after ECOWLD's 9 December results was retrievable in this run</b>, so this row's Analyst Signal reads <b>None stated</b>. A Business Today article dated 3 December ('Recent Sell-Off In Eco World Shares Been Excessive, Says CGS') surfaced in search but returned HTTP 403 and was not read, so it is not used. CGS International is not one of the nine houses in any case. The most recent named-house calls on this board are from September, before the results. On 25 September RHB Investment Bank was at Buy (RM2.66) and MBSB Investment Bank at Neutral (RM1.97). CGS International was at Add (RM2.63) on 23 September, and Public Investment Bank at Neutral (RM2.10) on 21 September. These were <b>not re-read in this run</b>. The full-year results are now out and more than two months have passed. The 25 September row set the divergence marker on the two Neutral calls; <b>that marker is not carried forward today</b>, because it is set only from a call verified in the run. That is not a finding that either house has changed its view. Of the nine houses this board searches, <b>none</b> yielded a dated, publicly retrievable call in this run's searches of the permitted sources. <b>None stated means no conviction was found in accessible sources, not that no house holds a view.</b>",
+    "cites": [
+     [
+      "The Edge Malaysia, 10 Dec 2026 &mdash; &lsquo;Eco World posts record annual net profit and revenue; declares two sen dividend&rsquo;",
+      "https://theedgemalaysia.com/node/829052"
+     ],
+     [
+      "New Straits Times, Dec 2026 &mdash; &lsquo;EcoWorld FY26 net profit climbs 22pct to RM535mil on 47pct revenue growth&rsquo; (headline only read)",
+      "https://www.nst.com.my/business/corporate/2026/12/1595544/ecoworld-fy26-net-profit-climbs-22pct-rm535mil-47pct-revenue"
+     ],
+     [
+      "New Straits Times via KLSE Screener, 25 Sep 2026 &mdash; MBSB Neutral TP RM1.97; RHB Buy TP RM2.66 (recorded on this board 25 Sep; not re-read today)",
+      "https://www.klsescreener.com/v2/news/view/1797745/eco-world-shares-up-after-q3-net-profit-rises-to-rm112-16mil"
+     ],
+     [
+      "New Straits Times via KLSE Screener, 21 Sep 2026 &mdash; Public Investment Bank Neutral TP RM2.10 (recorded on this board 21 Sep; not re-read today)",
+      "https://www.klsescreener.com/v2/news/view/1794753/ecoworld-039-s-singapore-land-buy-seen-bearing-fruit-from-fy29"
+     ]
+    ]
+   },
+   "crossCheck": {
+    "note": "<b>Press figures reconcile with Kenanga's.</b> The Edge Malaysia (10 December, datelined 9 December) reports FY26 net profit up 22% to RM534.52m from RM438.07m and revenue up 47% to RM4.3b. It gives 4Q net profit up 7.9% to RM136.8m on revenue up 57% to RM1.18b, record sales of RM5.5b, and an FY27 sales target held at RM4b excluding sales to data centre operators. All of these match Kenanga's results table. The New Straits Times headline gives RM535m, up 22%. A Business Today headline (9 December) reports a record <b>RM570m PAT</b>. The article returned HTTP 403 and was not read. RM570m matches Kenanga's summary-table net profit, and equals RM534.5m plus RM35.3m of minorities and sukuk, or RM569.8m (computed here; the basis is inferred). Kenanga's RM561m core figure adds RM26.9m of exceptional items to the RM534.5m. These are different bases, and none of them is wrong. <b>No named non-Kenanga house call dated after ECOWLD's 9 December results was retrievable in this run</b>, so this row's Analyst Signal reads <b>None stated</b>. A Business Today article dated 3 December ('Recent Sell-Off In Eco World Shares Been Excessive, Says CGS') surfaced in search but returned HTTP 403 and was not read, so it is not used. CGS International is not one of the nine houses in any case. The most recent named-house calls on this board are from September, before the results. On 25 September RHB Investment Bank was at Buy (RM2.66) and MBSB Investment Bank at Neutral (RM1.97). CGS International was at Add (RM2.63) on 23 September, and Public Investment Bank at Neutral (RM2.10) on 21 September. These were <b>not re-read in this run</b>. The full-year results are now out and more than two months have passed. The 25 September row set the divergence marker on the two Neutral calls; <b>that marker is not carried forward today</b>, because it is set only from a call verified in the run. That is not a finding that either house has changed its view. Of the nine houses this board searches, <b>none</b> yielded a dated, publicly retrievable call in this run's searches of the permitted sources. <b>None stated means no conviction was found in accessible sources, not that no house holds a view.</b>",
+    "cites": [
+     [
+      "The Edge Malaysia, 10 Dec 2026 &mdash; &lsquo;Eco World posts record annual net profit and revenue; declares two sen dividend&rsquo;",
+      "https://theedgemalaysia.com/node/829052"
+     ],
+     [
+      "New Straits Times, Dec 2026 &mdash; &lsquo;EcoWorld FY26 net profit climbs 22pct to RM535mil on 47pct revenue growth&rsquo; (headline only read)",
+      "https://www.nst.com.my/business/corporate/2026/12/1595544/ecoworld-fy26-net-profit-climbs-22pct-rm535mil-47pct-revenue"
+     ],
+     [
+      "New Straits Times via KLSE Screener, 25 Sep 2026 &mdash; MBSB Neutral TP RM1.97; RHB Buy TP RM2.66 (recorded on this board 25 Sep; not re-read today)",
+      "https://www.klsescreener.com/v2/news/view/1797745/eco-world-shares-up-after-q3-net-profit-rises-to-rm112-16mil"
+     ],
+     [
+      "New Straits Times via KLSE Screener, 21 Sep 2026 &mdash; Public Investment Bank Neutral TP RM2.10 (recorded on this board 21 Sep; not re-read today)",
+      "https://www.klsescreener.com/v2/news/view/1794753/ecoworld-039-s-singapore-land-buy-seen-bearing-fruit-from-fy29"
+     ]
+    ]
+   },
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/ECOWLD-261210-4QFY26-RN-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "flag": "Three points of caution on this row. (1) <b>Continuity with earlier rows.</b> The hike to 4.00-4.25% is the December move recorded as Kenanga's call on this board's 29 October FOMC row, and the 'hold through 2027' base case is unchanged. The USDMYR path (4.15 for end-2026, 4.11 for 1Q27, 3.90 for end-2027) matches the revisions recorded on this board's 4 and 9 December rows. The 29 October row had 4.00 for end-2026. The 10-year UST (5.00%), 10-year MGS (3.88%) and the 1Q27 OPR hike to 3.00% match the 29 October row. (2) <b>Timing words.</b> The note says November CPI is due 'tonight' without giving a date, so this board does not date it. (3) <b>Graphs not read.</b> Graphs 1 and 2 are images, so the takeaways rely on the text and Tables 1 and 2. Table 1 gives the Bank of Canada at 2.75%, matching today's digest. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought.",
+   "result": null,
+   "conviction": null,
+   "prevRating": null,
+   "prevTp": null,
+   "ticker": "US FOMC (Dec-26)",
+   "name": "US FOMC Meeting (8-9 December): Peak rates in sight, but January is still in play",
+   "type": "Economic Viewpoint",
+   "rating": null,
+   "tp": null,
+   "price": null,
+   "macro": true,
+   "catalyst": "The Fed <b>raised rates 25bp to 4.00-4.25%</b>, unanimously and as expected, and the <b>median dot now shows two more hikes</b>, to 4.6% by end-2027. Kenanga's base case is that <b>December ends the cycle</b>, with rates on hold through 2027, but it puts the chance of a <b>January hike at 40%</b> (market pricing: 73.5%). It keeps its <b>USDMYR forecast of 4.15 for end-2026</b> and 3.90 for end-2027, and still expects <b>BNM to raise the OPR to 3.00% in 1Q27</b>.",
+   "quote": "Our base case is that December ends the cycle, with rates on hold through 2027, below the dot plot\u2019s two further hikes.",
+   "summary": [
+    "The decision. The Fed raised its target range 25bp to 4.00%-4.25% in a unanimous vote, as Kenanga and the market expected. It is the second hike, after September's. The statement dropped October's line about gathering more information. It now says 'today's policy action will help support a timely return of inflation' to 2%.",
+    "The press conference and the dots. Chair Warsh wants confidence that inflation is moving to 2.0% 'clearly and at sufficient speed', and said 'The test will be what happens in 2027.' The median dot puts the funds rate at 4.6% by end-2027, up from 4.1% in September, which implies two more hikes. Nine of 18 participants see two hikes, eight see three and one sees cuts; Warsh again did not submit a dot. The 2027 core PCE forecast rises to 2.7% from 2.5%. Warsh expects a 'different practice' on communication in the new year, and flagged AI-enabled cyber risks to the financial system.",
+    "Kenanga's rate view. Its base case is that December ends the cycle, with rates on hold through 2027, short of the two further hikes in the dots. It puts the chance of a January hike at 40%, against 73.5% in market pricing. It thinks markets read the dots too firmly: the median spreads two hikes across 2027, but futures price both by March. November CPI and December CPI (due mid-January) are the key data, and a hot core print on either would likely tip January into a hike. Contained wage growth and a firmer USD tilt core inflation risks below the Fed's 2027 path.",
+    "AI capex. Since rate hikes began in 2022, data centre construction has surged while office construction has fallen. AI investment has largely shrugged off higher rates, so each further hike falls harder on housing and smaller firms. Kenanga sees early warnings of an AI slowdown, not proof. AI equity valuations are being repriced, financing costs are rising for leveraged AI infrastructure names, and hyperscaler capex is set to outrun internal cash generation by 2027. If those pressures build, slower AI investment could do some of the disinflationary work rate hikes have struggled to do.",
+    "Ringgit and bonds. Kenanga keeps its USDMYR forecasts of 4.15 for end-2026, 4.11 for 1Q27 and 3.90 for end-2027. It sees the US rate advantage peaking in 1H27, with Fed risk, seasonal USD strength and GE16 uncertainty capping ringgit gains until a firmer recovery in 2H27. Longer UST yields fell as breakevens eased, flattening the curve, but a wide fiscal deficit and heavy issuance keep the term premium elevated. It keeps its end-2026 forecasts of 5.00% for the 10-year UST and 3.88% for the 10-year MGS, and expects BNM to raise the OPR to 3.00% in 1Q27."
+   ],
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/EV_US-FOMC-Meeting_261210-Kenanga.pdf"
+  }
+ ]
+}

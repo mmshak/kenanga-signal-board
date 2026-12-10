@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T12:25:05.661Z",
+ "generatedAt": "2026-12-10T04:01:47.684Z",
  "dates": [
   "2026-08-24",
   "2026-08-26",
@@ -64,10 +64,11 @@
   "2026-12-03",
   "2026-12-04",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
- "rows": 283,
- "verified": 282,
+ "rows": 286,
+ "verified": 285,
  "checksRun": [
   "C01-parse",
   "C02-schema",
@@ -1348,6 +1349,24 @@
    "date": "2026-12-09",
    "row": "Ringgit Thematic (Dec-26)",
    "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>Repeated passage.</b> The paragraph on RM123.5b of approved data centre investment (35.2% of 9M26 approvals) is printed twice across pages 4 and 5; it was read once. (2) <b>Reference rates differ from earlier rows.</b> This note and today's reserves Table 1 use an end-2025 USDMYR of 4.062, while this board's 4 December Ringgit Weekly row cited a year-to-date base of 4.054. That row's week-close of 4.169 also differs from the 4.19 close here for 4 December. The two notes use different cut-offs and reference rates, and this board does not reconcile them. (3) <b>Arithmetic, computed here.</b> A 0.81 beta on a 6.5% DXY rise gives about 5.3% (printed 'about 5.2%'). 4.062 rising 5.2% gives about 4.27. 4.19 is about 3.2% above 4.062 (printed -3.1% for the ringgit), a rounding gap. 4.19 to 4.00 is a 4.5% move, and 4.14 to 4.00 is 3.4%. 4.03 less 3.90 is 0.13. 3.90 is 5.3% below the 4.12 NDF. The 2027 quarterly averages (4.13, 4.10, 4.02, 3.93) average 4.045 against the printed 4.05. Compounding Table 1 places the MYR third in Asia since end-2024, behind the KRW and CNY, with five currencies ahead of their USD-implied paths, as stated. Government bond holdings of RM280.4b match today's Bond Flows Table 1. (4) <b>Not independently checkable.</b> The models' parameters are kept in-house, and Graph 1 is an image. The previous forecasts in Table 6 match this board: 1Q27 at 4.05 on the 10 November reserves row, and the 4.15 revision previewed on the 4 December rows. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-10",
+   "row": "BAUTO",
+   "msg": "Five points of caution on this row, reported as printed rather than resolved. (1) <b>'We favour BAUTO for' is not a pick declaration.</b> The investment case reads 'We favour BAUTO for: (i) its solid near-term earnings visibility... (ii) its premium mid-market Mazda brand... and (iii) its attractive dividend yield of c.13%'. This is the same investment-case wording as the 17 November note, which this board also read as None stated. It is not a Top Pick, sector pick or most-attractive statement. The other hits for the search terms are 'favourable sales mix' and 'favourable currency environment'. Under rules/signals.md &sect;2 the Kenanga Signal reads None stated. (2) <b>Profit growth given three ways.</b> The summary says core net profit 'soaring 221%', the text says 'surged 211%', and the results table shows 1HFY27 net profit up 210% (RM79.1m against RM25.5m; 3.10x, computed here). This row uses the table. (3) <b>The EPS column does not fit the net profit line.</b> The table prints 2QFY26 EPS of 0.7 sen and 1HFY26 EPS of 1.4 sen. But RM17.2m and RM25.5m over 1,120.4m shares give about 1.5 sen and 2.3 sen (computed here), so the printed EPS growth of 382% and 392% does not match the 124% and 210% net profit growth. The 2QFY27 EPS of 3.4 sen does fit. (4) <b>Market capitalisation and share count.</b> The stock box's RM862.7m equals RM0.77 x 1,120.4m shares. The peer table's RM894.0m implies about RM0.80 (computed here). The share count is 1,120.4m, against 1,123.2m in the 17 November note. The order backlog is now 1.6k units 'excluding XPeng'. The 17 November note gave 1.7k without saying whether XPeng was included, so the two are not directly comparable. (5) <b>Market data and analyst search.</b> Kenanga's 52-week range is RM0.66-1.10. stockanalysis.com, not Kenanga, gives RM0.67-1.12, a 9 December close of RM0.77 (matching Kenanga) and an 11.04% yield on RM0.09 of dividends. RM0.09 over RM0.77 would be 11.7% (computed here), so the site's figure is shown as reported. The note's own yields are 'c.13%' and 12.7% FY27F. The results were in line and the note declares no Kenanga conviction, so no Analyst Signal is shown (rules/daily-run.md step 8). A search of the permitted news sources found results coverage (New Straits Times, Business Today) but no dated named-house call. The CIMB 'preferred' mention recorded on this board's 9 October row was not re-checked. <b>Continuity.</b> OUTPERFORM and RM1.30 match the 17 November row, and the RM0.83 reference price matches that row's share price. Arithmetic that checks (computed here): RM1.30 is 68.8% above RM0.77; 9.8 sen is 12.7% of RM0.77; RM79.1m is 55.8% of RM141.7m; 6,887 + 537 = 7,424 units; RM0.83 to RM0.77 is -7.2%."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-10",
+   "row": "ECOWLD",
+   "msg": "Six points of caution on this row, reported as printed rather than resolved. (1) <b>FY27 forecast given two ways.</b> The text says 'We keep our FY27 earnings forecast at RM545m'. The summary table shows FY27F core net profit of RM554m (net profit RM590m) with a 0.0% earnings revision. The note does not reconcile these; this row uses the table. (2) <b>Net profit on two bases.</b> The summary table's FY2026A net profit of RM570m differs from the results table's RM534.5m. RM534.5m plus RM35.3m of minorities and sukuk is RM569.8m (computed here), so the summary figure appears to be before minorities and sukuk (inferred). (3) <b>Margin and gearing.</b> The text says gross margin fell 5.1 ppts, but the table's 26.1% against 31.6% is a 5.5 ppt fall (computed here). Net gearing is 0.29x in the results table but 0.58x for FY2026A in the summary table. (4) <b>The RNAV table does not add up.</b> RM7,061.6m discounted RNAV plus RM529.0m data centre DCF is RM7,590.6m, but the table prints RM7,568.9m (computed here). Both figures, divided by 3,225.3m shares, round to RM2.35. This board's 25 September row reproduced the same table without noting the gap. The table uses 3,225.3m shares (stock box: 3,237.8m), labels shareholders' funds '2QFY26', and totals remaining area at 4,195.8 acres against 4,694 acres in the text. (5) <b>Unspecified macro risk.</b> The note cites 'recent unfavourable macro developments from the U.S. surrounding data centre developments in Malaysia' but does not say what they are, so this board does not characterise them. (6) <b>Market data.</b> Kenanga's 52-week range is RM1.49-2.30. stockanalysis.com, not Kenanga, gives the same range, a 9 December close of RM1.67 (matching Kenanga) and a 4.79% yield on RM0.08 of dividends. <b>Continuity.</b> OUTPERFORM and RM2.35 match the 25 September row. That note carried no pick language; today's adds 'one of our sector picks for the quarter', so this row reads Positive and the 25 September row correctly read None stated. Arithmetic that checks (computed here): RM2.35 is 40.7% above RM1.67; RM1.67 x 3,237.8m = RM5,407.1m; RM534.5m + RM26.9m = RM561.4m; RM608m is 9.7% above RM554m; 60% of RM11,769.3m = RM7,061.6m."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-10",
+   "row": "US FOMC (Dec-26)",
+   "msg": "Three points of caution on this row. (1) <b>Continuity with earlier rows.</b> The hike to 4.00-4.25% is the December move recorded as Kenanga's call on this board's 29 October FOMC row, and the 'hold through 2027' base case is unchanged. The USDMYR path (4.15 for end-2026, 4.11 for 1Q27, 3.90 for end-2027) matches the revisions recorded on this board's 4 and 9 December rows. The 29 October row had 4.00 for end-2026. The 10-year UST (5.00%), 10-year MGS (3.88%) and the 1Q27 OPR hike to 3.00% match the 29 October row. (2) <b>Timing words.</b> The note says November CPI is due 'tonight' without giving a date, so this board does not date it. (3) <b>Graphs not read.</b> Graphs 1 and 2 are images, so the takeaways rely on the text and Tables 1 and 2. Table 1 gives the Bank of Canada at 2.75%, matching today's digest. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
   }
  ],
  "verdict": "PASS"
