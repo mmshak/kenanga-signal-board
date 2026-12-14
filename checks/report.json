@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T08:08:16.364Z",
+ "generatedAt": "2026-12-14T15:20:47.862Z",
  "dates": [
   "2026-08-24",
   "2026-08-26",
@@ -65,10 +65,11 @@
   "2026-12-04",
   "2026-12-08",
   "2026-12-09",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-14"
  ],
- "rows": 286,
- "verified": 285,
+ "rows": 290,
+ "verified": 289,
  "checksRun": [
   "C01-parse",
   "C02-schema",
@@ -1367,6 +1368,30 @@
    "date": "2026-12-10",
    "row": "US FOMC (Dec-26)",
    "msg": "Three points of caution on this row. (1) <b>Continuity with earlier rows.</b> The hike to 4.00-4.25% is the December move recorded as Kenanga's call on this board's 29 October FOMC row, and the 'hold through 2027' base case is unchanged. The USDMYR path (4.15 for end-2026, 4.11 for 1Q27, 3.90 for end-2027) matches the revisions recorded on this board's 4 and 9 December rows. The 29 October row had 4.00 for end-2026. The 10-year UST (5.00%), 10-year MGS (3.88%) and the 1Q27 OPR hike to 3.00% match the 29 October row. (2) <b>Timing words.</b> The note says November CPI is due 'tonight' without giving a date, so this board does not date it. (3) <b>Graphs not read.</b> Graphs 1 and 2 are images, so the takeaways rely on the text and Tables 1 and 2. Table 1 gives the Bank of Canada at 2.75%, matching today's digest. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-14",
+   "row": "Construction",
+   "msg": "Five points of caution on this row, reported as printed rather than resolved. (1) <b>The Kenanga Signal rests on Kenanga's own words.</b> The summary says 'GAMUDA (OP; TP: RM5.50) remains our TOP PICK for its earnings visibility, while KERJAYA (OP; TP: RM3.80) is our preferred mid-to-small-cap pick', and page 3 repeats 'GAMUDA remains our TOP PICK' and 'KERJAYA is our preferred mid-to-small-cap pick'. Both are pick declarations under rules/signals.md &sect;2. No other search term matched. (2) <b>Previous targets checked against this board.</b> GAMUDA RM5.90 matches the 3 December row, SUNCON RM9.70 the 6 November row, KERJAYA RM4.20 the 23 October row and KIMLUN RM1.50 the 30 November row. IJM's 'from RM3.63' does not match this board's last IJM row (13 October, RM3.35). That was resolved by opening Kenanga's 27 November IJM results note (filed as IJM-261127-1Q27-RN-Kenanga.pdf, another reversed field order), which raised the target to RM3.63 from RM3.35. That date is not on this board, so there is no contradiction. This is a sector note, so the new targets are not entered as stock rows. (3) <b>Rounding in the FY28 impact table (computed here).</b> On the printed figures, SUNCON's FY28F* against FY27F is -16.5% (printed -16.4%), IJM's +3.9% (printed +3.8%) and GAMUDA's +25.5% (printed +25.6%). SUNCON's data-centre share is 75.2% on the printed RM9.4b and RM12.5b (printed 75.6%; text 76%). These look like rounding of the inputs. The 'Chg' column compares FY28F after the cut with FY27F, not with the pre-cut FY28F; against the pre-cut RM0.498b, SUNCON's cut is about 6.8% (computed here). The cuts in target are 6.8% (GAMUDA), 6.3% (IJM), 9.3% (SUNCON), 9.5% (KERJAYA) and 20.0% (KIMLUN) (computed here); the '6%-9%' applies to the three large-caps. (4) <b>Data Centre Profile table has no column headings.</b> The columns are read here as GW, share, project count and share, because the text's 3.8GW/39% and 1.2GW/12.4% match the first two (an inference). USA and China figures match the text; Singapore's 3.5GW plus China's 1.2GW gives the 4.7GW of Chinese and Singaporean capacity on this board's 4 December M&amp;E row. The contract-award charts and PER bands are images and were not used. (5) <b>Peer table.</b> Upsides check against printed prices and targets (computed here), and GAMUDA's RM4.45 matches the digest's 11 December close. This row has no rating, target or share price of its own, so those columns are empty by design."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-14",
+   "row": "Consumer",
+   "msg": "Five points of caution on this row, reported as printed rather than resolved. (1) <b>The Kenanga Signal rests on Kenanga's own words.</b> The summary says 'QL (OP; TP: RM4.40) remains our sector top pick', and page 3 repeats 'QL remains our sector top pick'. That is a pick declaration under rules/signals.md &sect;2, as on this board's 8 October Consumer row. Other search hits are recorded but not used for the signal: 'we now prefer 99SMART for its resilient business model and stronger earnings growth prospects' (a preference over MRDIY, not a named sector pick), 'we continue to like MRDIY' and 'We continue to like QL for', and 'we continue to favour companies with resilient and diversified earnings streams' (a style, not a named stock). (2) <b>Ratings and targets checked against this board.</b> 99SMART OP RM3.35 matches the 18 November row, where the upgrade from MARKET PERFORM was first recorded, so 'upgraded' here describes the season, not a new call. PWROOT OP RM1.32 matches 4 December, F&amp;N MP RM23.50 matches 10 November, MRDIY RM1.42 18 November, AEON RM1.14 23 November, FFB RM1.96 30 November, NESTLE RM103.90 28 October, KAREX RM0.59 28 August and QL RM4.40 the 8 October Consumer row. PADINI's UNDERPERFORM at RM0.88 could not be traced: this board's last PADINI row (28 August) is MARKET PERFORM at RM1.22, and the downgrade note is not on this board. This is a sector note, so these are not entered as stock rows. (3) <b>Three ratings sit outside Kenanga's own bands on the peer table (computed here).</b> 99SMART (OP) shows 5.3% upside plus a 1.6% yield, 6.9% in total, and NESTLE (OP) 5.1% plus 2.8%, 7.9%. Both are below the 10% OUTPERFORM threshold. F&amp;N (MP) shows 14.6% plus 2.9%, 17.5%, which is above the MARKET PERFORM band. Prices for MRDIY (RM1.05), 99SMART (RM3.18) and NESTLE (RM98.90) match the digest's 11 December close. (4) <b>Exhibits.</b> Exhibit 1's totals tally (1 above, 5 within, 4 below). Exhibit 3's values are read from the chart's data labels, and the text's 'seven' cuts and 'four' gains tally with them. Exhibit 4 was not used. Exhibit 2's asterisk means FY27F is FY28F for FFB, PWROOT and QL. KAREX's 8,133.3% 1-year EPS growth is printed as is, off a very low base. (5) This row has no rating, target or share price of its own, so those columns are empty by design."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-14",
+   "row": "MY Distributive Trade (Oct-26)",
+   "msg": "Three points of caution on this row. (1) <b>Continuity with earlier rows.</b> This board's last Distributive Trade row (14 September, July data) recorded a 2026 forecast of 8.1%. Today's note raises the forecast 'from 9.0%', so a revision from 8.1% to 9.0% happened in a note this board does not carry (the August and September releases). It is recorded here and was not traced. The 5.3% GDP forecast matches this board's 12 November Labour Market row. (2) <b>Arithmetic that checks (computed here).</b> RM189.1b against RM183.1b is +3.3% MoM. (RM169.6b x 9 + RM189.1b) / 10 = RM171.55b, matching the RM171.5b January-October average. 70.5k cars against 76.0k is -7.2%; the -8.0% in the note is the value of vehicle sales. (3) <b>Graphs not read.</b> Graphs 1-3 are images, so the takeaways rely on the text and Table 1. Table 1 confirms the seven-month retail high (highest since May's 7.2%) and the five-month motor-vehicle low (lowest since May's -2.3%). This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-14",
+   "row": "MY Labour Market (Oct-26)",
+   "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>3.0% is a rounding-line move.</b> Table 1's 516.7k unemployed over a 17,406.8k labour force is about 2.97%, against about 2.95% for September (both computed here). The rise from '2.9%' to '3.0%' is about 0.02 points. (2) <b>The forward-looking data come from a different source.</b> Loss-of-employment cases, vacancies and placements are PERKESO MYFutureJobs data for November and early December, not DOSM's October survey. On the printed figures, November's cases fell 14.6% from October, vacancies 1.4% and placements 59.2%. December's 4,436 cases in 12 days is about 370 a day, against about 298 a day in November (all computed here). This board's 12 November row recorded Kenanga's extrapolation of 'about 10k' November cases; the actual 8,943 came in lower. (3) <b>Table arithmetic.</b> Employment of 16,890.1k plus unemployment of 516.7k equals the 17,406.8k labour force. Participation of 17,406.8k over 24,507.8k is 71.0%, and 410.3k over 516.7k is 79.4% (computed here). The text's -0.04% for those outside the labour force shows as 0.0% in Table 1 (7,101.0k against 7,104.0k is -0.04%, computed here). (4) <b>Continuity and charts.</b> The 2.9% forecast being raised matches this board's 12 November row, and the 5.3% GDP forecast matches it. Graphs 1-3 were read for titles only. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
   }
  ],
  "verdict": "PASS"

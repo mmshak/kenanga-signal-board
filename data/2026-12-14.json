@@ -1,0 +1,310 @@
+{
+ "date": "2026-12-14",
+ "schema": 1,
+ "daily": {
+  "klci": 1531.8,
+  "chg": -4.64,
+  "pct": -0.3,
+  "inst": 222.4,
+  "instPct": 39.7,
+  "retail": 15.2,
+  "retailPct": 26.8,
+  "foreign": -237.6,
+  "foreignPct": 33.5,
+  "ideas": "Sector Update: Construction (1QCY27 Strategy), Consumer (3QCY26 Report Card); Economic Viewpoint: MY Distributive Trade (Oct-26), MY Labour Market (Oct-26); Weekly Technical Review: DJIA, KLCI",
+  "news": [
+   {
+    "h": "Chin Hin to raise stake in Fiamma to 34.4%, triggering mandatory general offer",
+    "body": "Chin Hin Group Bhd is set to trigger a mandatory general offer (MGO) for Fiamma Holdings Bhd after agreeing to buy an additional 3.9% stake, 20.8m shares at RM1.05 each, or RM21.8m in total, from three vendors. Once approved by shareholders, Chin Hin and persons acting in concert will hold 34.4%, up from 30.5%. (The Edge Malaysia)",
+    "takeaways": [
+     "Chin Hin signed three agreements to buy a collective 20.8m Fiamma shares at RM1.05 each, RM21.8m in total.",
+     "The vendors are Khor Ken Yeon, Lim Soo Goo and Desiran Realiti Sdn Bhd.",
+     "Once approved by shareholders, Chin Hin and persons acting in concert would hold 34.4% of Fiamma, up from 30.5%.",
+     "That crosses the threshold and triggers a mandatory general offer for the remaining Fiamma shares.",
+     "This board holds no Kenanga coverage of Chin Hin or Fiamma. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Lim Kang Hoo makes mandatory takeover offer for Ekovest at 20 sen per share",
+    "body": "Tan Sri Lim Kang Hoo and Ekovest Holdings Sdn Bhd have made a mandatory takeover offer for the remaining Ekovest Bhd shares at 20 sen each, after a rights issue lifted their stake to 57.5% from 32.1%. The offer for the 2.1b shares (45.0%) not held is valued at up to RM427.3m. (The Edge Malaysia)",
+    "takeaways": [
+     "Lim Kang Hoo and his vehicle Ekovest Holdings have made a mandatory takeover offer for Ekovest at 20 sen a share.",
+     "The offer follows completion of Ekovest's rights issue, which lifted the joint offerors' stake to 57.5% from 32.1%, above the 33.0% trigger.",
+     "The offer covers the 2.1b shares, or 45.0%, not already held, and is valued at up to RM427.3m.",
+     "2.1b shares at 20 sen is about RM420m, so the printed 2.1b is rounded; RM427.3m implies about 2.14b shares (computed here).",
+     "This board holds no Kenanga coverage of Ekovest. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Tune Protect, MNRB units partner to expand digital travel takaful offerings",
+    "body": "Tune Protect's technology arm White Label Sdn Bhd and MNRB's wholly owned Takaful Ikhlas General Bhd have partnered to distribute travel takaful digitally, including through TPXtra, with the first offerings expected in 2Q 2027. (The Star)",
+    "takeaways": [
+     "Subsidiaries of Tune Protect Group and MNRB Holdings have partnered to expand digital distribution of travel takaful.",
+     "The partners are Tune Protect's technology arm White Label Sdn Bhd and MNRB's Takaful Ikhlas General Bhd.",
+     "The first offerings are expected to launch in the second quarter of 2027.",
+     "White Label was appointed a corporate agent from 1 August 2026 to distribute Takaful Ikhlas products, including IKHLAS Secure Travel.",
+     "The digest gives no financial terms. This board holds no Kenanga coverage of either company. Digest context only; sourced to The Star."
+    ]
+   },
+   {
+    "h": "Aneka Jaringan bags RM54.0m piling subcontract for warehouse project in Shah Alam",
+    "body": "Aneka Jaringan Holdings Bhd's wholly owned unit has received a RM53.9m subcontract from main contractor Grand Dynamic Builders Sdn Bhd for bored and reinforced concrete piling on a warehouse complex in Shah Alam, Selangor. (The Edge Malaysia)",
+    "takeaways": [
+     "Aneka Jaringan's unit Aneka Jaringan Sdn Bhd received a piling subcontract for a warehouse complex in Shah Alam, Selangor.",
+     "The digest headline says RM54.0m; its body says RM53.9m. The body figure is the more precise one.",
+     "The main contractor is Grand Dynamic Builders Sdn Bhd; the award was received on Thursday.",
+     "The work is bored and reinforced concrete piling for deep underground foundations.",
+     "This board holds no Kenanga coverage of Aneka Jaringan. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "SC approves Pertama Digital regularisation plan",
+    "body": "Pertama Digital Bhd has secured conditional Securities Commission approval for its regularisation plan, subject to appointing an additional independent non-executive director and complying with equity guidelines and listing requirements. It is exempted from the Bumiputera equity requirement as most of the enlarged group's operations will be overseas. (The Edge Malaysia)",
+    "takeaways": [
+     "Pertama Digital secured conditional approval from the Securities Commission for its regularisation plan.",
+     "It submitted the application on 8 April.",
+     "Conditions include appointing an additional independent non-executive director and complying with equity guidelines and listing requirements.",
+     "It is exempted from the Bumiputera equity requirement because most of the enlarged group's operations will be overseas after the plan.",
+     "This board holds no Kenanga coverage of Pertama Digital. Digest context only; sourced to The Edge Malaysia."
+    ]
+   }
+  ],
+  "macro": [
+   {
+    "h": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
+    "region": "Global",
+    "body": "India has agreed to buy Canadian crops such as lentils and yellow peas up to a certain volume without tariffs, as the two countries wrapped up talks on a major trade deal that would help Ottawa diversify away from the US. (The Edge Malaysia)",
+    "takeaways": [
+     "Canada and India have wrapped up talks on a major trade deal.",
+     "India agreed to buy Canadian crops such as lentils and yellow peas up to a certain volume without tariffs.",
+     "Canada's international trade minister announced it on Saturday.",
+     "The digest frames the deal as helping Ottawa diversify away from the US. It gives no volumes or values.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "E&amp;E drives manufacturing to fastest growth since 2022; mining still in contraction",
+    "region": "Malaysia",
+    "body": "Industrial Production Index growth eased to 6.2% YoY in October (Sep: 6.3%), slightly below Kenanga's 6.3% forecast but above the 5.6% consensus. Kenanga keeps its 2026 manufacturing IPI growth forecast at 7.0% (2025: 4.5%). (Kenanga Research)",
+    "takeaways": [
+     "Industrial production grew 6.2% YoY in October, against 6.3% in September.",
+     "That was slightly below Kenanga's 6.3% forecast but above the 5.6% consensus.",
+     "Kenanga keeps its 2026 manufacturing IPI growth forecast at 7.0% (2025: 4.5%), citing E&amp;E and export-oriented strength.",
+     "The digest points to an Economic Viewpoint on Malaysia Industrial Production, but that note is not in today's bundle or 'Ideas of the Day', so it has no row on this board today.",
+     "Kenanga's own words, as printed in the digest."
+    ]
+   },
+   {
+    "h": "Price-driven wholesale surge lifts sales to a 49-month high",
+    "region": "Malaysia",
+    "body": "Distributive trade sales growth rose to a 49-month high of 17.5% YoY in October (Sep: 15.9%), driven by wholesale trade. Kenanga raises its 2026 distributive trade forecast to 12.0% from 9.0%. (Kenanga Research)",
+    "takeaways": [
+     "Distributive trade sales grew 17.5% YoY in October, a 49-month high, from 15.9% in September.",
+     "Month on month, growth eased to 3.3% from 5.9%.",
+     "Wholesale trade drove the rise.",
+     "Kenanga raises its 2026 distributive trade growth forecast to 12.0% from 9.0% (2025: 5.6%).",
+     "Kenanga's full note is on this board today as MY Distributive Trade (Oct-26)."
+    ]
+   },
+   {
+    "h": "Subsidised diesel extended to charitable, religious bodies &mdash; Anwar",
+    "region": "Malaysia",
+    "body": "The government is extending diesel subsidy benefits under the Subsidised Diesel Control System (SKDS) to welfare and charitable organisations, including mosques, churches and non-Muslim places of worship. (The Edge Malaysia)",
+    "takeaways": [
+     "Diesel subsidies under the Subsidised Diesel Control System (SKDS) are being extended to welfare and charitable organisations.",
+     "These include religious bodies such as mosques, churches and non-Muslim places of worship.",
+     "The announcement is attributed to Prime Minister Anwar Ibrahim.",
+     "The digest gives no cost or start date.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "ECRL: RM25.45b in contract value allocated to local companies, Bumiputera contractors, says Anwar",
+    "region": "Malaysia",
+    "body": "About RM25.45b of the East Coast Rail Link's total contract value has been allocated to local companies and Bumiputera contractors, following renegotiations involving the Chinese government and China Communications Construction Company (CCCC). (The Edge Malaysia)",
+    "takeaways": [
+     "About RM25.45b of ECRL contract value has gone to local companies and Bumiputera contractors.",
+     "The allocation followed renegotiations involving the Chinese government and the project's parent company, CCCC.",
+     "The figure is attributed to Prime Minister Anwar Ibrahim.",
+     "The digest does not give ECRL's total contract value, so the local share cannot be computed from it.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Most Australian homes go unsold at auction for fifth week in a row",
+    "region": "Asia Pacific",
+    "body": "Most Australian homes put up for auction went unsold for a fifth straight week as the housing market heads towards its deepest downturn in at least 40 years. (The Edge Malaysia)",
+    "takeaways": [
+     "Most Australian homes put up for auction went unsold for a fifth straight week.",
+     "The digest says the market is heading towards its deepest downturn in at least 40 years.",
+     "No clearance rate is given in the digest.",
+     "No Malaysian link is drawn in the digest.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Fed's Waller says he supported quarter-point hike, with projections sending the right hawkish signal",
+    "region": "Americas",
+    "body": "Fed Governor Christopher Waller said he backed this week's quarter-point hike instead of dissenting for a larger increase because the projections sent an adequately hawkish message of two to three further hikes in 2027. (Reuters)",
+    "takeaways": [
+     "Fed Governor Christopher Waller supported the quarter-point rate hike rather than dissenting for a larger one.",
+     "He said the accompanying rate projections sent an adequately hawkish message.",
+     "He described that message as two to three further hikes in 2027.",
+     "Kenanga's base case, on this board's 10 December US FOMC row, is that December ends the cycle.",
+     "Digest context only; sourced to Reuters."
+    ]
+   },
+   {
+    "h": "French inflation slows to 3.1% in November",
+    "region": "Europe",
+    "body": "French consumer prices rose 3.1% YoY in November on an EU-harmonised basis, revised down 0.1 points from the preliminary estimate, INSEE said. (Reuters)",
+    "takeaways": [
+     "French consumer prices rose 3.1% YoY in November on an EU-harmonised basis.",
+     "That is 0.1 points below the preliminary estimate.",
+     "The figure comes from the statistics office INSEE.",
+     "The digest headline describes inflation as slowing but does not give October's rate.",
+     "Digest context only; sourced to Reuters."
+    ]
+   }
+  ],
+  "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/Kenanga-Today-261214-Kenanga.pdf"
+ },
+ "reports": [
+  {
+   "verified": true,
+   "result": null,
+   "prevRating": null,
+   "prevTp": null,
+   "rating": null,
+   "tp": null,
+   "price": null,
+   "divYield": null,
+   "high52": null,
+   "low52": null,
+   "mktSrc": null,
+   "type": "Sector Updates",
+   "ticker": "Construction",
+   "name": "Construction Sector Update (1QCY27 Strategy): Shifting Gears, Not Stalling",
+   "conviction": "\"GAMUDA (OP; TP: RM5.50) remains our TOP PICK for its earnings visibility, while KERJAYA (OP; TP: RM3.80) is our preferred mid-to-small-cap pick for its resilient earnings profile and c.5% dividend yield.\"",
+   "catalyst": "Kenanga keeps construction at <b>OVERWEIGHT</b> but says <b>peak valuations are behind us</b>. It cuts its 2027 data-centre capacity assumption to <b>500MW from 700MW</b>, its 2026 award forecast to <b>RM200b from RM240b</b>, and sets <b>RM180b for 2027</b>. Large-cap target PERs fall to <b>20x from 22x</b>, so targets fall: <b>GAMUDA RM5.50</b> (from RM5.90), <b>IJM RM3.40</b> (from RM3.63), <b>SUNCON RM8.80</b> (from RM9.70), <b>KERJAYA RM3.80</b> (from RM4.20) and <b>KIMLUN RM1.20</b> (from RM1.50). All stay OUTPERFORM. <b>GAMUDA remains the top pick</b> and KERJAYA the preferred mid-to-small-cap pick.",
+   "quote": "Even then, we see no risk to FY27 earnings as existing data centre order books provide earnings visibility through 1HCY28.",
+   "summary": [
+    "Data centres slow, not stop. Kenanga says the second wave of data-centre expansion has been dampened by recent US Bureau of Industry and Security (BIS) rules on remote access to advanced AI chips, but that the game is not over: US hyperscalers are becoming more selective overseas, and workload localisation and US power constraints stop all workloads moving home. Of the 9.7GW of capacity with signed TENAGA energy supply agreements as of September 2026, 39% (3.8GW) belongs to American developers and 12.4% (1.2GW) to Chinese ones. Kenanga cuts its 2027 capacity assumption to 500MW from 700MW, about RM15b of construction value.",
+    "Award forecasts cut. Main-contractor awards were RM177.63b in the first 11 months of 2026 (CIDB), 79% private and 21% public, tracking below Kenanga's RM240b forecast. It cuts 2026 to RM200b and sets 2027 at RM180b, against the 2025 peak of RM244.1b. Data centres should still be the largest private-sector contributor through 2026 and 2027. GE16, due by early 2028 at the latest, should help smaller infrastructure jobs; the Kerian Water EPCC and Johor Bahru e-ART are targeted for 1HCY27, while HSR and MRT3 are unlikely within 1-2 years.",
+    "Earnings largely protected. Existing data-centre order books give visibility through 1HCY28, so Kenanga sees no risk to FY27 earnings. After a 20% cut to FY27 data-centre win assumptions, GAMUDA's FY28F net profit still grows about 26% (data centres are 21% of its RM68.0b order book) and IJM's about 4% (24% of RM9.9b). SUNCON is the exception: data centres are 76% of its RM12.5b order book, and its FY28F net profit would fall about 16% from FY27F if its data-centre wins drop to RM4b from RM5b.",
+    "Targets trimmed. Kenanga has valued large-cap builders at 22x forward PER since September 2024 and now reverts to the pre-data-centre peak of 20x. Targets fall to RM5.50 for GAMUDA, RM8.80 for SUNCON and RM3.40 for IJM, cuts of about 6%-9%. KERJAYA's target PER falls to 16x from 18x, with zero data-centre wins assumed in its RM2.5b FY27 replenishment forecast, giving RM3.80 (from RM4.20). KIMLUN's falls to 10x from 12x, giving RM1.20 (from RM1.50). All five stay OUTPERFORM.",
+    "The call. The sector stays OVERWEIGHT, and Kenanga calls the recent sell-down an accumulation opportunity: the KLCON index, GAMUDA and IJM trade near their 5-year mean PERs, and SUNCON about one standard deviation below. Clients are mainly US hyperscalers and established co-location developers, which it says limits the risk of outright cancellations. GAMUDA remains the top pick, entering a peak S-curve of revenue recognition in 2027 on a record RM68b order book, and KERJAYA is the preferred mid-to-small-cap pick for its resilient earnings and c.5% yield."
+   ],
+   "flag": "Five points of caution on this row, reported as printed rather than resolved. (1) <b>The Kenanga Signal rests on Kenanga's own words.</b> The summary says 'GAMUDA (OP; TP: RM5.50) remains our TOP PICK for its earnings visibility, while KERJAYA (OP; TP: RM3.80) is our preferred mid-to-small-cap pick', and page 3 repeats 'GAMUDA remains our TOP PICK' and 'KERJAYA is our preferred mid-to-small-cap pick'. Both are pick declarations under rules/signals.md &sect;2. No other search term matched. (2) <b>Previous targets checked against this board.</b> GAMUDA RM5.90 matches the 3 December row, SUNCON RM9.70 the 6 November row, KERJAYA RM4.20 the 23 October row and KIMLUN RM1.50 the 30 November row. IJM's 'from RM3.63' does not match this board's last IJM row (13 October, RM3.35). That was resolved by opening Kenanga's 27 November IJM results note (filed as IJM-261127-1Q27-RN-Kenanga.pdf, another reversed field order), which raised the target to RM3.63 from RM3.35. That date is not on this board, so there is no contradiction. This is a sector note, so the new targets are not entered as stock rows. (3) <b>Rounding in the FY28 impact table (computed here).</b> On the printed figures, SUNCON's FY28F* against FY27F is -16.5% (printed -16.4%), IJM's +3.9% (printed +3.8%) and GAMUDA's +25.5% (printed +25.6%). SUNCON's data-centre share is 75.2% on the printed RM9.4b and RM12.5b (printed 75.6%; text 76%). These look like rounding of the inputs. The 'Chg' column compares FY28F after the cut with FY27F, not with the pre-cut FY28F; against the pre-cut RM0.498b, SUNCON's cut is about 6.8% (computed here). The cuts in target are 6.8% (GAMUDA), 6.3% (IJM), 9.3% (SUNCON), 9.5% (KERJAYA) and 20.0% (KIMLUN) (computed here); the '6%-9%' applies to the three large-caps. (4) <b>Data Centre Profile table has no column headings.</b> The columns are read here as GW, share, project count and share, because the text's 3.8GW/39% and 1.2GW/12.4% match the first two (an inference). USA and China figures match the text; Singapore's 3.5GW plus China's 1.2GW gives the 4.7GW of Chinese and Singaporean capacity on this board's 4 December M&amp;E row. The contract-award charts and PER bands are images and were not used. (5) <b>Peer table.</b> Upsides check against printed prices and targets (computed here), and GAMUDA's RM4.45 matches the digest's 11 December close. This row has no rating, target or share price of its own, so those columns are empty by design.",
+   "analyst": {
+    "v": "positive",
+    "house": "Hong Leong Investment Bank",
+    "date": "3 Dec 2026",
+    "opp": false,
+    "note": "<b>Checked for GAMUDA, the stock this note names as its sector top pick.</b> The Star reported on <b>3 December 2026</b>, 11 days before this note, that <b>HLIB Research</b> kept GAMUDA at <b>buy</b> with an unchanged target of <b>RM5.75</b>, 'retaining Gamuda as its top construction sector pick'. That is a named house declaring a pick, and it is the most recent HLIB statement found, so the Analyst Signal reads <b>Positive</b>. The fetch tool returned that clause verbatim but only paraphrased the rest of the sentence. The same article reports <b>RHB Research</b> at buy with an unchanged RM6.20 target and no pick language. The Edge's Brokers Digest (Edge Weekly, 23-29 November) quotes RHB's 16 November construction note naming 'top picks being Gamuda Bhd'. Under the most-recent-statement rule RHB's 3 December report, which has no pick language, governs, as with PMETAL. MBSB Research (buy, RM5.60) is outside the nine houses and is not used. A BusinessToday article dated 6 December on US chip policy and construction returned HTTP 403 and was not read. Every named-house rating found is buy, the same direction as Kenanga's OUTPERFORM, so no divergence is recorded. <b>Two of the nine houses</b> (Hong Leong IB, RHB) yielded dated, publicly retrievable calls in this run. The full nine-house sweep was not repeated. Consensus pages were not used (rules/signals.md &sect;1).",
+    "cites": [
+     [
+      "The Star, 3 Dec 2026 &mdash; &lsquo;Gamuda&rsquo;s order book swells to RM68bil after latest Sydney Metro win&rsquo; (HLIB: buy, RM5.75, top construction pick; RHB: buy, RM6.20)",
+      "https://www.thestar.com.my/business/business-news/2026/12/03/gamudas-order-book-swells-to-rm68bil-after-latest-sydney-metro-win"
+     ],
+     [
+      "The Edge Malaysia, Brokers Digest (Edge Weekly, 23&ndash;29 Nov 2026) &mdash; RHB 16 Nov construction note, top picks include Gamuda",
+      "https://theedgemalaysia.com/node/827033"
+     ]
+    ]
+   },
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/Construction-261214-SU-1Q27-Strategy-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": null,
+   "prevRating": null,
+   "prevTp": null,
+   "rating": null,
+   "tp": null,
+   "price": null,
+   "divYield": null,
+   "high52": null,
+   "low52": null,
+   "mktSrc": null,
+   "type": "Sector Updates",
+   "ticker": "Consumer",
+   "name": "Consumer Sector Update (3QCY26 Report Card): Reset in Expectations",
+   "conviction": "\"QL (OP; TP: RM4.40) remains our sector top pick, underpinned by favourable near-term marine outlook and longer-term growth from QL Innofood Park, with recovery potential in its FamilyMart business.\"",
+   "catalyst": "Kenanga keeps consumer at <b>OVERWEIGHT</b> after a weak 3QCY26 season in which <b>four of ten stocks missed</b>, mostly on margins. It calls November's <b>8% cut to consensus CY27F earnings</b> a necessary reset and says <b>margin recovery is now the key catalyst</b>. The June 2027 <b>minimum wage rise to RM2,000</b> cuts first-year earnings by 0.3%-2.3% for most names, more for PWROOT (5.5%) and AEON (4.6%). It now <b>prefers 99SMART</b> over MRDIY, and <b>QL remains its sector top pick</b>.",
+   "quote": "Overall, we believe the earnings reset better reflects prevailing cost pressures, with margins recovery now the key catalyst for the sector.",
+   "summary": [
+    "A weaker report card. Four of the ten stocks Kenanga covers missed its 3QCY26 forecasts, against three in 2QCY26: FFB, F&amp;N, MRDIY and PADINI. NESTLE was the only beat, on lower cocoa and coffee costs and better efficiency. Sector revenue grew 7.6% YoY but core net profit only 1.9%, and core net margin fell 0.4ppt to 6.6%. Revenue was broadly in line even for the four misses, so Kenanga puts the shortfall down to margins, not sales.",
+    "Spending tilts to essentials. Retail Group Malaysia's data showed retail sales down 1.8% YoY in 3QCY26, far below its earlier 4.7% projection, partly on the high base from the August 2025 RM100 SARA cash aid; it cut its CY26 forecast to 2.4% from 3.8%. Convenience stores, mini-markets and cooperatives grew 6.1%, while supermarkets and hypermarkets fell 10.7%. Among covered names, 99SMART posted 9MFY26 same-store sales growth of 6.8%, MRDIY -1.7%, and AEON's mix shifted to lower-margin food (60% of retail sales against 58%).",
+    "The wage hike. Kenanga estimates the June 2027 minimum wage rise from RM1,700 to RM2,000 adds RM2m-RM31m a year in labour costs across its coverage. First-year earnings fall 0.3%-2.3% for most names, with PWROOT (5.5%) and AEON (4.6%) the most exposed. PADINI (0.3%) and F&amp;N (0.5%) look light only because their impact periods are one and four months. NESTLE is largely insulated because most staff already earn over RM2,000. Companies are cutting costs: 99SMART's power bill is about 1.1% of revenue, FFB's switch to LNG at Muadzam Shah saves about RM400k a month, and PWROOT is automating more packing lines.",
+    "An earnings reset. Consumer saw the largest consensus earnings cut in November, with CY27F down 8%. Of seven covered stocks with consensus cuts, four have gained since their results. Kenanga cut its own 1-year forward forecasts for six of the ten, led by PADINI (-28%), FFB (-18%) and MRDIY (-8%), and raised NESTLE's (+17%). It upgraded 99SMART (OP, RM3.35) and PWROOT (OP, RM1.32) and downgraded F&amp;N to MARKET PERFORM (RM23.50) and PADINI to UNDERPERFORM (RM0.88).",
+    "The call. The sector stays OVERWEIGHT, and Kenanga sees selective buying after the earnings and valuation reset. It still likes MRDIY for reasonable growth and a dividend yield of about 8%, and sees scope for a partial rerating if margins recover, but now prefers 99SMART for its resilient model and stronger growth. QL remains the sector top pick: the main rerating catalyst is a recovery at FamilyMart, backed by marine-product exports, QL Innofood Park and its poultry business in Indonesia and Vietnam."
+   ],
+   "flag": "Five points of caution on this row, reported as printed rather than resolved. (1) <b>The Kenanga Signal rests on Kenanga's own words.</b> The summary says 'QL (OP; TP: RM4.40) remains our sector top pick', and page 3 repeats 'QL remains our sector top pick'. That is a pick declaration under rules/signals.md &sect;2, as on this board's 8 October Consumer row. Other search hits are recorded but not used for the signal: 'we now prefer 99SMART for its resilient business model and stronger earnings growth prospects' (a preference over MRDIY, not a named sector pick), 'we continue to like MRDIY' and 'We continue to like QL for', and 'we continue to favour companies with resilient and diversified earnings streams' (a style, not a named stock). (2) <b>Ratings and targets checked against this board.</b> 99SMART OP RM3.35 matches the 18 November row, where the upgrade from MARKET PERFORM was first recorded, so 'upgraded' here describes the season, not a new call. PWROOT OP RM1.32 matches 4 December, F&amp;N MP RM23.50 matches 10 November, MRDIY RM1.42 18 November, AEON RM1.14 23 November, FFB RM1.96 30 November, NESTLE RM103.90 28 October, KAREX RM0.59 28 August and QL RM4.40 the 8 October Consumer row. PADINI's UNDERPERFORM at RM0.88 could not be traced: this board's last PADINI row (28 August) is MARKET PERFORM at RM1.22, and the downgrade note is not on this board. This is a sector note, so these are not entered as stock rows. (3) <b>Three ratings sit outside Kenanga's own bands on the peer table (computed here).</b> 99SMART (OP) shows 5.3% upside plus a 1.6% yield, 6.9% in total, and NESTLE (OP) 5.1% plus 2.8%, 7.9%. Both are below the 10% OUTPERFORM threshold. F&amp;N (MP) shows 14.6% plus 2.9%, 17.5%, which is above the MARKET PERFORM band. Prices for MRDIY (RM1.05), 99SMART (RM3.18) and NESTLE (RM98.90) match the digest's 11 December close. (4) <b>Exhibits.</b> Exhibit 1's totals tally (1 above, 5 within, 4 below). Exhibit 3's values are read from the chart's data labels, and the text's 'seven' cuts and 'four' gains tally with them. Exhibit 4 was not used. Exhibit 2's asterisk means FY27F is FY28F for FFB, PWROOT and QL. KAREX's 8,133.3% 1-year EPS growth is printed as is, off a very low base. (5) This row has no rating, target or share price of its own, so those columns are empty by design.",
+   "analyst": {
+    "v": null,
+    "house": "Hong Leong Investment Bank",
+    "date": "27 Nov 2026",
+    "opp": true,
+    "note": "<b>Checked for QL, the stock this note names as its sector top pick.</b> The New Straits Times reported on <b>27 November 2026</b>, 17 days before this note, that <b>HLIB</b> 'maintained its \"Buy\" recommendation on the stock with a lower target price of RM4.72'. This is HLIB's most recent retrievable statement on QL, superseding the 23 September RM5.10 call on this board's 8 October row. It contains no pick language, so the Analyst Signal reads <b>None stated</b>. <b>Divergence (&#8646;): the same article reports Public Investment Bank</b> 'reiterated its \"Neutral\" recommendation on the stock with an unchanged target price of RM3.64'. A Neutral (hold-equivalent) call is the opposite direction to Kenanga's OUTPERFORM under rules/signals.md &sect;3, so the divergence marker is set. It is set from the verified, dated PIB call in that article, not from prices. The CIMB, RHB, TA and Affin Hwang calls recorded on the 8 October row predate QL's 1HFY27 results, and no newer retrievable statement from them was found in this run. They are not re-used for the signal. <b>Two of the nine houses</b> (Hong Leong IB and Public Investment Bank) yielded dated, publicly retrievable calls in this run. The full nine-house sweep was not repeated. <b>None stated means no conviction was found in accessible sources, not that no house holds a view.</b>",
+    "cites": [
+     [
+      "New Straits Times, 27 Nov 2026 &mdash; &lsquo;QL Resources faces earnings pressure from livestock farming, convenience stores&rsquo; (HLIB: buy, TP cut to RM4.72; Public Investment Bank: neutral, RM3.64)",
+      "https://www.nst.com.my/amp/business/corporate/2026/11/1586789/ql-resources-faces-earnings-pressure-livestock-farming"
+     ]
+    ]
+   },
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/Consumer-261214-SU-3QCY26-Results-Review-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": null,
+   "prevTp": null,
+   "rating": null,
+   "tp": null,
+   "price": null,
+   "macro": true,
+   "type": "Economic Viewpoint",
+   "ticker": "MY Distributive Trade (Oct-26)",
+   "name": "Malaysia Distributive Trade (Oct-26): Price-driven wholesale surge lifts sales to a 49-month high",
+   "catalyst": "Distributive trade sales growth rose to a <b>49-month high of 17.5% YoY</b> in October (Sep: 15.9%), on record sales of <b>RM189.1b</b>, as <b>wholesale trade jumped 32.5%</b>. Kenanga stresses the gain is <b>largely nominal</b>: sales volume grew only 4.5%. It <b>raises its 2026 distributive trade forecast to 12.0% from 9.0%</b> and keeps <b>2026 GDP growth at 5.3%</b>, with risks to the downside.",
+   "quote": "That said, the strength is largely nominal.",
+   "summary": [
+    "The headline. Distributive trade sales grew 17.5% YoY in October, a 49-month high, from 15.9% in September. Month on month, growth eased to 3.3% from 5.9% after September's strong gain. Sales value hit a record RM189.1b (Sep: RM183.1b), lifting the January-October average to RM171.5b from RM169.6b.",
+    "Wholesale did the work. Wholesale trade grew 32.5% (Sep: 25.3%), a 66-month high, led by other specialised goods (76.3%) and machinery, equipment and supplies (12.4%). Kenanga says prices did most of the work, because wholesale volume rose only 5.8%. Month on month, wholesale growth eased to 5.9% from 9.7%.",
+    "Retail firmer, cars weaker. Retail trade grew 7.5% (Sep: 6.9%), a seven-month high, on other goods in specialised stores (7.6%), automotive fuel (11.7%) and ICT equipment (7.9%). Motor vehicles fell 0.5% (Sep: +13.4%), a five-month low, as vehicle sales dropped 8.0%, in line with lower car sales of 70.5k units against 76.0k in October 2025. Regionally, Indonesia's retail sales rose 1.5% and Japan's 3.6%, both helped by government support.",
+    "Forecast raised. Sales grew 11.2% in January-October (Jan-Sep: 10.5%), beating Kenanga's earlier call for a 2H26 slowdown. It raises its 2026 distributive trade growth forecast to 12.0% from 9.0% (2025: 5.6%). Wholesale has grown at double digits since March, and tourist spending is supporting retail.",
+    "The catch, and GDP. Kenanga says the strength is largely nominal: sales volume grew 4.5% (Sep: 5.5%), so a turn in prices could quickly erode the headline gains. Upside risks are tourism, a resilient labour market and spillovers from export industries; global uncertainty is the main downside risk. It expects a tougher external environment to slow growth in November and December from October's pace, and keeps its 2026 GDP growth forecast at 5.3% (2025: 5.2%), with risks to the downside."
+   ],
+   "flag": "Three points of caution on this row. (1) <b>Continuity with earlier rows.</b> This board's last Distributive Trade row (14 September, July data) recorded a 2026 forecast of 8.1%. Today's note raises the forecast 'from 9.0%', so a revision from 8.1% to 9.0% happened in a note this board does not carry (the August and September releases). It is recorded here and was not traced. The 5.3% GDP forecast matches this board's 12 November Labour Market row. (2) <b>Arithmetic that checks (computed here).</b> RM189.1b against RM183.1b is +3.3% MoM. (RM169.6b x 9 + RM189.1b) / 10 = RM171.55b, matching the RM171.5b January-October average. 70.5k cars against 76.0k is -7.2%; the -8.0% in the note is the value of vehicle sales. (3) <b>Graphs not read.</b> Graphs 1-3 are images, so the takeaways rely on the text and Table 1. Table 1 confirms the seven-month retail high (highest since May's 7.2%) and the five-month motor-vehicle low (lowest since May's -2.3%). This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought.",
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/EV_Distributive_Trade_Oct26_261214-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": null,
+   "prevTp": null,
+   "rating": null,
+   "tp": null,
+   "price": null,
+   "macro": true,
+   "type": "Economic Viewpoint",
+   "ticker": "MY Labour Market (Oct-26)",
+   "name": "Malaysia Labour Market (Oct-26): Hiring stalls; softer road ahead into 2027",
+   "catalyst": "Malaysia's <b>unemployment rate edged up to 3.0%</b> in October (Sep: 2.9%) and <b>employment growth stalled at 0.0% MoM</b>, which Kenanga calls an early sign of softness. Participation held at 71.0%. Kenanga <b>raises its 2026 unemployment forecast to 3.0% from 2.9%</b> on higher external risks, and keeps <b>2026 GDP growth at 5.3%</b>, with risks to the downside. PERKESO data point to <b>slower hiring</b>.",
+   "quote": "Domestic resilience should cushion the slowdown, but emerging labour market softness calls for caution.",
+   "summary": [
+    "The headline. The unemployment rate rose to 3.0% in October from 2.9%. Unemployed persons rose 0.7% MoM to 516.7k (Sep: 513.2k). The actively unemployed, those available and looking for work, rose 0.7% to 410.3k, steady at 79.4% of the total.",
+    "Hiring stalled. Employment growth was 0.0% MoM (Sep: 0.1%). Employees and own-account workers were flat, employers grew 0.1% (Sep: 0.4%), and unpaid family workers rose 0.1%. Employees make up 74.9% of employment, own-account workers 18.8%, employers 3.6% and unpaid family workers 2.7%.",
+    "Participation steady. The labour force participation rate held at 71.0%, with the labour force flat at 17.41m. The population outside the labour force fell 0.04% to 7.10m. Regionally, Japan's unemployment rate held at 2.4% and Taiwan's at 3.3%.",
+    "Early warning signs. Kenanga cites PERKESO MYFutureJobs data. Loss-of-employment cases fell to 8,943 in November from 10,476, but 4,436 cases had been recorded by 12 December, a pace it says needs close monitoring. Active vacancies eased to 466,012 at end-November (Oct: 472,541), and job placements fell to 9,908 from 24,309, pointing to slower hiring.",
+    "Forecasts. Kenanga raises its 2026 unemployment rate forecast to 3.0% from 2.9% (2025: 3.0%), citing higher external risks, cooling demand and geopolitical uncertainty, with domestic demand, Visit Malaysia 2026 tourism and the E&amp;E upcycle as cushions. It keeps 2026 GDP growth at 5.3% (2025: 5.2%), with risks to the downside, and expects momentum to slow in November and December after a strong October."
+   ],
+   "flag": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>3.0% is a rounding-line move.</b> Table 1's 516.7k unemployed over a 17,406.8k labour force is about 2.97%, against about 2.95% for September (both computed here). The rise from '2.9%' to '3.0%' is about 0.02 points. (2) <b>The forward-looking data come from a different source.</b> Loss-of-employment cases, vacancies and placements are PERKESO MYFutureJobs data for November and early December, not DOSM's October survey. On the printed figures, November's cases fell 14.6% from October, vacancies 1.4% and placements 59.2%. December's 4,436 cases in 12 days is about 370 a day, against about 298 a day in November (all computed here). This board's 12 November row recorded Kenanga's extrapolation of 'about 10k' November cases; the actual 8,943 came in lower. (3) <b>Table arithmetic.</b> Employment of 16,890.1k plus unemployment of 516.7k equals the 17,406.8k labour force. Participation of 17,406.8k over 24,507.8k is 71.0%, and 410.3k over 516.7k is 79.4% (computed here). The text's -0.04% for those outside the labour force shows as 0.0% in Table 1 (7,101.0k against 7,104.0k is -0.04%, computed here). (4) <b>Continuity and charts.</b> The 2.9% forecast being raised matches this board's 12 November row, and the 5.3% GDP forecast matches it. Graphs 1-3 were read for titles only. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought.",
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/EV_Labour_Market_Oct26_261214-Kenanga.pdf"
+  }
+ ]
+}
