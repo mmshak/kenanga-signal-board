@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T12:31:07.785Z",
+ "generatedAt": "2026-12-16T07:43:09.934Z",
  "dates": [
   "2026-08-24",
   "2026-08-26",
@@ -66,10 +66,11 @@
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
- "rows": 290,
- "verified": 289,
+ "rows": 292,
+ "verified": 291,
  "checksRun": [
   "C01-parse",
   "C02-schema",
@@ -1392,6 +1393,18 @@
    "date": "2026-12-14",
    "row": "MY Labour Market (Oct-26)",
    "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>3.0% is a rounding-line move.</b> Table 1's 516.7k unemployed over a 17,406.8k labour force is about 2.97%, against about 2.95% for September (both computed here). The rise from '2.9%' to '3.0%' is about 0.02 points. (2) <b>The forward-looking data come from a different source.</b> Loss-of-employment cases, vacancies and placements are PERKESO MYFutureJobs data for November and early December, not DOSM's October survey. On the printed figures, November's cases fell 14.6% from October, vacancies 1.4% and placements 59.2%. December's 4,436 cases in 12 days is about 370 a day, against about 298 a day in November (all computed here). This board's 12 November row recorded Kenanga's extrapolation of 'about 10k' November cases; the actual 8,943 came in lower. (3) <b>Table arithmetic.</b> Employment of 16,890.1k plus unemployment of 516.7k equals the 17,406.8k labour force. Participation of 17,406.8k over 24,507.8k is 71.0%, and 410.3k over 516.7k is 79.4% (computed here). The text's -0.04% for those outside the labour force shows as 0.0% in Table 1 (7,101.0k against 7,104.0k is -0.04%, computed here). (4) <b>Continuity and charts.</b> The 2.9% forecast being raised matches this board's 12 November row, and the 5.3% GDP forecast matches it. Graphs 1-3 were read for titles only. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-15",
+   "row": "Nature",
+   "msg": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>This is filed as a Sector Update</b> although the document is headed 'ESG Thematic' (pages 2-6: 'ESG Thematic Sector Update'), because this board's report-type dropdown is fixed to five types (rules/signals.md &sect;6). ESG Thematics on 13, 19, 21, 29 and 30 October were treated the same way. (2) <b>No conviction language and no stance.</b> None of the search terms appears. Wilmar, MISC and New Forests appear only as forum case studies, with no rating, target or recommendation, so the Kenanga Signal reads None stated. The note gives no sector rating. There is no rating, target or share price, so those columns are empty by design. MISC's last row on this board is 9 October. (3) <b>Arithmetic.</b> US$280b growing to US$700b over 2026-2030 is a CAGR of about 25.7% (computed here), consistent with the note's 'approximately 26%'. The note dates the US$280b only as 'current business value', so the 2026 base year is Kenanga's own assumption. (4) <b>Wording differs between pages.</b> Page 1 describes the 36% of lending as going to sectors 'exerting at least one high or very high pressure on nature'; page 2 says 'high or very high impacts on nature'. The row uses page 1's wording. The chart on page 2 is an image and was not used beyond the figures repeated in the text."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-15",
+   "row": "AFFIN",
+   "msg": "Five points of caution on this row, reported as printed rather than resolved. (1) <b>No conviction language.</b> The only search-term match is 'unfavourable currency fluctuations' in the risks list. 'Where we are mildly positive' is not a pick declaration, so the Kenanga Signal reads None stated (rules/signals.md &sect;2). (2) <b>Document type and target wording.</b> Every page is headed 'Results Note', but the filename, bundle and digest all call it a Company Update, and this row is filed as one, as with OCK on 8 December. The valuation paragraph is headed 'Maintain MARKET PERFORM and TP of RM2.05', which could read as an unchanged target. The cover shows the target down (&darr;) and the text says it was cut 'to a lower RM2.05 (from RM2.36)', so this row records RM2.36 as the previous target. (3) <b>Continuity cannot be checked on this board.</b> This is the board's first AFFIN row. The earlier RM2.36 target and MARKET PERFORM rating, and the 3Q26 results note the credit-cost update refers to, are not on the board. The pieces add up: 20 sen plus 11 sen is the 31-sen cut; 138.54m shares at RM1.9484 is RM269.93m; 138.54m over 2,632.2m shares is 5.26%; and 137.15m over the enlarged 2,770.7m shares is 4.95% (all computed here). Total return is about 4.6% upside plus a 4.6% yield, roughly 9.2%, inside the MARKET PERFORM band (computed here). (4) <b>Table and unit inconsistencies.</b> The ROE premium is given as '1.3 ppt' against an average of '1.43%'. This row reads both as percentage points, which is an inference. FY26F book value per share of RM4.89 on RM12,385m of shareholders' funds implies about 2,533m shares, not the 2,632.2m outstanding (computed here). The note does not reconcile this, though FY27F's RM4.68 fits the enlarged base. The credit-cost row prints negative bps in years with impairment charges, and the note does not explain the sign convention. Exhibit 1 is a chart image and was not used. (5) <b>Market data.</b> stockanalysis.com, not Kenanga, gives a 15 December close of RM2.03 (+3.57%) after a previous close of RM1.96, which matches the cover. Its 52-week range is RM1.88-2.82 (Kenanga: RM1.88-2.78), and it shows a 4.20% yield on RM0.09 of dividends. The price column uses Kenanga's RM1.96. The analyst-consensus figure on that page is an aggregator and was not used (rules/signals.md &sect;1). No non-Kenanga search was run for this row: it is not a results note and declares no Kenanga conviction (rules/daily-run.md step 8), so the Analyst Signal is not shown."
   }
  ],
  "verdict": "PASS"

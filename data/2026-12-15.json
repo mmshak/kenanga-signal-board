@@ -1,0 +1,244 @@
+{
+ "date": "2026-12-15",
+ "schema": 1,
+ "daily": {
+  "klci": 1523.7,
+  "chg": -8.17,
+  "pct": -0.53,
+  "inst": 154.2,
+  "instPct": 37.9,
+  "retail": 90.6,
+  "retailPct": 29.3,
+  "foreign": -244.7,
+  "foreignPct": 32.8,
+  "ideas": "ESG Thematic: Nature on the Balance Sheet; Company Update: AFFIN",
+  "news": [
+   {
+    "h": "ITMAX bags RM520.7m contract to extend Iskandar Puteri surveillance system until 2046",
+    "body": "ITMAX System Bhd's 65.0%-owned subsidiary Southmax Sdn Bhd has secured a variation order and contract extension worth RM520.7m from the Iskandar Puteri City Council (MBIP) to extend video surveillance and smart traffic services until 2046. (The Edge Malaysia)",
+    "takeaways": [
+     "ITMAX's 65.0%-owned unit Southmax Sdn Bhd secured a variation order and contract extension worth RM520.7m from the Iskandar Puteri City Council (MBIP).",
+     "The work extends the provision of video surveillance and smart traffic services.",
+     "It relates to a main contract awarded by MBIP in September 2023 and a variation order in May 2026, which together are valued at RM190.9m.",
+     "The digest says the contract runs until 2038 with an option to extend it until 2046; the headline's 2046 end date therefore assumes the option is taken up.",
+     "This board holds no Kenanga coverage of ITMAX. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Brunei sovereign wealth fund to invest RM737.4m in Hibiscus Petroleum",
+    "body": "The Brunei Investment Agency (BIA) is set to invest RM737.4m in Hibiscus Petroleum Bhd via its wholly owned indirect subsidiary Mahkota Meridian Sdn Bhd, potentially becoming its largest shareholder with a 25.0% stake. A 50:50 upstream joint venture in Brunei is also planned, with combined equity funding of up to RM1.5b. (The Edge Malaysia)",
+    "takeaways": [
+     "Brunei's sovereign wealth fund, the Brunei Investment Agency, is set to invest RM737.4m in Hibiscus Petroleum.",
+     "The investment is made through BIA's wholly owned indirect subsidiary Mahkota Meridian Sdn Bhd.",
+     "It would potentially make BIA the oil and gas company's largest shareholder, with a 25.0% stake.",
+     "The deal includes a 50:50 joint venture between Hibiscus and another BIA subsidiary to pursue upstream opportunities in Brunei, with combined equity funding of up to RM1.5b.",
+     "Hibiscus also appears on the digest's oversold list (14-day RSI 28.65, last RM1.80). This board holds no Kenanga coverage of Hibiscus. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Magma Group to sell loss-making Impiana Hotel Ipoh to YTL unit for RM42.0m",
+    "body": "Magma Group Bhd is proposing to sell its loss-making Impiana Hotel Ipoh for RM42.0m cash to Hotel 25 Sdn Bhd, an indirect wholly owned subsidiary of YTL Corporation Bhd. A conditional sale-and-purchase agreement was signed on 14 December. (The Star)",
+    "takeaways": [
+     "Magma Group proposes to sell its loss-making Impiana Hotel Ipoh for RM42.0m in cash.",
+     "The seller is wholly owned subsidiary Impiana Ipoh Sdn Bhd; the conditional sale-and-purchase agreement was signed on Monday, 14 December.",
+     "The buyer, Hotel 25 Sdn Bhd, is wholly owned by Sharikat Pembenaan Yeoh Tiong Lay Sdn Bhd, itself a wholly owned unit of YTL Corp.",
+     "The digest does not give the hotel's book value or losses, so any gain or loss on disposal cannot be computed from it.",
+     "This board holds no Kenanga coverage of Magma Group or YTL Corp. Digest context only; sourced to The Star."
+    ]
+   },
+   {
+    "h": "Kitacon secures RM82.0m construction contract in Sepang",
+    "body": "Kumpulan Kitacon Bhd's wholly owned Kitacon Sdn Bhd accepted an RM82.0m letter of award from Mitraland Wawasan Development Sdn Bhd on 14 December 2026 for building works at an industrial development in Bandar Baru Salak Tinggi, Sepang. (The Edge Malaysia)",
+    "takeaways": [
+     "Kitacon secured an RM82.0m contract for building works at an industrial development in Bandar Baru Salak Tinggi, Sepang, Selangor.",
+     "Wholly owned Kitacon Sdn Bhd accepted the letter of award from Mitraland Wawasan Development Sdn Bhd on 14 December 2026.",
+     "The scope covers main building, ancillary and infrastructure works.",
+     "The project involves 64 semi-detached and cluster factory units, plus electrical substations, a sewerage treatment plant and other supporting infrastructure.",
+     "This board holds no Kenanga coverage of Kitacon. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Geohan wins KL and JB jobs worth RM74.3m, order book grows to RM542.0m",
+    "body": "Geohan Corp Bhd has won two contracts worth a combined RM74.3m for piling, diaphragm wall and substructure works in Kuala Lumpur and Johor, bringing year-to-date wins to more than RM473.0m and its outstanding order book to about RM542.0m. (The Edge Malaysia)",
+    "takeaways": [
+     "Geohan won two contracts worth a combined RM74.3m for construction works in Kuala Lumpur and Johor.",
+     "Wholly owned Geohan Sdn Bhd was appointed contractor for piling, diaphragm wall and substructure works.",
+     "Year-to-date contract wins now exceed RM473.0m.",
+     "The outstanding order book is about RM542.0m, which the company says gives earnings visibility into FY2028.",
+     "This board holds no Kenanga coverage of Geohan. Digest context only; sourced to The Edge Malaysia."
+    ]
+   }
+  ],
+  "macro": [
+   {
+    "h": "Trump sees trade, war and peace on agenda at G20 summit in Florida",
+    "region": "Global",
+    "body": "World leaders began arriving at President Donald Trump's golf club in southern Florida on Monday for a G20 summit that he said would focus on \"trade and war and peace.\" (Reuters)",
+    "takeaways": [
+     "World leaders began arriving in southern Florida on Monday for a Group of 20 summit.",
+     "The summit is being held at President Trump's golf club.",
+     "Trump said the summit would focus on trade, and war and peace.",
+     "The digest gives no specific agenda items or outcomes.",
+     "Digest context only; sourced to Reuters."
+    ]
+   },
+   {
+    "h": "Akmal: Malaysia's energy supply to remain stable through 2027",
+    "region": "Malaysia",
+    "body": "The government has assured that Malaysia's energy supply will remain stable through 2027 so that domestic activity, particularly of MSMEs, is not disrupted by geopolitical uncertainty and global tariff pressures. (The Edge Malaysia)",
+    "takeaways": [
+     "The government says Malaysia's energy supply will remain stable through 2027.",
+     "The stated aim is to keep domestic economic activity from being disrupted.",
+     "Micro, small and medium enterprises (MSMEs) are singled out.",
+     "The risks named are geopolitical uncertainty and global tariff pressures. The digest gives no supply or price figures.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Malaysia's interbank rate hits decade high as liquidity tightens",
+    "region": "Malaysia",
+    "body": "The three-month Kuala Lumpur interbank offered rate (Klibor) rose to 3.78%, the highest since February 2016, as onshore liquidity tightened amid robust credit growth. (The Edge Malaysia)",
+    "takeaways": [
+     "Malaysia's interbank rate climbed to its highest in more than 10 years.",
+     "Three-month Klibor rose to 3.78%, the highest since February 2016.",
+     "The digest attributes the rise to tighter onshore liquidity amid robust credit growth.",
+     "Today's Kenanga AFFIN note on this board makes a related point at bank level: AFFIN's 3Q26 loans grew 14% YoY, and its loan-to-deposit ratio is forecast at 107.3% for FY26.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Nga eyes China's urban planning model for Malaysia",
+    "region": "Malaysia",
+    "body": "Malaysia is exploring a pilot transit-oriented development (TOD) project for public housing, drawing on China's experience in urban planning and smart city development. (The Edge Malaysia)",
+    "takeaways": [
+     "Malaysia is exploring a pilot transit-oriented development (TOD) project for public housing.",
+     "China's urban planning and smart city experience is being used as a reference.",
+     "The headline attributes the move to Nga (the digest gives no first name or title).",
+     "The digest gives no location, cost or timeline for the pilot.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Budi95 subsidy programme benefits M40, not just B40 — Liew Chin Tong",
+    "region": "Malaysia",
+    "body": "Deputy Finance Minister Liew Chin Tong said the Budi Madani RON95 (Budi95) programme has benefitted the M40 middle-income group as well as the B40. (The Edge Malaysia)",
+    "takeaways": [
+     "The Budi Madani RON95 (Budi95) programme has benefitted the M40 as well as the B40, according to Deputy Finance Minister Liew Chin Tong.",
+     "M40 is the middle 40% income group; B40 the bottom 40%.",
+     "Budi95 is the RON95 petrol subsidy programme.",
+     "The digest gives no take-up or cost figures.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "China's new yuan loans rebound more than expected on policy support",
+    "region": "Asia Pacific",
+    "body": "New bank lending in China rebounded more than expected in November after a sharp drop in October, helped by seasonal factors and targeted monetary support. (The Edge Malaysia)",
+    "takeaways": [
+     "New yuan bank lending in China rebounded more than expected in November.",
+     "It followed a sharp drop in October.",
+     "Seasonal factors and targeted monetary support were the drivers cited.",
+     "The digest describes the economy as slowing and gives no lending figures.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Japan passes two-year food tax cut in win for PM Takaichi",
+    "region": "Asia Pacific",
+    "body": "Japan's Parliament on Monday passed legislation for a two-year cut in the consumption tax on food, a political win for PM Sanae Takaichi that will cushion households but further strain public finances. (The Edge Malaysia)",
+    "takeaways": [
+     "Japan's Parliament passed legislation on Monday for a two-year cut in the consumption tax on food.",
+     "It is described as a political victory for Prime Minister Sanae Takaichi.",
+     "The cut is meant to cushion households from rising living costs.",
+     "The digest says it will further strain public finances; it gives no rate or cost.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Fed's Musalem says 'a few' more rate hikes needed",
+    "region": "Americas",
+    "body": "St Louis Fed president Alberto Musalem said rates are still stimulating the economy and more increases are needed to return inflation to the 2% target in a timely manner. (The Edge Malaysia)",
+    "takeaways": [
+     "St Louis Fed president Alberto Musalem said 'a few' more rate hikes are needed.",
+     "He said interest rates are still stimulating the economy.",
+     "His aim is to bring inflation back to the Fed's 2% target in a timely manner.",
+     "This follows Fed Governor Waller's remarks, carried on this board's 14 December digest, that projections signalled two to three further hikes in 2027.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Bank of England set to raise rates again to tackle Iran war inflation risks",
+    "region": "Europe",
+    "body": "The Bank of England looks likely to raise rates this week for the second time in just over a month, though it is unclear whether that will see off inflation dangers from the Iran war. (Reuters)",
+    "takeaways": [
+     "The Bank of England looks likely to raise interest rates this week.",
+     "It would be the second increase in just over a month.",
+     "The motive cited is inflation risk from the Iran war.",
+     "The digest says it is unclear whether that will be enough; it gives no rate levels.",
+     "Digest context only; sourced to Reuters."
+    ]
+   }
+  ],
+  "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/Kenanga-Today-261215-Kenanga.pdf"
+ },
+ "reports": [
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": null,
+   "prevTp": null,
+   "ticker": "Nature",
+   "name": "ESG Thematic: Nature on the Balance Sheet &mdash; Nature-related Risks, Financial Materiality and Emerging Investment Opportunities",
+   "type": "Sector Updates",
+   "rating": null,
+   "tp": null,
+   "price": null,
+   "divYield": null,
+   "high52": null,
+   "low52": null,
+   "mktSrc": null,
+   "catalyst": "Drawing on its <b>inaugural Natural Capital Forum</b>, Kenanga's sustainability team argues that <b>nature should be analysed alongside climate</b> in fundamental investment work. It cites findings that <b>more than 50% of Malaysia's GDP</b> and <b>54% of commercial bank lending</b> depend heavily on ecosystem services, while <b>only 22% of 45 surveyed Bursa-listed companies</b> have assessed their own nature exposure. It sees opportunities in a nature-business market estimated to grow from about <b>US$280b to over US$700b by 2030</b>. <b>No stock is rated or picked.</b>",
+   "quote": "Our view is that nature should increasingly be considered alongside climate in fundamental ESG and investment analysis.",
+   "summary": [
+    "Nature as economic exposure. The A LEAP for Nature report by the World Bank, UNDP BIOFIN and Bank Negara Malaysia finds that more than 50% of Malaysia's GDP is highly or very highly dependent on ecosystem services such as freshwater, pollination and flood regulation. 54% of commercial bank lending goes to sectors with high or very high dependence on them, and 36% to sectors that put high or very high pressure on nature. Kenanga stresses these are indicators of exposure, not evidence that the loans or companies are impaired.",
+    "Companies are not ready. A 2025 UNDP survey of 45 Bursa-listed companies found 96% aware of their nature dependencies and impacts. Only 22% had done an internal nature assessment, and 27% showed enough understanding to manage the issues. Policy is moving: the National Policy on Biological Diversity 2022-2030 has a mid-term review in 2027, and the draft Fifth National Physical Plan and the 13th Malaysia Plan highlight Environmentally Sensitive Areas. The NSRF adopts IFRS S1 and S2, which are not dedicated biodiversity standards. BNM's CCPT, MSPO 2.0 and the EU Deforestation Regulation shape financing and export access. Kenanga says investors should separate enacted rules from drafts and targets.",
+    "How it hits earnings. Kenanga sets out three channels. In agriculture, palm oil relies on natural pollination and fisheries on mangroves and coral reefs. Water stress affects utilities, manufacturing, plantations and data-centre development. Asset values, insurance and financing suffer where lost wetlands and mangroves increase flood exposure. The results can be lower revenue, margin pressure, higher capex and compliance costs, impairments and a higher cost of capital, with plantations and property developers flagged on land-use rules.",
+    "Where the opportunities are. The Little Book of Nature Business puts nature-related business across eight sectors at about US$280b today, potentially over US$700b by 2030, which Kenanga computes as a CAGR of about 26% over 2026-2030. The ASEAN Blue Economy is estimated at US$1.07t. Forum case studies included Wilmar's satellite and geospatial supply-chain traceability, and MISC's Mersing reef project, where live coral cover improved from fair to good over 2020-2025. Kenanga cautions that conservation outcomes are not the same as financial returns. New Forests presented forestry and timberland as long-duration real assets with limited liquidity, and blended finance, guarantees and first-loss capital are cited as ways to make projects bankable.",
+    "The view. Kenanga calls nature the next dimension of sustainable investing beyond carbon. It says investors should start building nature into company analysis now, especially for businesses that depend on land, water, forestry and farming, rather than waiting for perfect data. It offers a four-question checklist: where the material exposures are, which ecosystem services the business relies on, how exposure is managed, and what it means for capex, insurance, asset values and financing."
+   ],
+   "flag": "Four points of caution on this row, reported as printed rather than resolved. (1) <b>This is filed as a Sector Update</b> although the document is headed 'ESG Thematic' (pages 2-6: 'ESG Thematic Sector Update'), because this board's report-type dropdown is fixed to five types (rules/signals.md &sect;6). ESG Thematics on 13, 19, 21, 29 and 30 October were treated the same way. (2) <b>No conviction language and no stance.</b> None of the search terms appears. Wilmar, MISC and New Forests appear only as forum case studies, with no rating, target or recommendation, so the Kenanga Signal reads None stated. The note gives no sector rating. There is no rating, target or share price, so those columns are empty by design. MISC's last row on this board is 9 October. (3) <b>Arithmetic.</b> US$280b growing to US$700b over 2026-2030 is a CAGR of about 25.7% (computed here), consistent with the note's 'approximately 26%'. The note dates the US$280b only as 'current business value', so the 2026 base year is Kenanga's own assumption. (4) <b>Wording differs between pages.</b> Page 1 describes the 36% of lending as going to sectors 'exerting at least one high or very high pressure on nature'; page 2 says 'high or very high impacts on nature'. The row uses page 1's wording. The chart on page 2 is an image and was not used beyond the figures repeated in the text.",
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/ESG-Thematic-261215-Nature-on-the-Balance-Sheet-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": "MP",
+   "prevTp": 2.36,
+   "ticker": "AFFIN",
+   "name": "Affin Bank Berhad",
+   "type": "Company Updates",
+   "rating": "MP",
+   "tp": 2.05,
+   "price": 1.96,
+   "divYield": 4.2,
+   "high52": 2.82,
+   "low52": 1.88,
+   "mktSrc": "https://stockanalysis.com/quote/klse/AFFIN/",
+   "catalyst": "AFFIN proposes a <b>private placement of up to 138.54m new shares (c.5.26%) for RM269.93m</b>, 99% of it to Apex Falcon for <b>Ikhlas Capital Master Fund II</b>, which emerges as a <b>4.95% shareholder</b>. The placement lifts group CET1 by about <b>36bps</b> from a peer-low 12.29%. Kenanga is <b>mildly positive</b> on the strategic-shareholder angle but <b>cuts its target to RM2.05 from RM2.36</b> (c.20 sen from overdue credit-cost updates, 11 sen from dilution) and keeps <b>MARKET PERFORM</b>.",
+   "quote": "We are not surprised on the capital fund raising given AFFIN’s relatively low CET1 versus peers but with pacy loans growth, and it has been undertaking scrip dividends to help fund capital.",
+   "summary": [
+    "The placement. AFFIN will issue up to 138.54m new shares, about 5.26% of its issued shares, raising RM269.93m. The price is fixed at RM1.9484, based on the 5-day volume-weighted average. 137.15m shares, 99% of the issue, go to new shareholder Apex Falcon Sdn Bhd for Ikhlas Capital Master Fund II Pte Ltd, and the rest to third parties yet to be identified. Apex Falcon will hold 4.95%. Kenanga says the immaterial discount to the last close of RM1.96 should allay concerns that any investor group is being favoured.",
+    "Capital. AFFIN's CET1 ratio of 12.29% before the placement is the weakest of the 8 anchor banking groups, and capital is still being used up quickly: loans grew 14% YoY in 3Q26 (+3% QoQ). Management said at its results briefing that it would throttle some growth. The placement should lift group CET1 by 36bps. The new shares are about 1.5x those issued under the FY2025 dividend reinvestment plan, and Kenanga sees less reliance on scrip-dividend take-up (2025: c.70%) to fund growth.",
+    "The strategic angle. Kenanga believes the main reason for the placement is to bring in Ikhlas Capital, which AFFIN sees as a strategic shareholder with ASEAN investments including financial services. At 4.95% the stake is below a substantial shareholding, and Kenanga does not expect a board seat, which would also need Bank Negara approval. By Kenanga's estimate, the ROE premium the market pays for AFFIN has tapered since its 2024 peak to 1.3ppt, against an average of 1.43 since Sarawak became a shareholder in early 2023. It says the timing could restore some expectation of value unlocking.",
+    "Forecasts. Kenanga cuts FY26 earnings by 12.8% and FY27 by 5.5%. The FY26 cut reflects its own delayed update of credit-cost guidance after 3Q26, and FY27 EPS also reflects the enlarged share base. Core net profit is now RM494m for FY26 (FY25: RM540m) and RM573m for FY27, against consensus of RM501m and RM594m. Loan impairments rise to RM226m in FY26 from RM24m in FY25. Dividends are forecast at 9.0 sen for FY26 and 9.5 sen for FY27, yields of 4.6% and 4.8%.",
+    "The call. The target falls to RM2.05 from RM2.36. About 20 sen of the cut comes from the credit-cost update and 11 sen from the placement. The target is based on a GGM-derived 0.44x FY27 book value (from 0.48x), with cost of equity (9.4%) and terminal growth (3.0%) unchanged and the ROE assumption lowered to 5.80% from 6.05%. That keeps a 1.3ppt premium over forward ROE of 4.5% for AFFIN's leverage to Sarawak-led initiatives. Kenanga keeps MARKET PERFORM. Risks include margin squeeze, loan growth, asset quality, capital-market activity, currency moves and OPR changes."
+   ],
+   "flag": "Five points of caution on this row, reported as printed rather than resolved. (1) <b>No conviction language.</b> The only search-term match is 'unfavourable currency fluctuations' in the risks list. 'Where we are mildly positive' is not a pick declaration, so the Kenanga Signal reads None stated (rules/signals.md &sect;2). (2) <b>Document type and target wording.</b> Every page is headed 'Results Note', but the filename, bundle and digest all call it a Company Update, and this row is filed as one, as with OCK on 8 December. The valuation paragraph is headed 'Maintain MARKET PERFORM and TP of RM2.05', which could read as an unchanged target. The cover shows the target down (&darr;) and the text says it was cut 'to a lower RM2.05 (from RM2.36)', so this row records RM2.36 as the previous target. (3) <b>Continuity cannot be checked on this board.</b> This is the board's first AFFIN row. The earlier RM2.36 target and MARKET PERFORM rating, and the 3Q26 results note the credit-cost update refers to, are not on the board. The pieces add up: 20 sen plus 11 sen is the 31-sen cut; 138.54m shares at RM1.9484 is RM269.93m; 138.54m over 2,632.2m shares is 5.26%; and 137.15m over the enlarged 2,770.7m shares is 4.95% (all computed here). Total return is about 4.6% upside plus a 4.6% yield, roughly 9.2%, inside the MARKET PERFORM band (computed here). (4) <b>Table and unit inconsistencies.</b> The ROE premium is given as '1.3 ppt' against an average of '1.43%'. This row reads both as percentage points, which is an inference. FY26F book value per share of RM4.89 on RM12,385m of shareholders' funds implies about 2,533m shares, not the 2,632.2m outstanding (computed here). The note does not reconcile this, though FY27F's RM4.68 fits the enlarged base. The credit-cost row prints negative bps in years with impairment charges, and the note does not explain the sign convention. Exhibit 1 is a chart image and was not used. (5) <b>Market data.</b> stockanalysis.com, not Kenanga, gives a 15 December close of RM2.03 (+3.57%) after a previous close of RM1.96, which matches the cover. Its 52-week range is RM1.88-2.82 (Kenanga: RM1.88-2.78), and it shows a 4.20% yield on RM0.09 of dividends. The price column uses Kenanga's RM1.96. The analyst-consensus figure on that page is an aggregator and was not used (rules/signals.md &sect;1). No non-Kenanga search was run for this row: it is not a results note and declares no Kenanga conviction (rules/daily-run.md step 8), so the Analyst Signal is not shown.",
+   "analyst": null,
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/AFFIN-261215-CU-Kenanga.pdf"
+  }
+ ]
+}
