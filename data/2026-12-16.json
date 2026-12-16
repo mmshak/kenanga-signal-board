@@ -1,0 +1,272 @@
+{
+ "date": "2026-12-16",
+ "schema": 1,
+ "daily": {
+  "klci": 1522.6,
+  "chg": -1.07,
+  "pct": -0.07,
+  "inst": 361.5,
+  "instPct": 39.2,
+  "retail": 33.0,
+  "retailPct": 25.0,
+  "foreign": -394.5,
+  "foreignPct": 35.8,
+  "ideas": "Results Note: GAMUDA, SCIENTX",
+  "news": [
+   {
+    "h": "Chin Hin bags RM247.0m contract to build Avisena hospital in Cyberjaya",
+    "body": "Chin Hin Group Bhd has secured a RM247.0m contract to build an 11-storey, 156-bed private hospital for Avisena Healthcare in Cyberjaya. Wholly owned Kayangan Kemas Sdn Bhd accepted the letter of award on Tuesday from Avisena East Sdn Bhd. (The Edge Malaysia)",
+    "takeaways": [
+     "Chin Hin Group secured a RM247.0m contract to build a private hospital in Cyberjaya for Avisena Healthcare.",
+     "The hospital is planned at 11 storeys with 156 beds.",
+     "Wholly owned subsidiary Kayangan Kemas Sdn Bhd accepted the letter of award on Tuesday from Avisena East Sdn Bhd, a unit of private hospital operator Avisena Holdings Sdn Bhd.",
+     "The group did not disclose the specific timeline or scope of work for the project, so the contract's earnings timing cannot be estimated from the digest.",
+     "This board holds no Kenanga coverage of Chin Hin. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "SNS Network 3Q profit more than doubles, declares 0.35 sen dividend",
+    "body": "SNS Network Technology Bhd's net profit for 3QFY2027 (three months to 31 October 2026) rose 148.7% to RM25.1m from RM10.1m, as quarterly revenue almost tripled to RM1.1b from RM384.9m. It declared a second interim dividend of 0.35 sen, payable on 4 February 2027. (The Edge Malaysia)",
+    "takeaways": [
+     "ICT product distributor SNS Network more than doubled its third-quarter net profit on strong sales.",
+     "Net profit for 3QFY2027, the three months to 31 October 2026, rose 148.7% to RM25.1m from RM10.1m a year earlier.",
+     "Quarterly revenue almost tripled, up 184.0% to RM1.1b from RM384.9m.",
+     "It declared a second interim dividend of 0.35 sen per share, payable on 4 February 2027.",
+     "This board holds no Kenanga coverage of SNS Network. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "CB Industrial MD raises stake to 33.0%, triggering mandatory takeover offer at RM1.35 per share",
+    "body": "CB Industrial Product Holding Bhd managing director Datuk Lim Chai Beng is looking to take the group private through a mandatory takeover offer at RM1.35 per share in cash. Lim and persons acting in concert hold a combined 56.0%; the offer for the remaining 203.1m shares (44.0%) is valued at RM274.2m. (The Star)",
+    "takeaways": [
+     "CB Industrial Product Holding (CBIP) MD Datuk Lim Chai Beng's stake increase to 33.0% has triggered a mandatory takeover offer at RM1.35 per share in cash.",
+     "Lim and persons acting in concert hold a combined 56.0% of the palm oil milling equipment and engineering group.",
+     "The offer covers the 203.1m shares (44.0%) not held by them and is valued at RM274.2m.",
+     "Lim intends to delist CBIP from Bursa Malaysia if their collective holding reaches 90.0% or more after the offer.",
+     "This board holds no Kenanga coverage of CBIP. Digest context only; sourced to The Star."
+    ]
+   },
+   {
+    "h": "Apollo Food profit falls 72.0% on distribution revamp disruptions, higher costs",
+    "body": "Apollo Food Holdings Bhd's net profit for 2QFY2027 (quarter to 31 October 2026) fell 71.5% to RM2.1m from RM7.5m, its weakest quarter since June 2018, as changes to its distribution strategy disrupted domestic sales and operating costs rose. Revenue fell almost 10.0% to RM67.8m. (The Edge Malaysia)",
+    "takeaways": [
+     "Apollo Food's quarterly earnings fell sharply as changes to its distribution strategy disrupted domestic sales.",
+     "Net profit for 2QFY2027, the quarter to 31 October 2026, dropped 71.5% to RM2.1m from RM7.5m. The headline's 72.0% is the rounded figure.",
+     "It was the weakest quarterly net profit since June 2018.",
+     "Revenue fell almost 10.0% to RM67.8m from RM75.3m, and higher operating costs also weighed on profitability.",
+     "This board holds no Kenanga coverage of Apollo Food. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Landmarks gets until June 3, 2027 to submit PN17 regularisation plan",
+    "body": "Bursa Malaysia Securities granted Landmarks Bhd an extension, announced on Monday (14 December), to 3 June 2027 to submit its PN17 regularisation plan, but will suspend and delist the company if it fails to submit within that time. (The Edge Malaysia)",
+    "takeaways": [
+     "Landmarks has until 3 June 2027 to submit its regularisation plan to the relevant authorities for approval.",
+     "The extension addresses its Practice Note 17 (PN17) status and was granted by Bursa Malaysia Securities, as announced on Monday, 14 December.",
+     "Bursa has also decided to suspend and delist the company's securities under paragraph 8.03A(3) of the Main Market Listing Requirements if the plan is not submitted on or before that date.",
+     "Landmarks focuses on hospitality, wellness and resort/destination development in Malaysia and Indonesia.",
+     "This board holds no Kenanga coverage of Landmarks. Digest context only; sourced to The Edge Malaysia."
+    ]
+   }
+  ],
+  "macro": [
+   {
+    "h": "US trade chief Greer optimistic China trade truce will be extended",
+    "region": "Global",
+    "body": "US Trade Representative Jamieson Greer expressed confidence that the US and China will extend a trade truce before it expires on 10 January, adding that he preferred shorter extensions to ensure Beijing keeps complying. (The Edge Malaysia)",
+    "takeaways": [
+     "US Trade Representative Jamieson Greer is confident the US-China trade truce will be extended.",
+     "The truce expires on 10 January.",
+     "Greer said he preferred shorter extensions.",
+     "His stated reason is to make sure Beijing continues to comply with the agreement's terms. The digest gives no length for any extension.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Brazil, Canada, Mexico agree to deepen cooperation after G20 talks",
+    "region": "Global",
+    "body": "Brazilian President Luiz Inacio Lula da Silva said on Tuesday that Brazil, Canada and Mexico had launched a \"new framework for cooperation\" after their leaders met on the sidelines of the G20 summit hosted by US President Donald Trump. (Reuters)",
+    "takeaways": [
+     "Brazil, Canada and Mexico have agreed to deepen cooperation.",
+     "Brazilian President Luiz Inacio Lula da Silva announced a \"new framework for cooperation\" on Tuesday.",
+     "It followed a meeting of the three leaders on the sidelines of the G20 summit.",
+     "The summit is hosted by US President Donald Trump. The digest gives no detail of what the framework covers.",
+     "Digest context only; sourced to Reuters."
+    ]
+   },
+   {
+    "h": "Madani Mart sets sights on 100 new outlets, says deputy minister",
+    "region": "Malaysia",
+    "body": "At least 100 new Madani Mart outlets are planned under a master licensing model that is in the final stages of negotiation, said Deputy Domestic Trade and Cost of Living Minister Datuk Dr Fuziah Salleh. (The Edge Malaysia)",
+    "takeaways": [
+     "At least 100 new Madani Mart outlets are planned.",
+     "They would be opened under a master licensing model.",
+     "The model is in the final stages of negotiation.",
+     "The plan was disclosed by Deputy Domestic Trade and Cost of Living Minister Datuk Dr Fuziah Salleh. The digest gives no timeline or operator.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Skills mismatch hinders filling of critical vacancies, DOSM finds",
+    "region": "Malaysia",
+    "body": "Nearly 70% of employers with critical job vacancies face difficulty finding candidates because of a shortage or mismatch of skills, according to DOSM's Employment Services Study, Malaysia, 2025, published on Tuesday. (The Edge Malaysia)",
+    "takeaways": [
+     "Nearly 70% of employers with critical vacancies have difficulty finding candidates.",
+     "The cause cited is a shortage or mismatch of skills.",
+     "The finding comes from the Employment Services Study, Malaysia, 2025.",
+     "The Department of Statistics Malaysia (DOSM) published it on Tuesday.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "32 Malaysian govt bond auctions scheduled for 2027",
+    "region": "Malaysia",
+    "body": "Thirty-two auctions of Malaysian government bonds are scheduled for next year, five fewer than in 2026, according to Bank Negara Malaysia's calendar. (The Edge Malaysia)",
+    "takeaways": [
+     "32 Malaysian government bond auctions are scheduled for 2027.",
+     "That is five fewer than in 2026, implying 37 this year (computed here).",
+     "The source is Bank Negara Malaysia's auction calendar.",
+     "The digest gives no issuance sizes, so total supply cannot be inferred from the auction count.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "China's economy limps towards end-2026 as trade risks mount",
+    "region": "Asia Pacific",
+    "body": "China's economy is closing out the year increasingly reliant on exports, as faltering domestic demand and investment expose vulnerabilities that could worsen if rising trade tensions hit growth next year. (The Edge Malaysia)",
+    "takeaways": [
+     "China's economy is ending 2026 increasingly reliant on exports.",
+     "Domestic demand and investment are faltering.",
+     "That exposes vulnerabilities in the economy.",
+     "These could worsen if rising trade tensions hit growth next year. The digest gives no growth figures.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Thailand shelves VAT hike with narrower budget deficit in sight",
+    "region": "Asia Pacific",
+    "body": "Thailand plans to narrow its budget deficit next fiscal year without raising value-added tax, helped by stronger-than-expected revenue collections. (The Edge Malaysia)",
+    "takeaways": [
+     "Thailand has shelved a VAT increase.",
+     "It still plans to narrow its budget deficit next fiscal year.",
+     "Stronger-than-expected revenue collections have eased pressure on public finances.",
+     "The digest gives no deficit or revenue figures.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "US producer prices rise as energy shock reverberates",
+    "region": "Americas",
+    "body": "A key gauge of underlying US producer prices advanced at a firm pace in November, suggesting the energy shock is still working through the economy despite a recent decline in fuel costs. (The Edge Malaysia)",
+    "takeaways": [
+     "A key gauge of underlying US producer prices rose at a firm pace in November.",
+     "This suggests the energy shock is still working its way through the economy.",
+     "It comes despite a recent decline in fuel costs.",
+     "The digest gives no index readings.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "UK pay growth slows to five-month low, Office for National Statistics warns of data issues",
+    "region": "Europe",
+    "body": "British pay growth excluding bonuses slowed to its lowest in five months in the three months to October, the ONS said on Tuesday, while warning the figures might understate the true pace of increase. (The Edge Malaysia)",
+    "takeaways": [
+     "UK pay growth excluding bonuses slowed to a five-month low.",
+     "The figure covers the three months to October.",
+     "The Office for National Statistics (ONS) released it on Tuesday.",
+     "The ONS warned the data might understate the true pace of pay growth. The digest gives no growth rate.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   }
+  ],
+  "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/Kenanga-Today-261216-Kenanga.pdf"
+ },
+ "reports": [
+  {
+   "verified": true,
+   "result": "inline",
+   "conviction": "\u201cIt remains our sector TOP PICK.\u201d",
+   "prevRating": "OP",
+   "prevTp": null,
+   "ticker": "GAMUDA",
+   "name": "Gamuda Berhad",
+   "type": "Results Note",
+   "rating": "OP",
+   "tp": 5.5,
+   "price": 4.39,
+   "divYield": 2.3,
+   "high52": 5.28,
+   "low52": 3.7,
+   "mktSrc": "https://stockanalysis.com/quote/klse/GAMUDA/",
+   "catalyst": "1QFY27 net profit rose <b>20% YoY to RM257.3m</b>, <b>in line</b> at 19% of Kenanga's and 18% of consensus full-year forecasts, with a <b>5.0 sen</b> first dividend. Construction earnings <b>jumped 64% YoY</b> while property earnings fell 37%. On a <b>RM64.9b order book</b>, 85% of it yet to reach peak execution, and an <b>RM7b FY27 property sales target</b>, Kenanga keeps forecasts, <b>OUTPERFORM and the RM5.50 SoP target</b>, and calls GAMUDA its <b>sector TOP PICK</b>.",
+   "quote": "We remain upbeat on GAMUDA given its proven execution and strong job-replenishment track record.",
+   "summary": [
+    "The quarter. 1QFY27 net profit rose 20% YoY to RM257.3m from RM215.1m on a 39% rise in revenue (including JVs) to RM5,431.1m, in line at 19% of Kenanga's and 18% of consensus full-year forecasts. A first dividend of 5.0 sen matches 1QFY26. QoQ, profit fell 26% from a seasonally strong 4QFY26 of RM349.7m. Kenanga says it was still the strongest non-4Q profit to date bar 3QFY26 (RM258.0m).",
+    "Construction carried it. Gamuda Engineering's segment profit rose 64% YoY to RM319.7m, and QoQ it rose 14% with PBT margin up to 7.3% from 5.7% even as revenue fell 11%, as fewer jobs sat at the mobilisation and early-works stage (43% vs 48%). Gamuda Land's profit fell 75% QoQ and 37% YoY to RM54.4m, on breakeven capital recycling in Melbourne and upfront costs ahead of two major launches in 1QCY27.",
+    "Order book. Management expects FY27 job wins to match FY26's RM35b, with RM19b secured so far. Kenanga keeps lower assumptions of RM28b for FY27 and RM25b for FY28. Of the RM64.9b order book, rail and metro make up 48%, renewables and power transmission 17%, data centres 13%, water 8% and other infrastructure 14%. By country it is Malaysia 39%, Australia 36%, Taiwan 23% and Singapore 2%.",
+    "Property and gearing. FY27 property sales are targeted at RM7b against RM3.2b in FY26, with RM358m booked in 1QFY27. A RM9.7b launch pipeline is 82% weighted to 2HFY27, including Chencharu Central in Singapore (RM4.0b, March 2027) and Central Park in Hanoi (RM2.3b, March 2027). Net gearing hit a new high of 75% in October 2026, above Gamuda's self-imposed 70% limit, because of land investments in Vietnam and Singapore. Kenanga expects cash flow from construction, RM7b of unbilled sales and Vietnam handovers to cut it significantly in FY28.",
+    "The call. The SoP target stays at RM5.50, with construction valued at 20x CY27F PER, plus a 5% premium for a four-star ESG rating. Kenanga continues to like GAMUDA for its ability to win overseas projects, earnings visibility from a record order book and its entry into renewable energy, and calls it its sector TOP PICK. It maintains OUTPERFORM, 25.3% above RM4.39. Risks include delays to Malaysian public projects, input costs and labour, overseas policy and currency, and LAD claims."
+   ],
+   "flag": "Six points of caution on this row, reported as printed rather than resolved. (1) <b>Previous target left empty on purpose.</b> The cover shows the target unchanged (&harr;) at RM5.50. This board's last GAMUDA stock row (3 December) shows RM5.90. The cut to RM5.50 came in Kenanga's 14 December Construction sector update, which is on this board as a sector row. The automated cross-date check compares stock rows only, so recording RM5.50 as the previous target would falsely flag a contradiction, and recording RM5.90 would falsely show a cut today. The sequence is RM5.90 (3 Dec), RM5.50 (14 Dec sector note), RM5.50 maintained today, with no open contradiction. This follows the TGUAN precedent of 19 November. The FY27 job-win assumption is now RM28b, against RM30.0b on the 3 December row. The note does not explain this, and this row infers that it follows the 14 December sector note's 20% cut to data-centre win assumptions. (2) <b>Conviction.</b> 'It remains our sector TOP PICK' appears in the summary paragraph, so the Kenanga Signal reads Positive (rules/signals.md &sect;2). 'We continue to like GAMUDA' is also present but is not relied on. (3) <b>Order book is RM64.9b here, against RM68.0b on this board's 3 December row.</b> The note gives no as-at date. NST (16 Dec) puts it at about RM65b as at end-November 2026, and RHB's 3 December note expected it to drift to about RM66b by end-2026 on a RM1.4b monthly burn (The Star, 3 Dec). Lower billing-driven figures fit that, but this is an inference, not a reconciliation in the note. (4) <b>Internal inconsistencies.</b> The cover calls it the 'second-strongest non-4Q result', while the QoQ paragraph says it 'remained the strongest non-4Q net profit to date, trailing only 3QFY26'. The two readings agree only if 'strongest... trailing only' means second. The segment table is headed 'FY Dec' although Gamuda's year ends in July, and gives 4QFY26 group turnover as RM5,825.3m against RM5,826.8m in the income statement. The summary table shows FY26A net gearing of 0.78x, while the text gives 72% for July 2026. The RNAV table lists '661 Chapel St, Melbourne' twice, but its totals (RM70,078m GDV, RM4,137.0m NPV) count it once (computed here). Unbilled sales are RM7.6b in the table and 'RM7b' in the text. The SoP uses 6,049.0m shares against 6,105.3m on the cover. (5) <b>Arithmetic (computed here).</b> SoP components sum to RM31,670.6m, or RM5.24 per share on 6,049.0m shares; adding the 5% ESG premium gives RM5.50. The order-book splits sum to RM64.9b. Launches dated February-July 2027 total RM8.0b of the RM9.7b pipeline (82%). 257.3/1,388 = 18.5% and 257.3/1,426 = 18.0%, matching the printed 19% and 18%. Total return is about 25.3% upside plus a 2.3% yield. (6) <b>Market data.</b> stockanalysis.com, not Kenanga, gives a 16 December close of RM4.34 (-1.14%) after a previous close of RM4.39, which matches the cover. It gives a 52-week range of RM3.70-5.28 (Kenanga: RM3.73-5.18) and a 2.30% yield on RM0.10 of dividends. The price column uses Kenanga's RM4.39. The Star's 16 December 'Trading ideas' recap gives net profit growth of 19.9%, against Kenanga's rounded 20%.",
+   "analyst": {
+    "v": "positive",
+    "house": "Hong Leong Investment Bank",
+    "date": "3 Dec 2026",
+    "opp": false,
+    "note": "<b>Checked because this note names GAMUDA as Kenanga's sector top pick and it is a results note.</b> The most recent statement found from <b>HLIB Research</b> is The Star of <b>3 December 2026</b>, 13 days before this note: 'HLIB Research maintained its \u201cbuy\u201d call with an unchanged target price of RM5.75, retaining Gamuda as its top construction sector pick.' This run re-read that sentence directly from the article. No newer HLIB statement, such as a post-results note, could be retrieved, so under the most-recent-statement rule the Analyst Signal reads <b>Positive</b>. That call predates the 1QFY27 results and does not respond to them. Two houses did respond to the results: NST of <b>16 December 2026</b> reports <b>RHB Research</b> keeping 'Buy' at an unchanged RM6.20 and <b>Public Investment Bank</b> retaining 'Outperform' while cutting its target to RM5.60 from RM6, citing delayed property launches and US policy uncertainty over data centres and chip exports. Neither uses pick language. RHB's earlier 'top picks' mention (16 November construction note, reported by The Edge) is superseded by its later notes without pick language, as with PMETAL. MBSB Research (buy, RM5.60, The Star 3 Dec) is outside the nine houses and is not used. A BusinessToday article of 16 December on Gamuda's data-centre clients returned HTTP 403 and was not read. Every named-house rating found points the same way as Kenanga's OUTPERFORM, so no divergence is recorded. <b>Three of the nine houses</b> (HLIB, RHB, Public Investment Bank) yielded dated, publicly retrievable calls in this run; the other six did not. Consensus pages were not used (rules/signals.md &sect;1).",
+    "cites": [
+     [
+      "The Star, 3 Dec 2026 &mdash; &lsquo;Gamuda&rsquo;s order book swells to RM68bil after latest Sydney Metro win&rsquo; (HLIB: buy, RM5.75, top construction sector pick; RHB: buy, RM6.20)",
+      "https://www.thestar.com.my/business/business-news/2026/12/03/gamudas-order-book-swells-to-rm68bil-after-latest-sydney-metro-win"
+     ],
+     [
+      "New Straits Times, 16 Dec 2026 &mdash; &lsquo;Gamuda&rsquo;s RM65bil order book has room to grow&rsquo; (RHB: Buy, RM6.20; PublicInvest: Outperform, RM5.60 from RM6)",
+      "https://www.nst.com.my/business/corporate/2026/12/1600168/updated-gamudas-rm65bil-order-book-has-room-grow"
+     ]
+    ]
+   },
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/GAMUDA-261216-1Q27-RN-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": "miss",
+   "conviction": null,
+   "prevRating": "MP",
+   "prevTp": 3.91,
+   "ticker": "SCIENTX",
+   "name": "Scientex Berhad",
+   "type": "Results Note",
+   "rating": "MP",
+   "tp": 3.28,
+   "price": 3.18,
+   "divYield": 3.77,
+   "high52": 4.0,
+   "low52": 3.17,
+   "mktSrc": "https://stockanalysis.com/quote/klse/SCIENTX/",
+   "catalyst": "1QFY27 core net profit of <b>RM130.8m (-8% YoY, -36% QoQ)</b> <b>missed</b>, at 21% of Kenanga's and 20% of consensus full-year forecasts, on <b>softer packaging sales</b>, <b>delayed property revenue recognition</b> and launches of only <b>RM240m GDV</b> against a c.RM2.8b FY27 target. Kenanga <b>cuts FY27-28F earnings by 14% and 11%</b>, widens its RNAV discount to <b>55% from 50%</b>, and <b>lowers its target to RM3.28 from RM3.91</b>, keeping <b>MARKET PERFORM</b>.",
+   "quote": "All in, we lower our SoP-derived TP from RM3.91 to RM3.28 and keep our MARKET PERFORM call.",
+   "summary": [
+    "The miss. 1QFY27 core net profit of RM130.8m made up only 21% of Kenanga's and 20% of consensus full-year forecasts. Revenue was flat YoY at RM1,165.1m (+1%) but core profit fell 8%. QoQ, revenue fell 17% and core profit 36%. Kenanga blames softer packaging sales, delayed property revenue recognition, partly from delays in obtaining Certificates of Completion and Compliance (CCC) for Southern Region projects, and slow launches. No dividend was declared; Scientex usually pays twice a year.",
+    "Packaging normalising. Packaging EBIT fell 53% QoQ and 11% YoY to RM41.3m, and margin fell to 6.2% from 12.1% in 4QFY26, after demand normalised from a high base in the two previous quarters. Cheaper inventory bought earlier has largely been used up, and utilisation fell to 56% from 61%. Kenanga expects packaging operating profit to settle at its usual RM40m-50m a quarter. It assumes Brent averages US$91 a barrel in CY26 and US$85 in CY27.",
+    "Property slower. Property EBIT fell 11% YoY to RM139.9m, with margin down to 27.8% from 30.0%. Kenanga believes higher construction costs from higher fuel prices were the likely cause. Sales were RM450m, but only RM240m of GDV was launched against an FY27 target of c.RM2.8b. Unbilled sales stood at RM2.1b at 4QFY26. Scientex has about 1,100 acres of land bank positioned for the Johor-Singapore SEZ and may expand its affordable housing into East Malaysia, particularly Sarawak.",
+    "Forecasts cut. Kenanga trims FY27 and FY28 earnings by 14% and 11% for slower launches and softer packaging demand. Core net profit is now RM524.5m for FY27 (down 15.8% from RM623.1m in FY26) and RM560.5m for FY28, against consensus of RM657.5m and RM683.3m. Dividend forecasts are 10.5 sen and 11.2 sen, yields of 3.3% and 3.5%. Kenanga sees property and packaging contributing 75:25 of net profit.",
+    "The call. The SoP target falls to RM3.28 from RM3.91. The property RNAV discount widens to 55% from 50% for the risk of further launch delays, and packaging stays at 8x FY27F PER, below Scientex's 10-year average of 11x. Kenanga says the long-term story rests on packaging scale and low costs and on affordable housing, especially in the south, and keeps MARKET PERFORM, 3.1% above RM3.18. Risks include volatile resin prices, weak packaging demand and competition from government affordable housing schemes."
+   ],
+   "flag": "Five points of caution on this row, reported as printed rather than resolved. (1) <b>No conviction language.</b> None of the search terms (top pick, sector pick, our pick, preferred, most attractive, we like, favour, favourite) appears in the note, so the Kenanga Signal reads None stated (rules/signals.md &sect;2). (2) <b>Continuity.</b> The previous target of RM3.91 and MARKET PERFORM match this board's 10 September SCIENTX row. The '21% of our forecast' is measured against Kenanga's forecast before today's cut. 130.8 / (524.5 / 0.86) is about 21.4%; against the new RM524.5m it would be about 24.9% (both computed here). (3) <b>Internal inconsistencies.</b> The SoP table labels property '50% discount to RNAV', but the RNAV table and the text use 55%. RM8,871m x 45% = RM3,992m, the SoP's property value, so 55% is what was applied and the 50% label looks stale. Segment EBIT (RM181.3m; 4QFY26 RM281.8m; 1QFY26 RM204.4m) differs slightly from income-statement EBIT (RM181.6m; RM285.2m; RM204.1m). The cover says 'net profit declined by 8%' YoY; the table shows net profit -9% and core net profit -8%. The NPV column sums to RM6,289m against the printed RM6,291m. The SoP uses 1,551m shares against 1,556.3m on the cover. 'USD-MYR... in 3QCY26 versus 2QCY26' does not line up exactly with Scientex's August-October quarter. The cover's 'a delayed in property' is a typo. (4) <b>Arithmetic (computed here).</b> RM1,093m + RM3,992m = RM5,085m; / 1,551m shares = RM3.28. Total return is about 3.1% upside plus a 3.3% yield, roughly 6.4%, inside the MARKET PERFORM band. The share price sits RM0.01 above Kenanga's 52-week low of RM3.17. (5) <b>Material context and market data.</b> The Star's 16 December 'Trading ideas' recap reports net profit of RM130.5m, down 8.7% YoY, against Kenanga's RM130.4m and -9%. The difference is small and the basis is not stated. The same recap reports that Scientex targets another 50,000 affordable homes over seven years, with annual launches raised to 7,000 units and its price ceiling to RM750,000. That is not in Kenanga's note. stockanalysis.com, not Kenanga, gives a close of RM3.18 (labelled 15 December, previous close RM3.29), a 52-week range of RM3.17-4.00 matching Kenanga's, and a 3.77% yield on RM0.12 of dividends. The price column uses Kenanga's RM3.18.",
+   "analyst": {
+    "v": null,
+    "house": null,
+    "date": null,
+    "opp": false,
+    "note": "<b>Checked because the result missed expectations.</b> <b>No named non-Kenanga house was found with a dated, publicly retrievable call responding to the 1QFY27 results</b>, so this row's Analyst Signal reads <b>None stated</b>. Searches of The Edge, The Star, NST, The Sun and Business Today found only reports of Kenanga's own call (Business Today, 16 Dec) and The Star's 16 December results recap, which names no house. Scientex's investor-relations analyst-report page, where the 10 September row found the June 2026 notes, timed out in this run. <b>On divergence:</b> the 10 September row set the marker on TA Securities' and Affin Hwang's June 2026 BUY calls. Those notes are six months old, predate both the FY26 and 1QFY27 results, and were not re-read in this run, so the marker is <b>not carried forward</b> rather than inferred. <b>None of the nine houses</b> yielded a retrievable call in this run. <b>None stated means no conviction language was found in accessible sources, not that no house holds a view.</b>",
+    "cites": [
+     [
+      "The Star, 16 Dec 2026 &mdash; &lsquo;Trading ideas: ... Gamuda, Scientex ...&rsquo; (results recap, no house calls)",
+      "https://www.thestar.com.my/business/business-news/2026/12/16/trading-ideas-genting-cb-industrial-chin-hin-es-sunlogy-landmarks-bintai-kinden-gamuda-scientex-apollo-johan-marine--general-sns-network"
+     ]
+    ]
+   },
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/SCIENTX-261216-1QFY27-RN-Kenanga.pdf"
+  }
+ ]
+}
