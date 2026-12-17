@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T22:57:59.444Z",
+ "generatedAt": "2026-12-17T06:54:54.693Z",
  "dates": [
   "2026-08-24",
   "2026-08-26",
@@ -68,10 +68,11 @@
   "2026-12-10",
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
- "rows": 294,
- "verified": 293,
+ "rows": 295,
+ "verified": 294,
  "checksRun": [
   "C01-parse",
   "C02-schema",
@@ -1418,6 +1419,12 @@
    "date": "2026-12-16",
    "row": "SCIENTX",
    "msg": "Five points of caution on this row, reported as printed rather than resolved. (1) <b>No conviction language.</b> None of the search terms (top pick, sector pick, our pick, preferred, most attractive, we like, favour, favourite) appears in the note, so the Kenanga Signal reads None stated (rules/signals.md &sect;2). (2) <b>Continuity.</b> The previous target of RM3.91 and MARKET PERFORM match this board's 10 September SCIENTX row. The '21% of our forecast' is measured against Kenanga's forecast before today's cut. 130.8 / (524.5 / 0.86) is about 21.4%; against the new RM524.5m it would be about 24.9% (both computed here). (3) <b>Internal inconsistencies.</b> The SoP table labels property '50% discount to RNAV', but the RNAV table and the text use 55%. RM8,871m x 45% = RM3,992m, the SoP's property value, so 55% is what was applied and the 50% label looks stale. Segment EBIT (RM181.3m; 4QFY26 RM281.8m; 1QFY26 RM204.4m) differs slightly from income-statement EBIT (RM181.6m; RM285.2m; RM204.1m). The cover says 'net profit declined by 8%' YoY; the table shows net profit -9% and core net profit -8%. The NPV column sums to RM6,289m against the printed RM6,291m. The SoP uses 1,551m shares against 1,556.3m on the cover. 'USD-MYR... in 3QCY26 versus 2QCY26' does not line up exactly with Scientex's August-October quarter. The cover's 'a delayed in property' is a typo. (4) <b>Arithmetic (computed here).</b> RM1,093m + RM3,992m = RM5,085m; / 1,551m shares = RM3.28. Total return is about 3.1% upside plus a 3.3% yield, roughly 6.4%, inside the MARKET PERFORM band. The share price sits RM0.01 above Kenanga's 52-week low of RM3.17. (5) <b>Material context and market data.</b> The Star's 16 December 'Trading ideas' recap reports net profit of RM130.5m, down 8.7% YoY, against Kenanga's RM130.4m and -9%. The difference is small and the basis is not stated. The same recap reports that Scientex targets another 50,000 affordable homes over seven years, with annual launches raised to 7,000 units and its price ceiling to RM750,000. That is not in Kenanga's note. stockanalysis.com, not Kenanga, gives a close of RM3.18 (labelled 15 December, previous close RM3.29), a 52-week range of RM3.17-4.00 matching Kenanga's, and a 3.77% yield on RM0.12 of dividends. The price column uses Kenanga's RM3.18."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-17",
+   "row": "TOPGLOV",
+   "msg": "Seven points of caution on this row, reported as printed rather than resolved. (1) <b>No conviction language.</b> The only search hit is 'unfavourable changes in tariffs' in the risks list, which is not a pick declaration, so the Kenanga Signal reads None stated (rules/signals.md &sect;2). (2) <b>Price printed two ways.</b> RM0.87 on the cover and RM0.865 in the peer table, whose -14.5% upside uses RM0.865; the row uses the cover's RM0.87 (-14.9%, computed here). stockanalysis.com, not Kenanga, gives a 16 December close of RM0.865, and Kenanga's RM6,935.7m market cap on 8,018.2m shares also reconciles to 86.5 sen (computed here). (3) <b>QoQ drivers do not multiply out.</b> ASP -12% and volume +10% give about -3.2% (computed here), against the -1.1% revenue change. Mix or currency may explain it; the note does not say. (4) <b>Tax wording.</b> The text says core profit fell 'despite a lower effective tax rate of 11%'. The 11.4% is lower than 1QFY26's 14.1% but higher than 4QFY26's -23.1% (a credit), which is the QoQ comparison the sentence sits in. (5) <b>Figures that differ from the 7 October note, not reconciled in today's note.</b> October estimated a RM100/month minimum-wage rise at about 5% of net profit; today a RM300/month rise is put at 9% of FY28F, both offset by the same USD0.20 ASP rise. October had nitrile rising to USD1,100/MT from USD950/MT; today it retreats to USD1,200/tonne from USD1,400/tonne, implying an intervening rise this board did not record. The peer table now shows HARTA UNDERPERFORM at RM0.95 and KOSSAN MARKET PERFORM at RM1.30, against MARKET PERFORM RM1.14 and OUTPERFORM RM1.50 on the 7 October row; those changes come from notes not on this row. (6) <b>Wording.</b> 'customer may wait and see since 1QFY27 sales volume indicate a surge in orders' is printed as is; this row reads it as pre-buying having pulled demand forward, which is an interpretation. The rotated price-chart text on page 1 did not extract and was not read. (7) <b>Material context and market data (not from Kenanga).</b> The Edge Malaysia (16 Dec) reports 1QFY27 net profit of RM106.44m, nearly tripled from RM38.58m, on higher volume, better margins and production efficiency, matching Kenanga's RM106.4m. It also reports plans to add capacity in Vietnam (converted lines from end-February 2027) and Thailand (new lines from April), where energy costs are 30-40% cheaper, keeping installed capacity at 95b gloves but raising running capacity to 78b pieces by end-FY27 from 72b, with a sales target of about 58b pieces. Kenanga's note does not mention the Vietnam and Thailand plans. stockanalysis.com gives a 52-week range of RM0.53-1.01, matching Kenanga's, and a 1.73% yield on RM0.02 of dividends; Kenanga's own FY27F net yield is 2.2%."
   }
  ],
  "verdict": "PASS"
