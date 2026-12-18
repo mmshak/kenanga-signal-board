@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T06:13:18.478Z",
+ "generatedAt": "2026-12-18T20:30:00.434Z",
  "dates": [
   "2026-08-24",
   "2026-08-26",
@@ -69,10 +69,11 @@
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ],
- "rows": 295,
- "verified": 294,
+ "rows": 299,
+ "verified": 298,
  "checksRun": [
   "C01-parse",
   "C02-schema",
@@ -1425,6 +1426,30 @@
    "date": "2026-12-17",
    "row": "TOPGLOV",
    "msg": "Seven points of caution on this row, reported as printed rather than resolved. (1) <b>No conviction language.</b> The only search hit is 'unfavourable changes in tariffs' in the risks list, which is not a pick declaration, so the Kenanga Signal reads None stated (rules/signals.md &sect;2). (2) <b>Price printed two ways.</b> RM0.87 on the cover and RM0.865 in the peer table, whose -14.5% upside uses RM0.865; the row uses the cover's RM0.87 (-14.9%, computed here). stockanalysis.com, not Kenanga, gives a 16 December close of RM0.865, and Kenanga's RM6,935.7m market cap on 8,018.2m shares also reconciles to 86.5 sen (computed here). (3) <b>QoQ drivers do not multiply out.</b> ASP -12% and volume +10% give about -3.2% (computed here), against the -1.1% revenue change. Mix or currency may explain it; the note does not say. (4) <b>Tax wording.</b> The text says core profit fell 'despite a lower effective tax rate of 11%'. The 11.4% is lower than 1QFY26's 14.1% but higher than 4QFY26's -23.1% (a credit), which is the QoQ comparison the sentence sits in. (5) <b>Figures that differ from the 7 October note, not reconciled in today's note.</b> October estimated a RM100/month minimum-wage rise at about 5% of net profit; today a RM300/month rise is put at 9% of FY28F, both offset by the same USD0.20 ASP rise. October had nitrile rising to USD1,100/MT from USD950/MT; today it retreats to USD1,200/tonne from USD1,400/tonne, implying an intervening rise this board did not record. The peer table now shows HARTA UNDERPERFORM at RM0.95 and KOSSAN MARKET PERFORM at RM1.30, against MARKET PERFORM RM1.14 and OUTPERFORM RM1.50 on the 7 October row; those changes come from notes not on this row. (6) <b>Wording.</b> 'customer may wait and see since 1QFY27 sales volume indicate a surge in orders' is printed as is; this row reads it as pre-buying having pulled demand forward, which is an interpretation. The rotated price-chart text on page 1 did not extract and was not read. (7) <b>Material context and market data (not from Kenanga).</b> The Edge Malaysia (16 Dec) reports 1QFY27 net profit of RM106.44m, nearly tripled from RM38.58m, on higher volume, better margins and production efficiency, matching Kenanga's RM106.4m. It also reports plans to add capacity in Vietnam (converted lines from end-February 2027) and Thailand (new lines from April), where energy costs are 30-40% cheaper, keeping installed capacity at 95b gloves but raising running capacity to 78b pieces by end-FY27 from 72b, with a sales target of about 58b pieces. Kenanga's note does not mention the Vietnam and Thailand plans. stockanalysis.com gives a 52-week range of RM0.53-1.01, matching Kenanga's, and a 1.73% yield on RM0.02 of dividends; Kenanga's own FY27F net yield is 2.2%."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-18",
+   "row": "NESTLE",
+   "msg": "Five points of caution on this row, reported as printed rather than resolved. (1) <b>No pick declaration.</b> The investment case reads 'We like NESTLE for: (i) its strong brand portfolio...', the same wording this board did not treat as a pick on 28 October (rules/signals.md &sect;2). The 'favour' search hits 'a favourable exit valuation' and 'a favourable opportunity to accumulate', which describe the deal and the valuation, not a pick. No other search term (top pick, sector pick, our pick, preferred, most attractive, favourite) appears. The Kenanga Signal reads None stated. (2) <b>OUTPERFORM depends on the special dividend.</b> Upside to RM101.10 is 2.5%. Adding the peer table's 2.8% FY26F net yield gives about 5.3%, inside Kenanga's -5% to 10% MARKET PERFORM band. Only with the 8.1% FY27F yield, which includes the RM5.04 special DPS, is the expected total return about 10.6%, above the 10% OUTPERFORM line (all computed here). The note does not say which yield it uses, and the special dividend is presumably payable only once the disposal completes, slated for 3QCY27 (an inference; the note does not give a payment date). (3) <b>Premium range.</b> On Kenanga's RM1.0b-RM1.2b valuation, RM1.8b is a 50-80% premium (computed here), not the 55-78% printed. The Star (18 December) gives the independent valuer, PricewaterhouseCoopers Capital, an indicative RM1.01b-RM1.17b range, which gives about 54-78% (computed here). That is closer to Kenanga's 55-78%, but the 55% end still does not reconcile exactly; the note does not show its basis. The Edge reports current gearing of 1.37x falling to 0.68x pro forma, matching Kenanga's 0.68x and its 1.4x FY25 net gearing. (4) <b>Small internal differences.</b> The text gives the share price fall as 'c.14%' YTD; the cover shows -13.5%. NESTLE's ROE is 117.2% in the peer table and 112.9% for FY26F in the ratios table. Kenanga's market cap of RM23,121.7m on 234.5m shares reconciles to RM98.60 (computed here). (5) <b>Peer table against this board.</b> Targets match this board's latest rows for 99SMART (RM3.35), AEON (RM1.14), FFB (RM1.96), F&amp;N (RM23.50), MRDIY (RM1.42), PWROOT (RM1.32) and KAREX (RM0.59). PADINI is now UNDERPERFORM at RM0.88, against MARKET PERFORM at RM1.22 on this board's 28 August row, and QL's target is RM4.40, against RM4.50 on 27 August. Those changes come from notes not on this board. <b>Market data (not from Kenanga):</b> stockanalysis.com shows RM98.60 as the 17 December close (the note's price) and RM98.90 on 18 December, a 52-week range of RM88.70-122.20 (matching the cover) and a 2.22% yield on RM2.20 of dividends. Charts are images and were not read."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-18",
+   "row": "MY Bond Market Weekly",
+   "msg": "Five points of caution on this row, reported as printed rather than resolved. (1) <b>Auction table and text disagree.</b> The text calls the 15-year MGII 9/41 reopening 'the first auction of 2027'. Table 3, titled '2027 Auction Calendar', lists that reopening under December, beside the 3 December 30-year MGS 12/56 result (2.05x bid-to-cover on the RM3.0b tender, RM5.0b with private placement, at 4.305%, matching this board's 4 December row), and lists a new 7-year MGS and a new 30-year MGII under January. This row follows the text. (2) <b>2026 issuance mix differs from the 4 December row.</b> Table 2 shows 2026 MGS reopenings of RM66.0b and new issues of RM25.5b, and GII of RM73.5b and RM20.0b, totalling RM185.0b (reconciles to the text). The 4 December row recorded RM70.0b, RM20.0b, RM70.5b and RM15.0b, totalling RM175.5b (computed here). The RM5.0b 30-year MGS 12/56 accounts for part of the rise, but the shift between reopenings and new issues is not explained in either note. (3) <b>Computed spread.</b> The MGS-UST spread is derived here from Table 4, not printed. (4) <b>Not in the 'Ideas of the Day' line.</b> This note is in today's published bundle but not in the digest's Ideas of the Day, so it is included on the authority of the bundle contents (rules/signals.md &sect;1). (5) Pages 2-3 carry a '6 S' date fragment, and the publisher block shows a Level 12 address, as in earlier weeks. Graphs 1-7 are images and were not read. The conviction search finds nothing. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-18",
+   "row": "Ringgit Weekly",
+   "msg": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>Direction of the technical bias.</b> 'Neutral to bearish bias persists on today's trading' does not say whether it refers to USDMYR or the ringgit. Table 1's short-term symbol is neutral (&#9644;) and its long-term symbol bullish for the dollar (&#9650;). The symbols were read from extracted text, not the rendered page. (2) <b>Weekly range.</b> The stated range of 4.174-4.183 does not include last week's 4.147 close (Table 2), so the week presumably opened above 4.174, an inference. (3) Graphs 1-3 are images and were not read. The conviction search finds nothing. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
+  },
+  {
+   "id": "C09-flag",
+   "date": "2026-12-18",
+   "row": "MY External Trade (Nov-26)",
+   "msg": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>Not in the 'Ideas of the Day' line.</b> This note is in today's published bundle but not in the digest's Ideas of the Day, so it is included on the authority of the bundle contents (rules/signals.md &sect;1). (2) <b>August 2026 figures differ from this board's 21 September row.</b> Table 1 now shows August exports at 45.4% (21 September: 45.5%), agriculture at -21.6% (-21.4%), capital goods imports at 37.2% (37.4%) and consumption goods at -1.7% (-1.6%). Manufacturing (50.4%), mining (43.3%), imports (41.1%), intermediate goods (50.5%) and the RM28.1b surplus are unchanged. The 21 September row noted that the August text said exports 'marginally outpaced' June's 45.4% while its table showed June at 45.5%. The new table shows June 45.5% and August 45.4%. The source is DOSM's preliminary release, so these are presumably statistical revisions (an inference); neither note says so. (3) <b>Figures not in the table.</b> Export value (RM236.9b), the E&amp;E share, product and destination growth rates, the YTD 40.7% and the SIA chip-sales figure appear only in the text and cannot be checked against Table 1. The intermediate-goods share of imports jumps to 55.5% from 48.2% while its growth eases; this is printed as is. Graphs 1-2 are images and were not read. The conviction search finds nothing. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought."
   }
  ],
  "verdict": "PASS"

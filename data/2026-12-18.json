@@ -1,0 +1,315 @@
+{
+ "date": "2026-12-18",
+ "schema": 1,
+ "daily": {
+  "klci": 1511.6,
+  "chg": -1.04,
+  "pct": -0.07,
+  "inst": 152.2,
+  "instPct": 35.2,
+  "retail": 102.3,
+  "retailPct": 27.8,
+  "foreign": -254.5,
+  "foreignPct": 37.0,
+  "ideas": "Company Update: NESTLE; Rating Summary; Economic Viewpoint: Ringgit Weekly Outlook",
+  "news": [
+   {
+    "h": "Hextar Tech's Ong Choo Meng trims indirect stake for RM65m",
+    "body": "Hextar Technologies Solutions Bhd's group chief executive officer and executive director Datuk Ong Choo Meng sold a 2.74% equity stake in a direct business transaction on Tuesday (15 December). In separate bourse filings on Thursday, Hextar Technologies noted that Ong disposed of 56.3m indirect shares through investment vehicle Hextar Holdings Sdn Bhd. (The Edge Malaysia)",
+    "takeaways": [
+     "Hextar Technologies' group CEO has cut his indirect stake in the company.",
+     "Datuk Ong Choo Meng, also an executive director, sold a 2.74% equity stake in a direct business transaction on Tuesday, 15 December.",
+     "He disposed of 56.3m indirect shares through his investment vehicle, Hextar Holdings Sdn Bhd.",
+     "The headline puts the sale at RM65m. The digest body gives no price per share and does not name the buyer.",
+     "This board holds no Kenanga coverage of Hextar Technologies. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Binastra confident of another 'stellar year' as 3Q profit hits new high",
+    "body": "Binastra Corp Bhd's latest quarterly earnings hit a fresh high as its construction business benefited from higher contributions from conventional construction and data centre projects. Net profit for the third quarter ended 31 October 2026 jumped 39% to RM51.1m from RM36.9m a year earlier, with revenue more than doubling to RM748m from RM371.5m. (The Edge Malaysia)",
+    "takeaways": [
+     "Binastra's quarterly earnings reached a record, and the company expects another 'stellar year', per the headline.",
+     "Net profit for the third quarter ended 31 October 2026 rose 39% to RM51.1m from RM36.9m a year earlier.",
+     "Revenue more than doubled to RM748m from RM371.5m.",
+     "Higher contributions from conventional construction and data centre projects drove the result. The digest gives no order-book figure.",
+     "This board holds no Kenanga coverage of Binastra. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "MyNews wraps up FY2026 with flat 4Q earnings as rising costs weigh",
+    "body": "MyNews Holdings Bhd's net profit was flat for the final quarter of its financial year 2026, as higher operating expenses ate into improved gross profit. Net profit for the three months ended 31 October 2026 (4QFY2026) came in at RM5.2m, against RM5.3m a year earlier. (The Edge Malaysia)",
+    "takeaways": [
+     "MyNews ended FY2026 with flat fourth-quarter earnings.",
+     "Net profit for 4QFY2026, the three months ended 31 October 2026, was RM5.2m against RM5.3m a year earlier.",
+     "Gross profit improved, but higher operating expenses absorbed the gain.",
+     "The digest gives no revenue or full-year figures and no dividend.",
+     "This board holds no Kenanga coverage of MyNews. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "WTS Capital partners with Rafay Systems to launch Malaysia's AI token factory",
+    "body": "WTS Capital Bhd, formerly known as Systech Bhd, said its wholly owned subsidiary Systech Digital Solutions Sdn Bhd is collaborating with Dell technology partner Rafay Systems to roll out an AI token factory in Malaysia. Token factory offerings let customers consume AI models as needed and pay only for the tokens they consume. (The Edge Malaysia)",
+    "takeaways": [
+     "WTS Capital, formerly Systech, is launching an AI 'token factory' in Malaysia.",
+     "Its wholly owned subsidiary Systech Digital Solutions is working with Rafay Systems, which the digest describes as a Dell technology partner.",
+     "Token factory offerings let customers use AI models on demand and pay only for the tokens they consume.",
+     "Tokens are the units of information that AI models process or generate. The digest gives no investment amount, revenue target or launch date.",
+     "This board holds no Kenanga coverage of WTS Capital. Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Revenue IF scraps rights issue amid market downturn",
+    "body": "Revenue IF Bhd said on Thursday it is scrapping a proposed rights issue with warrants amid a broader market downturn. This follows the resignation of TA Securities Holdings Bhd as the principal adviser and underwriter for the fundraising, which was announced in February 2025. (The Edge Malaysia)",
+    "takeaways": [
+     "Revenue IF has abandoned a proposed rights issue with warrants.",
+     "It cited a broader market downturn when it announced the decision on Thursday.",
+     "The move follows the resignation of TA Securities Holdings as principal adviser and underwriter for the exercise.",
+     "The fundraising was first announced in February 2025. The digest gives no size for the proposed issue.",
+     "This board holds no Kenanga coverage of Revenue IF. Digest context only; sourced to The Edge Malaysia."
+    ]
+   }
+  ],
+  "macro": [
+   {
+    "h": "China hints at potential foreign subsidy probes against EU firms",
+    "region": "Global",
+    "body": "China's commerce ministry hinted at potential foreign subsidy investigations against EU firms during a regular press briefing on Thursday. (The Edge Malaysia)",
+    "takeaways": [
+     "China has signalled that it may investigate EU firms over foreign subsidies.",
+     "The hint came from China's commerce ministry.",
+     "It was made at a regular press briefing on Thursday.",
+     "The digest names no firms or sectors and gives no timetable.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Malaysia cautious over external risks to 2027 growth, yet to see slowdown in orders \u2014 Anwar",
+    "region": "Malaysia",
+    "body": "Malaysia remains cautious over potential external challenges to its economic growth in 2027, particularly developments involving United States microchip curbs and concerns surrounding artificial intelligence (AI)-related assets, said Prime Minister Datuk Seri Anwar Ibrahim. (The Edge Malaysia)",
+    "takeaways": [
+     "Malaysia remains cautious about external risks to its 2027 growth, the Prime Minister said.",
+     "Datuk Seri Anwar Ibrahim named US microchip curbs as a particular concern.",
+     "He also cited concerns surrounding AI-related assets.",
+     "Per the headline, Malaysia has not yet seen a slowdown in orders. The digest gives no growth forecast.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Nga: Housing Ministry resolved 1,647 sick, abandoned projects worth RM153b",
+    "region": "Malaysia",
+    "body": "Nearly 200,000 homebuyers have benefitted from the resolution of 1,647 delayed and abandoned housing projects, involving properties worth RM153 billion, over the past four years. (The Edge Malaysia)",
+    "takeaways": [
+     "The Housing Ministry says it has resolved 1,647 delayed and abandoned housing projects.",
+     "The projects involve properties worth RM153 billion.",
+     "Nearly 200,000 homebuyers have benefited.",
+     "The resolutions came over the past four years. The figures are attributed to Nga, per the headline.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "German firms in Malaysia step up investment and hiring plans amid improved outlook, survey shows",
+    "region": "Malaysia",
+    "body": "German companies operating in Malaysia are more optimistic about the country's economic outlook, with more firms planning to increase investment and hiring over the next 12 months, according to a survey. (The Edge Malaysia)",
+    "takeaways": [
+     "German companies in Malaysia are more optimistic about the economic outlook, a survey shows.",
+     "More firms plan to increase investment over the next 12 months.",
+     "More firms also plan to increase hiring over the same period.",
+     "The digest does not name the survey's publisher or give its percentages.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Philippine central bank raises key interest rate by 25 basis points to curb inflation",
+    "region": "Asia Pacific",
+    "body": "The Philippine central bank raised its key interest rate for the fifth consecutive time on Thursday, announcing a 25-basis-point hike to 5.75% in a bid to tame inflation. (The Edge Malaysia)",
+    "takeaways": [
+     "The Philippine central bank raised its key interest rate again.",
+     "The 25-basis-point hike takes the rate to 5.75%.",
+     "It was the fifth consecutive increase, announced on Thursday.",
+     "The stated aim is to tame inflation. The digest gives no inflation figure.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "US weekly jobless claims lowest in more than 57 years",
+    "region": "Americas",
+    "body": "The number of Americans filing new claims for unemployment benefits dropped last week to the lowest level in more than 57 years, suggesting a rebound in non-farm payrolls after November's surprise decline. (The Edge Malaysia)",
+    "takeaways": [
+     "New US claims for unemployment benefits fell to their lowest level in more than 57 years.",
+     "The drop was in the latest week.",
+     "It suggests non-farm payrolls may rebound.",
+     "Payrolls fell unexpectedly in November. The digest does not give the claims figure; Kenanga's Ringgit note today lists the previous reading as 181.0k.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "Fed's Hammack says 'a few more' rate hikes needed",
+    "region": "Americas",
+    "body": "Federal Reserve Bank of Cleveland President Beth Hammack said Thursday she sees more rate increases ahead for the central bank. (Reuters)",
+    "takeaways": [
+     "A Fed official has signalled that more US rate hikes are ahead.",
+     "Beth Hammack, president of the Federal Reserve Bank of Cleveland, made the remarks on Thursday.",
+     "Per the headline, she said 'a few more' hikes are needed.",
+     "Kenanga's Bond note today cites Hammack and Musalem as reinforcing expectations of further tightening, while keeping its own view that December was the final hike.",
+     "Digest context only; sourced to Reuters."
+    ]
+   },
+   {
+    "h": "ECB raises interest rates again under 'cloud of uncertainty'",
+    "region": "Europe",
+    "body": "The European Central Bank raised interest rates on Thursday to combat an energy-induced inflation surge and kept the door open to further tightening, warning that price growth could turn out higher, even if risks were more balanced. (The Edge Malaysia)",
+    "takeaways": [
+     "The European Central Bank raised interest rates again on Thursday.",
+     "It is responding to an energy-induced surge in inflation.",
+     "It left the door open to further tightening, warning that price growth could turn out higher.",
+     "It described risks as more balanced. The digest gives no rate level; Kenanga's Ringgit note today puts the hike at 25bps to 2.75%.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   },
+   {
+    "h": "UK's Burnham unveils 10-year plan to reshape Britain, bring back 'hope'",
+    "region": "Europe",
+    "body": "Prime Minister Andy Burnham unveiled his 10-year plan to reshape Britain on Thursday, signalling his desire for greater state intervention to reboot a country he says has lacked direction and failed its people for more than a decade. (The Edge Malaysia)",
+    "takeaways": [
+     "UK Prime Minister Andy Burnham has unveiled a 10-year plan to reshape Britain.",
+     "The plan was announced on Thursday.",
+     "It signals his desire for greater state intervention.",
+     "He says the country has lacked direction and failed its people for more than a decade. The digest gives no spending figures.",
+     "Digest context only; sourced to The Edge Malaysia."
+    ]
+   }
+  ],
+  "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/Kenanga-Today-261218-Kenanga.pdf"
+ },
+ "reports": [
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": "OP",
+   "prevTp": 103.9,
+   "ticker": "NESTLE",
+   "name": "Nestl&eacute; (Malaysia) Berhad",
+   "type": "Company Updates",
+   "rating": "OP",
+   "tp": 101.1,
+   "price": 98.6,
+   "divYield": 2.22,
+   "high52": 122.2,
+   "low52": 88.7,
+   "mktSrc": "https://stockanalysis.com/quote/klse/NESTLE/",
+   "catalyst": "Nestl&eacute; Malaysia is <b>selling its ice cream business to Froneri for RM1.8b in cash</b>, in line with its parent's global exit from ice cream. Kenanga calls the price, a <b>55-78% premium to the independent valuation</b> and about 35x annualised 9MFY26 earnings, a favourable exit. Most of the proceeds go to a <b>special dividend of RM5.04 a share</b> (about 5%), and the rest to debt repayment. Kenanga <b>trims FY27F core earnings by 1.4%</b>, <b>cuts its target to RM101.10 from RM103.90</b> and <b>reiterates OUTPERFORM</b>.",
+   "quote": "Reiterate OUTPERFORM with a lower TP of RM101.10 (from RM103.90).",
+   "summary": [
+    "The call. Kenanga reiterates OUTPERFORM and lowers its DCF target to RM101.10 from RM103.90 (WACC 5.3% and terminal growth 2%, both unchanged; three-star ESG rating, so no ESG adjustment). The target is 2.5% above the RM98.60 price. The previous OUTPERFORM and RM103.90 match this board's 28 October NESTLE row. FY26F core net profit is kept at RM703m. FY27F is cut 1.4% to RM708m, from the RM718m on the 28 October row (reconciles, computed here), against consensus of RM706m. FY27F NDPS rises to 794 sen to include the special dividend, an 8.1% net yield (see flag).",
+    "The deal. Nestl&eacute; Malaysia is selling its ice cream business to Froneri, a joint venture between its ultimate parent Nestl&eacute; S.A. and PAI Partners, for RM1.8b in cash. Completion is slated for 3QCY27. The sale covers the manufacturing operations in Chembong, Negeri Sembilan, plus marketing and distribution in Malaysia and regional export markets. It follows the February 2026 announcement and the parent's strategy of exiting ice cream, leaving Nestl&eacute; Malaysia focused on core brands such as Milo, Maggi and Nescafe.",
+    "The price. Kenanga says the consideration is a 55-78% premium to an independent valuation of RM1.0b-RM1.2b (see flag). It implies 44x FY25 PER and 35x annualised 9MFY26 PER, the upper end of Farm Fresh's acquisitions of Inside Scoop (34x), Sin Wah (10x) and Amelia Ice Cream (19x). Ice cream net profit more than halved between FY23 (RM100.1m) and FY25 (RM41.1m) on boycott-related weakness, cheaper rivals, higher marketing spend and cocoa costs. Its net margin premium over the group narrowed from 9.6ppt in FY23 to 0.7ppt in 9MFY26.",
+    "Capital efficiency. Over FY23-25 the ice cream business took 22-32% of group capex but contributed only about 8% of FY25 group net profit. Its ROE fell from 38% to 12%, against a group average of 88%. Kenanga says the sale lets Nestl&eacute; Malaysia exit a capital-intensive business with diminishing returns and redirect investment to its core. Of the RM1.58b net proceeds, after an estimated RM220m in transaction expenses, RM1,181.9m funds the RM5.04 special DPS. That is almost the whole estimated RM1.2b one-off gain. The remaining RM398.1m repays debt, which Kenanga says halves gearing to 0.68x on the FY25 balance sheet and supports the recently announced >RM1b 2027-2030 investment programme, mainly at the Maggi and Milo factories.",
+    "Forecast basis, case and risks. Kenanga assumes RM50m-RM55m of annual ice cream earnings and completion at end-3QFY27, so FY27F loses three months of ice cream earnings, partly offset by interest savings. It excludes the RM1.2b gain from core earnings; reported FY27F net profit is RM1,890m. Its case rests on Nestl&eacute; Malaysia's strong brand portfolio and the inelastic demand for staple food and beverages. After a roughly 14% fall YTD, it says the stock trades about 1.5SD below its 5-year mean valuation, a favourable opportunity to accumulate. Risks: a sharp rise in commodity prices, a weaker ringgit raising imported raw-material costs, and consumers trading down."
+   ],
+   "flag": "Five points of caution on this row, reported as printed rather than resolved. (1) <b>No pick declaration.</b> The investment case reads 'We like NESTLE for: (i) its strong brand portfolio...', the same wording this board did not treat as a pick on 28 October (rules/signals.md &sect;2). The 'favour' search hits 'a favourable exit valuation' and 'a favourable opportunity to accumulate', which describe the deal and the valuation, not a pick. No other search term (top pick, sector pick, our pick, preferred, most attractive, favourite) appears. The Kenanga Signal reads None stated. (2) <b>OUTPERFORM depends on the special dividend.</b> Upside to RM101.10 is 2.5%. Adding the peer table's 2.8% FY26F net yield gives about 5.3%, inside Kenanga's -5% to 10% MARKET PERFORM band. Only with the 8.1% FY27F yield, which includes the RM5.04 special DPS, is the expected total return about 10.6%, above the 10% OUTPERFORM line (all computed here). The note does not say which yield it uses, and the special dividend is presumably payable only once the disposal completes, slated for 3QCY27 (an inference; the note does not give a payment date). (3) <b>Premium range.</b> On Kenanga's RM1.0b-RM1.2b valuation, RM1.8b is a 50-80% premium (computed here), not the 55-78% printed. The Star (18 December) gives the independent valuer, PricewaterhouseCoopers Capital, an indicative RM1.01b-RM1.17b range, which gives about 54-78% (computed here). That is closer to Kenanga's 55-78%, but the 55% end still does not reconcile exactly; the note does not show its basis. The Edge reports current gearing of 1.37x falling to 0.68x pro forma, matching Kenanga's 0.68x and its 1.4x FY25 net gearing. (4) <b>Small internal differences.</b> The text gives the share price fall as 'c.14%' YTD; the cover shows -13.5%. NESTLE's ROE is 117.2% in the peer table and 112.9% for FY26F in the ratios table. Kenanga's market cap of RM23,121.7m on 234.5m shares reconciles to RM98.60 (computed here). (5) <b>Peer table against this board.</b> Targets match this board's latest rows for 99SMART (RM3.35), AEON (RM1.14), FFB (RM1.96), F&amp;N (RM23.50), MRDIY (RM1.42), PWROOT (RM1.32) and KAREX (RM0.59). PADINI is now UNDERPERFORM at RM0.88, against MARKET PERFORM at RM1.22 on this board's 28 August row, and QL's target is RM4.40, against RM4.50 on 27 August. Those changes come from notes not on this board. <b>Market data (not from Kenanga):</b> stockanalysis.com shows RM98.60 as the 17 December close (the note's price) and RM98.90 on 18 December, a 52-week range of RM88.70-122.20 (matching the cover) and a 2.22% yield on RM2.20 of dividends. Charts are images and were not read.",
+   "analyst": {
+    "v": null,
+    "house": "CIMB Securities",
+    "date": "18 Dec 2026",
+    "opp": false,
+    "note": "<b>Checked because the row carries a target-price cut and a material corporate exercise.</b> The most recent dated call from a named house among the nine this board searches, read in full in this run, is <b>CIMB Securities</b>, reported by The Edge on <b>18 December 2026</b>, the same day as this note. CIMB keeps a <b>buy</b> call and an unchanged <b>RM118</b> target, about 16.7% above Kenanga's RM101.10 (computed here). It calls the premium 'the strongest indication of favourable sale terms' but says 'We are neutral on the disposal', citing long-term EPS dilution. That is not pick language, so the Analyst Signal reads <b>None stated</b>. CIMB's buy is the same direction as Kenanga's OUTPERFORM, so the divergence marker is not set. <b>Maybank Investment Bank</b>, whose 28 October buy call at RM122.80 sits on this board's earlier NESTLE row, is the deal's <b>principal adviser</b> (The Edge, The Star). No post-deal Maybank rating was found. A Business Today analyst round-up of 18 December returned HTTP 403 and was not read. A search summary pointed to an MBSB Research sell call from February 2026; MBSB is outside the nine houses, the call predates the deal terms, and the article was not read, so it is not used. <b>One of the nine houses</b> (CIMB) yielded a dated, publicly retrievable call in this run; the other eight did not. <b>None stated means no conviction language was found in accessible sources, not that no house holds a view.</b>",
+    "cites": [
+     [
+      "The Edge (via KLSE Screener), 18 Dec 2026 &mdash; &lsquo;Nestl&eacute; Malaysia&rsquo;s RM1.8b ice cream exit could bring more than RM5 special dividend &mdash; analysts&rsquo; (CIMB: buy, RM118 unchanged)",
+      "https://www.klsescreener.com/v2/news/view/1843902/nestle-malaysia-s-rm1-8b-ice-cream-exit-could-bring-more-than-rm5-special-dividend-analysts"
+     ]
+    ]
+   },
+   "crossCheck": {
+    "note": "<b>The company's announcement matches Kenanga's deal figures.</b> The Edge (dateline 17 December) reports the RM1.8b sale, net proceeds of RM1.58b, a proposed special dividend of about RM5.04 a share, and gearing falling to 0.68x from 1.37x, with completion expected by 3Q 2027. The deal is a related-party transaction and needs the approval of non-interested shareholders at a general meeting. Maybank Investment Bank is principal adviser and UOB Kay Hian independent adviser. The Star (18 December) gives the base cash consideration as RM1.8bil and PricewaterhouseCoopers Capital's indicative valuation as RM1.01bil-RM1.17bil (see flag).",
+    "cites": [
+     [
+      "The Edge Malaysia, 17 Dec 2026 &mdash; &lsquo;Nestle Malaysia to sell ice cream business for RM1.8 bil, special dividend incoming&rsquo;",
+      "https://theedgemalaysia.com/node/830121"
+     ],
+     [
+      "The Star, 18 Dec 2026 &mdash; &lsquo;Nestle Malaysia exits ice cream business&rsquo;",
+      "https://www.thestar.com.my/business/business-news/2026/12/18/nestle-malaysia-exits-ice-cream-business"
+     ]
+    ]
+   },
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/NESTLE-261218-CU-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": null,
+   "prevTp": null,
+   "type": "Economic Viewpoint",
+   "rating": null,
+   "tp": null,
+   "price": null,
+   "macro": true,
+   "ticker": "MY Bond Market Weekly",
+   "name": "Bond Market Weekly Outlook: Holiday lull to hold MGS in range, but upside risks linger",
+   "catalyst": "MGS and GII yields were <b>mostly lower</b>, moving between -2.1 and +1.8bps, though the <b>10-year MGS rose 1.2bps to 3.834%</b>. USTs rose more: the <b>10-year up 7.8bps to 4.989%</b>, on higher oil, rebounding equities and hawkish Fed speakers. BNM's <b>2027 calendar of 32 auctions</b> (2026: 37) signals lighter supply. Kenanga still sees <b>December as the Fed's final hike</b> and keeps its end-2026 forecasts of <b>3.88% for the 10-year MGS</b> and <b>5.00% for the 10-year UST</b>.",
+   "quote": "We keep our end-2026 10Y MGS yield forecast at 3.88%, implying a modest upward bias.",
+   "summary": [
+    "MGS mostly lower. Yields moved between -2.1 and +1.8bps. The 10-year MGS rose 1.2bps to 3.834% and the 7-year 1.8bps to 3.763%, tracking higher UST yields and oil prices, while the 10-year GII slipped 0.3bps to 3.851% and the 5-year MGS fell 2.1bps to 3.521%. Hawkish central banks, including the ECB, added pressure. Domestic data were mixed: October IPI growth eased to 6.2% (September 6.3%) and unemployment rose to 3.0% (2.9%), but distributive trade rose 17.5%, a 49-month high, matching this board's 14 December row.",
+    "Supply and flows. BNM's 2027 auction calendar has 32 MGS/GII tenders, against 37 in 2026, which signals lighter supply and helped cap yields. Gross 2026 issuance totalled RM185.0b, up from RM168.5b in 2025. Non-residents cut government bond holdings by RM1.9b month to date (as of 8 December), but RM2.8b of corporate bond inflows left net inflows of RM0.9b. The text says 2027 opens with a reopening of the 15-year MGII 9/41, RM3.0b on tender plus RM2.0b by private placement (see flag).",
+    "The UST move. UST yields rose 5.7 to 8.8bps across the curve. The 10-year climbed 7.8bps to 4.989% and the 2-year 6.0bps to 4.813%. Rebounding equities and higher oil cut safe-haven demand. Fed officials stayed hawkish after the 9 December hike, with Hammack and Musalem reinforcing expectations of more tightening. Jobless claims fell to a 57-year low, core producer inflation ran hot and November retail sales held firm.",
+    "Outlook. Kenanga expects thin year-end trading to limit moves and today's trade data to help keep local yields rangebound, and keeps its end-2026 10-year MGS forecast at 3.88%, a modest upward bias. For USTs, consensus sees November core PCE at 0.2% MoM (October 0.3%), which may cap yields. 3Q26 GDP, jobless claims and ADP employment will add clues on growth and the Fed's path. Kenanga still sees December as the Fed's final hike, with January as the risk case, and keeps the 10-year UST at 5.00% for end-2026.",
+    "Forecasts and the year. Table 1 is unchanged from this board's 4 December row: the 10-year MGS at 3.88%, 3.87%, 3.78% and 3.65% from Q4-26 to Q3-27, the 10-year UST at 5.00%, 4.75%, 4.69% and 4.58%, USDMYR at 4.15, 4.11, 4.09 and 3.97, and the OPR at 2.75% rising to 3.00% from Q1-27. Year to date the 10-year MGS is up 34.2bps and the 10-year UST 82.2bps. The 10-year MGS-UST gap is about -115.5bps, from about -108.9bps a week earlier (computed here from Table 4; the note prints no spread)."
+   ],
+   "flag": "Five points of caution on this row, reported as printed rather than resolved. (1) <b>Auction table and text disagree.</b> The text calls the 15-year MGII 9/41 reopening 'the first auction of 2027'. Table 3, titled '2027 Auction Calendar', lists that reopening under December, beside the 3 December 30-year MGS 12/56 result (2.05x bid-to-cover on the RM3.0b tender, RM5.0b with private placement, at 4.305%, matching this board's 4 December row), and lists a new 7-year MGS and a new 30-year MGII under January. This row follows the text. (2) <b>2026 issuance mix differs from the 4 December row.</b> Table 2 shows 2026 MGS reopenings of RM66.0b and new issues of RM25.5b, and GII of RM73.5b and RM20.0b, totalling RM185.0b (reconciles to the text). The 4 December row recorded RM70.0b, RM20.0b, RM70.5b and RM15.0b, totalling RM175.5b (computed here). The RM5.0b 30-year MGS 12/56 accounts for part of the rise, but the shift between reopenings and new issues is not explained in either note. (3) <b>Computed spread.</b> The MGS-UST spread is derived here from Table 4, not printed. (4) <b>Not in the 'Ideas of the Day' line.</b> This note is in today's published bundle but not in the digest's Ideas of the Day, so it is included on the authority of the bundle contents (rules/signals.md &sect;1). (5) Pages 2-3 carry a '6 S' date fragment, and the publisher block shows a Level 12 address, as in earlier weeks. Graphs 1-7 are images and were not read. The conviction search finds nothing. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought.",
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/EV_Bond_Market_Weekly_Outlook_261218-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": null,
+   "prevTp": null,
+   "type": "Economic Viewpoint",
+   "rating": null,
+   "tp": null,
+   "price": null,
+   "macro": true,
+   "ticker": "Ringgit Weekly",
+   "name": "Ringgit Weekly Outlook: USD rally runs hot; MYR relief in sight but fragile",
+   "catalyst": "The ringgit <b>weakened 0.9% to 4.183/USD</b>, falling in every session as the dollar hit a <b>21-month high</b> (DXY 106.6) on hawkish Fed signals and firm US retail sales. Markets price a January Fed hike at about 80%, but <b>Kenanga expects the Fed to hold</b>. It sees the ringgit <b>recovering to 4.15-4.18</b>, keeping its <b>4.15 year-end call</b> within reach, though a hot core PCE print on 23 December would delay it.",
+   "quote": "We see MYR recovering to 4.15 to 4.18, keeping our 4.15 year-end call within reach, but a hotter print would delay it.",
+   "summary": [
+    "The week. The ringgit weakened 0.9% week on week to 4.183 against the US dollar (range 4.174-4.183), as the dollar climbed to a 21-month high. Hawkish Fed signals kept dollar demand firm, and strong US control-group retail sales held market-implied odds of a January hike near 80%. The ringgit weakened in every session as the DXY peaked at 106.6. The ECB's 25bps hike to 2.75% and the BoE's surprise hold at 4.00% left the dollar's yield advantage largely intact. Today's digest prints USD/MYR at 4.1825 for 17 December, matching 4.183.",
+    "Positioning and data. Kenanga says long-dollar positioning is crowded, so the rally looks stretched and prone to a near-term correction. US core PCE on 23 December leads a holiday-shortened week, with consensus at 0.2% MoM (October 0.3%). A softer print would test January hike pricing; another 0.3% would reinforce inflation concerns. Personal income and spending, durable goods, new home sales and jobless claims (previous 181.0k, consensus 190.0k) follow.",
+    "Outlook. Kenanga expects the Fed to hold in January despite about 80% market pricing for a hike. A softer core PCE could unwind that pricing, pull front-end yields lower and narrow the dollar's rate edge. Risks remain high: Gulf tanker disruptions keep oil-led inflation risk alive, and thin year-end liquidity could amplify moves either way. It sees the ringgit recovering to 4.15-4.18.",
+    "Forecasts. Table 1 keeps USDMYR at 4.15 for Q4-26, then 4.11, 4.09, 3.97 and 3.90 through Q4-27, the same path as this board's 4 and 9 December rows; the long-term trend symbol reads as bullish for the dollar (&#9650;). Table 2 shows USDMYR up 3.17% year to date (from 4.054), 2.27% from a year ago and 2.17% over the month. The ringgit is stronger against the euro (EURMYR -5.80% YTD), sterling (-1.97%) and the Australian dollar (-1.15%), and weaker against the Singapore dollar (+1.83%).",
+    "Technicals and peers. Kenanga sees a neutral-to-bearish bias for the session, with room for a retest of resistance. Support is 4.161, then 4.155; resistance is 4.177, then 4.188. The 7-day RSI is 53.7 and the 5-day EMA 4.172, and the short-term trend symbol is neutral. Over the week USDSGD rose 0.80%, USDTHB 0.63%, USDJPY 0.52% to 161.94, USDCNY 0.46%, USDIDR 0.32% and USDPHP 0.18%."
+   ],
+   "flag": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>Direction of the technical bias.</b> 'Neutral to bearish bias persists on today's trading' does not say whether it refers to USDMYR or the ringgit. Table 1's short-term symbol is neutral (&#9644;) and its long-term symbol bullish for the dollar (&#9650;). The symbols were read from extracted text, not the rendered page. (2) <b>Weekly range.</b> The stated range of 4.174-4.183 does not include last week's 4.147 close (Table 2), so the week presumably opened above 4.174, an inference. (3) Graphs 1-3 are images and were not read. The conviction search finds nothing. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought.",
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/EV_Ringgit-Weekly-Outlook_261218-Kenanga.pdf"
+  },
+  {
+   "verified": true,
+   "result": null,
+   "conviction": null,
+   "prevRating": null,
+   "prevTp": null,
+   "type": "Economic Viewpoint",
+   "rating": null,
+   "tp": null,
+   "price": null,
+   "macro": true,
+   "ticker": "MY External Trade (Nov-26)",
+   "name": "Malaysia External Trade (Nov-26): Chip boom at full throttle; base-effect payback looms",
+   "catalyst": "Export growth accelerated to <b>75.4% YoY in November</b> (October 61.3%), the fastest since February 1974, helped by a low base. That beat consensus of 67.6% and matched Kenanga's 75.2%. <b>E&amp;E exports rose a record 108.7%</b>. Imports eased to 51.3%, and the <b>trade surplus was RM42.0b</b> against 34.5b consensus. Kenanga <b>raises its 2026 export growth forecast to 42.0% from 40.0%</b> and keeps <b>2026 GDP growth at 5.3%</b>, with risks to the downside.",
+   "quote": "We raise our 2026 export growth forecast to 42.0% (from 40.0%), with YTD growth at 40.7%",
+   "summary": [
+    "The headline. Exports grew 75.4% YoY in November (October 61.3%), the fastest since February 1974 (84.1%), with a low base doing much of the lifting. That beat consensus of 67.6% and was in line with Kenanga's 75.2%. Export value eased slightly to RM236.9b and fell 1.0% MoM (October +10.9%). Imports grew 51.3% (October 53.9%), above consensus of 49.0% but below Kenanga's 56.8%, and also fell 1.0% MoM. The trade surplus narrowed slightly to RM42.0b (October RM42.5b) but beat consensus (RM34.5b) and Kenanga's RM34.6b. Total trade grew 63.6%.",
+    "What drove exports. Manufacturing exports accelerated to 83.0% (68.2%), mining slowed to 27.5% (37.0%) and agriculture rebounded to 20.2% (-6.0%). E&amp;E exports rose a record 108.7% (87.5%), though their share of exports slipped to 51.8% (52.5%). Petroleum products rose 98.6%. LNG slowed to 20.9% (60.9%), crude to 7.0% (14.3%), and palm oil products rebounded to 28.4% (-5.2%). Shipments to Singapore (100.1%), Thailand (103.8%), the EU (47.2%), China (42.9%), Japan (52.1%) and Hong Kong (61.7%) accelerated; Taiwan (169.9%, from 293.1%) and South Korea (15.1%, from 44.7%) moderated.",
+    "Imports. Re-exports grew faster at 65.0% (63.6%), while retained imports moderated to 47.1% (49.6%). Growth eased across all end uses: intermediate goods to 62.8% (64.1%), capital goods more sharply to 19.4% (29.7%), which Kenanga says hints at softer investment, and consumption goods to 9.7% (11.8%). Slower petroleum product imports (74.7%, from 101.3%) were a key drag. The 1.0% MoM fall in imports was the weakest reading in three months.",
+    "The forecast. Year-to-date export growth accelerated to 40.7% (January-October 37.1%), and Kenanga raises its 2026 forecast to 42.0% from 40.0% (2025: 6.6%). It cites the SIA's 149.9% YoY rise in global chip sales in October, the fastest since May 1984, on AI demand. Holding at 40.0% would have required December exports to fall about 13.5% MoM, deeper than any December since 2010. Kenanga now assumes flat December exports, which still implies YoY growth slows to about 54.5% as the base effect fades. A 1.0% MoM gain would lift the year to 42.1%. The previous 40.0% forecast is not on this board.",
+    "Risks and GDP. Kenanga expects YoY export growth to cool in December as the base effect fades. The headwinds it lists are US trade-policy uncertainty, weaker global growth, high energy prices, tight monetary conditions, geopolitical tensions and volatile commodity prices. A slowdown in AI investment could also hit electronics demand and related imports. With E&amp;E over half of exports, it calls the AI cycle 'both the main engine and the biggest risk'. Activity may slow in December, but domestic spending should cushion it. Kenanga keeps 2026 GDP growth at 5.3%, with risks to the downside."
+   ],
+   "flag": "Three points of caution on this row, reported as printed rather than resolved. (1) <b>Not in the 'Ideas of the Day' line.</b> This note is in today's published bundle but not in the digest's Ideas of the Day, so it is included on the authority of the bundle contents (rules/signals.md &sect;1). (2) <b>August 2026 figures differ from this board's 21 September row.</b> Table 1 now shows August exports at 45.4% (21 September: 45.5%), agriculture at -21.6% (-21.4%), capital goods imports at 37.2% (37.4%) and consumption goods at -1.7% (-1.6%). Manufacturing (50.4%), mining (43.3%), imports (41.1%), intermediate goods (50.5%) and the RM28.1b surplus are unchanged. The 21 September row noted that the August text said exports 'marginally outpaced' June's 45.4% while its table showed June at 45.5%. The new table shows June 45.5% and August 45.4%. The source is DOSM's preliminary release, so these are presumably statistical revisions (an inference); neither note says so. (3) <b>Figures not in the table.</b> Export value (RM236.9b), the E&amp;E share, product and destination growth rates, the YTD 40.7% and the SIA chip-sales figure appear only in the text and cannot be checked against Table 1. The intermediate-goods share of imports jumps to 55.5% from 48.2% while its growth eases; this is printed as is. Graphs 1-2 are images and were not read. The conviction search finds nothing. This is an Economic Viewpoint with no stock call, so the rating, target-price and share-price columns are empty by design and no Analyst Signal is sought.",
+   "src": "https://www.kenanga.com.my/wp-content/uploads/2026/12/EV_External_Trade_Nov26_261218-Kenanga.pdf"
+  }
+ ]
+}
